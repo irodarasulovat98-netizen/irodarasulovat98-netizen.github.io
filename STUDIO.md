@@ -17,9 +17,9 @@ A GitHub Pages site with two jobs:
 | Channel | Topic | Link |
 |---|---|---|
 | AI Nobody Told You | Practical AI tools: hidden settings, privacy controls, features people miss | https://www.youtube.com/@ainobodytoldyou1 |
-| Money Leaks | Personal finance for everyday people: budgeting, saving, avoiding debt traps | https://www.youtube.com/@dudu_kids-g5g |
+| Money Leaks | Personal finance for everyday people: budgeting, saving, avoiding debt traps | https://www.youtube.com/@money_leaks-r7z |
 
-The Money Leaks channel still uses its old `@dudu_kids-g5g` handle. If the handle
+The Money Leaks handle is `@money_leaks-r7z` (it was `@dudu_kids-g5g`). If a handle
 changes, update it in `index.html`, `privacy/index.html` and `terms/index.html`.
 
 ## Layout

@@ -11,7 +11,7 @@ repo root first (hosting, naming, limits).
 | Channel | Handle | Topic | File prefix |
 |---|---|---|---|
 | AI Nobody Told You | `@ainobodytoldyou1` | practical AI tools, hidden settings, privacy controls | `yt/ai_s<x>.mp4` |
-| Money Leaks | `@dudu_kids-g5g` | personal finance for beginners: budgeting, saving, debt traps | `yt/fin_m<NN>.mp4` |
+| Money Leaks | `@money_leaks-r7z` | personal finance for beginners: budgeting, saving, debt traps | `yt/fin_m<NN>.mp4` |
 
 Both channels are general-audience education: **made for kids = No**.
 

@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IB;src:url(file:///usr/share/fonts/opentype/inter/InterDisplay-Black.otf)}
+@font-face{font-family:IX;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#333;display:flex;flex-direction:column;gap:20px;padding:20px}
+.t{width:1280px;height:720px;position:relative;overflow:hidden;font-family:IB;color:#fff}
+.ai{background:radial-gradient(circle at 75% 45%,#0d3a78 0,#011c3f 45%,#000814 100%)}
+.ml{background:radial-gradient(circle at 70% 50%,#1b2a1f 0,#0a0f0b 55%,#000 100%)}
+.big{position:absolute;left:56px;top:110px;font-size:150px;line-height:.9;letter-spacing:-5px;text-transform:uppercase;text-shadow:0 8px 0 rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.6)}
+.y{color:#f5c400}.r{color:#ff3b30}.g{color:#22e06b}
+.pill{position:absolute;left:60px;bottom:60px;font-family:IX;font-size:40px;padding:14px 30px;border-radius:999px;background:#fff;color:#011c3f}
+.logo{position:absolute;right:28px;top:24px;width:86px;height:86px;border-radius:50%;box-shadow:0 0 0 4px rgba(255,255,255,.15)}
+.brand{position:absolute;right:30px;top:28px;font-family:IX;font-size:30px;letter-spacing:4px;color:#22e06b;background:#000;padding:8px 18px;border:3px solid #22e06b;border-radius:10px}
+/* toggle */
+.tog{position:absolute;width:420px;height:220px;border-radius:999px;background:#30d158;box-shadow:0 20px 60px rgba(0,0,0,.6),inset 0 -8px 0 rgba(0,0,0,.18)}
+.tog::after{content:"";position:absolute;right:16px;top:16px;width:188px;height:188px;border-radius:50%;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.tog.sm{width:200px;height:104px}.tog.sm::after{width:80px;height:80px;top:12px;right:12px}
+.tog.off{background:#3a3a3c}.tog.off::after{right:auto;left:16px}
+.lbl{position:absolute;font-family:IX;font-size:44px;color:#fff}
+svg{position:absolute}
+.card{position:absolute;background:#f2f2f7;border-radius:36px;box-shadow:0 30px 80px rgba(0,0,0,.6);color:#111;font-family:IX}
+.bubble{position:absolute;background:#fff;color:#111;border-radius:40px;font-family:IX;font-size:40px;padding:34px 44px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.coin{position:absolute;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0 0,#ffd23f 22%,#d99a00 60%,#8a5a00 100%);box-shadow:0 10px 30px rgba(0,0,0,.6),inset 0 0 0 10px rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-family:IB;font-size:80px;color:#8a5a00}
+.phone{position:absolute;width:330px;height:640px;border-radius:52px;background:#0b0b0d;border:10px solid #2a2a2e;box-shadow:0 30px 80px rgba(0,0,0,.7);padding:40px 22px;font-family:IX}
+.row{background:#1f2026;border-radius:18px;padding:16px 18px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;font-size:24px;color:#fff}
+.row small{display:block;font-size:18px;color:#9aa0ad}
+.btn{font-size:20px;color:#fff;background:#ff3b30;padding:8px 12px;border-radius:10px}
+.vs{position:absolute;font-family:IB;text-align:center}
+.jar{position:absolute;width:150px;height:200px;border:8px solid rgba(255,255,255,.85);border-top:none;border-radius:0 0 40px 40px;overflow:hidden}
+.jar i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(#ffd23f,#d99a00)}
+</style></head><body>
+<!-- Y1 Credit card interest in real dollars -->
+<div class="t ml" id="y1">
+  <div class="big" style="font-size:124px;top:100px"><span class="r" style="font-size:190px">$92</span><br>A MONTH<br>FOR <span class="y">NOTHING</span></div>
+  <div style="position:absolute;left:62px;top:590px;font-family:IX;font-size:34px;color:#9fb09f">$5,000 card balance · 22% APR · ÷ 12</div>
+  <div style="position:absolute;left:830px;top:110px;width:400px;height:252px;border-radius:26px;background:linear-gradient(135deg,#2b2f3a,#0d0f14);box-shadow:0 30px 80px rgba(0,0,0,.7);transform:rotate(-8deg);border:2px solid #444">
+    <div style="position:absolute;left:34px;top:46px;width:66px;height:50px;border-radius:10px;background:linear-gradient(135deg,#ffd23f,#b98500)"></div>
+    <div style="position:absolute;left:34px;top:140px;font-family:IX;font-size:34px;letter-spacing:4px;color:#ddd">•••• •••• •••• 4821</div>
+    <div style="position:absolute;right:30px;top:30px;font-family:IB;font-size:44px;color:#ff3b30">22%</div>
+  </div>
+  <div class="coin" style="left:900px;top:430px">$</div><div class="coin" style="left:1070px;top:480px;width:120px;height:120px;font-size:64px">$</div>
+  <div class="brand">MONEY LEAKS</div>
+</div>
+
+<!-- Y2 The $400 night -->
+<div class="t ml" id="y2">
+  <div class="big" style="font-size:140px;top:100px">CAN YOU<br>PAY <span class="r">$400</span><br>TONIGHT?</div>
+  <div style="position:absolute;left:62px;top:560px;font-family:IX;font-size:42px;color:#cfd8cf">most people can't — here's the fix</div>
+  <div class="card" style="left:800px;top:110px;width:420px;padding:30px;background:#fff;transform:rotate(5deg)">
+    <div style="font-size:30px;color:#666">AUTO REPAIR</div>
+    <div style="height:3px;background:#eee;margin:14px 0"></div>
+    <div style="font-size:28px;color:#333;line-height:1.6">Brake pads ........ $260<br>Labor ................. $140</div>
+    <div style="height:3px;background:#eee;margin:14px 0"></div>
+    <div style="font-size:30px">TOTAL DUE</div><div style="font-size:92px;font-family:IB;color:#ff3b30">$400</div>
+  </div>
+  <div class="brand" style="top:auto;bottom:30px">MONEY LEAKS</div>
+</div>
+
+<!-- Y3 7 subscriptions -->
+<div class="t ml" id="y3">
+  <div class="big" style="font-size:128px;top:110px"><span class="y" style="font-size:170px">7</span> APPS<br>YOU <span class="r">FORGOT</span></div>
+  <div style="position:absolute;left:62px;top:420px;font-family:IX;font-size:46px;color:#cfd8cf">still charging you every month</div>
+  <div class="pill" style="background:#22e06b;color:#000">Find them in 2 min</div>
+  <div class="phone" style="left:880px;top:40px;transform:rotate(6deg)">
+    <div style="color:#fff;font-size:28px;text-align:center;margin-bottom:22px">Recurring</div>
+    <div class="row"><div>StreamFlix<small>$15.99/mo</small></div><span class="btn">CANCEL</span></div>
+    <div class="row"><div>MusicBox<small>$10.99/mo</small></div><span class="btn">CANCEL</span></div>
+    <div class="row"><div>FitPro<small>$14.99/mo</small></div><span class="btn">CANCEL</span></div>
+    <div class="row"><div>CloudSave<small>$9.99/mo</small></div><span class="btn">CANCEL</span></div>
+    <div class="row" style="opacity:.5"><div>+3 more<small>…</small></div></div>
+  </div>
+  <div class="brand" style="right:auto;left:62px;top:28px">MONEY LEAKS</div>
+</div>
+
+<!-- Y4 Minimum payment trap -->
+<div class="t ml" id="y4">
+  <div class="big" style="font-size:150px;top:100px"><span class="y">$5,000</span><br>= <span class="r">15</span><br>YEARS</div>
+  <div class="card" style="left:780px;top:130px;width:420px;padding:30px;background:#fff">
+    <div style="font-size:28px;color:#666">Minimum payment due</div>
+    <div style="font-size:100px;font-family:IB">$143</div>
+    <div style="font-size:30px;color:#ff3b30;margin-top:6px">⚠ paying only this?</div>
+  </div>
+  <div style="position:absolute;left:800px;top:500px;font-family:IB;font-size:64px;color:#ff3b30">THE TRAP</div>
+  <div class="brand">MONEY LEAKS</div>
+</div>
+
+<!-- Y5 5 money leaks -->
+<div class="t ml" id="y5">
+  <div class="big" style="font-size:140px;top:100px"><span class="r">5 LEAKS</span><br>IN YOUR<br><span class="y">PAYCHECK</span></div>
+  <svg style="left:780px;top:90px" width="440" height="560" viewBox="0 0 440 560">
+    <rect x="30" y="40" width="380" height="250" rx="34" fill="#7a4a1d" stroke="#3a220c" stroke-width="10"/>
+    <rect x="250" y="120" width="160" height="90" rx="20" fill="#5c3612" stroke="#3a220c" stroke-width="8"/><circle cx="300" cy="165" r="16" fill="#ffd23f"/>
+    <rect x="70" y="10" width="200" height="60" rx="8" fill="#22c55e" transform="rotate(-8 170 40)"/>
+    <g fill="#ffd23f" stroke="#8a5a00" stroke-width="4">
+      <circle cx="80" cy="340" r="26"/><circle cx="150" cy="400" r="26"/><circle cx="220" cy="350" r="26"/><circle cx="290" cy="430" r="26"/><circle cx="360" cy="370" r="26"/>
+      <circle cx="120" cy="500" r="22"/><circle cx="250" cy="520" r="22"/>
+    </g>
+    <g fill="#ff3b30" font-family="IB" font-size="34"><text x="66" y="352">1</text><text x="138" y="412">2</text><text x="208" y="362">3</text><text x="278" y="442">4</text><text x="348" y="382">5</text></g>
+  </svg>
+  <div class="brand">MONEY LEAKS</div>
+</div>
+</body></html>
