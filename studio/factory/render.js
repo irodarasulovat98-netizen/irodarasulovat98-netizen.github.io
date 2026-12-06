@@ -34,6 +34,7 @@ scenes.forEach((s, i) => { s.t1 = i < scenes.length - 1 ? scenes[i + 1].t0 : dur
   const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + path.join(__dirname, 'template.html'));
   await p.evaluate(spec => setup(spec), { w: W, h: H, video, scenes, words, dur });
+  await p.evaluate(() => fit());
   await p.waitForTimeout(400);
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
