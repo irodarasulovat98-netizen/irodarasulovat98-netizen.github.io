@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ai_6_settings_to_turn_off",
+    "channel": "ai",
+    "title": "6 AI Settings You Should Turn Off Today",
+    "parts": ["ai01_chatgpt_training_off", "ai03_gemini_humans_read", "ai04_linkedin_trains_ai", "ai05_x_grok_optout", "ai06_chatgpt_shared_links", "ai07_claude_copilot_switch"]
+  },
+  {
+    "id": "ml_money_leaks_draining_your_paycheck",
+    "channel": "ml",
+    "title": "7 Money Leaks Draining Your Paycheck (2-Minute Fix for Each)",
+    "parts": ["ml02_48_hour_rule", "ml03_pay_yourself_first", "ml04_sinking_funds", "ml06_retention_call", "ml08_unit_price", "ml09_pay_in_4_trap", "ml10_starter_emergency_fund"]
+  }
+]
