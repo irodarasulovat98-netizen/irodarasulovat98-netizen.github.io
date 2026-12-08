@@ -59,20 +59,26 @@ scenes.forEach((s, i) => {
     }
     await b.close(); console.log('stills', out); return;
   }
-  const from = mode === '--range' ? +a1 : 0, to = mode === '--range' ? +a2 : dur;
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-ss', String(from), '-t', String(to - from), '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19',
-    '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-af', 'loudnorm=I=-14:TP=-1.5', '-shortest', '-movflags', '+faststart', out],
-    { stdio: ['pipe', 'inherit', 'inherit'] });
-  const n = Math.ceil((to - from) * FPS);
+  // --part K N: frames of the K-th of N equal parts, video only (tut_build.sh joins the parts and adds the audio)
+  const NF = Math.ceil(dur * FPS);
+  let f0 = 0, f1 = NF, videoOnly = false;
+  if (mode === '--range') { f0 = Math.round(+a1 * FPS); f1 = Math.round(+a2 * FPS); }
+  if (mode === '--part') { f0 = Math.floor(NF * (+a1) / (+a2)); f1 = Math.floor(NF * (+a1 + 1) / (+a2)); videoOnly = true; }
+  const from = f0 / FPS, to = f1 / FPS;
+  const args = ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-'];
+  if (videoOnly) args.push('-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', out);
+  else args.push('-ss', String(from), '-t', String(to - from), '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+    '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-af', 'loudnorm=I=-14:TP=-1.5', '-shortest', '-movflags', '+faststart', out);
+  const ff = spawn('ffmpeg', args, { stdio: ['pipe', 'inherit', 'inherit'] });
+  const n = f1 - f0; let last = '', buf = null, shots = 0;
   for (let i = 0; i < n; i++) {
-    await p.evaluate(t => draw(t), from + i / FPS);
-    const buf = await p.screenshot({ type: 'jpeg', quality: 90 });
+    const sig = await p.evaluate(t => draw(t), (f0 + i) / FPS);
+    if (sig !== last || !buf) { buf = await p.screenshot({ type: 'jpeg', quality: 90 }); last = sig; shots++; }
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-    if (i % 1800 === 0) console.log(id, 'frame', i, '/', n);
+    if (i % 1800 === 0) console.log(id, 'frame', i, '/', n, 'screenshots', shots);
   }
   ff.stdin.end();
   await new Promise(r => ff.on('close', r));
   await b.close();
-  console.log('done', id, (to - from).toFixed(1) + 's');
+  console.log('done', id, (to - from).toFixed(1) + 's', 'screenshots', shots, 'of', n);
 })();

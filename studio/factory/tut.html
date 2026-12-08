@@ -556,14 +556,14 @@ async function draw(t) {
   renderApp(app, M, i);
   // camera
   const cam = k === 'app' ? M.cam : { x: 960, y: 540, z: 1 };
-  const z = cam.z, push = 1 + 0.015 * Math.sin(t * 0.15);
+  const z = cam.z, push = 1;
   $('cam').style.transform = `translate(${960 - z * push * cam.x}px,${540 - z * push * cam.y}px) scale(${z * push})`;
   // cursor + ripple + highlight
   const cur = $('cur'), rip = $('rip'), hl = $('hl');
   if (k === 'app' && M.cursor) { cur.style.display = 'block'; cur.style.left = (M.cursor.x - 6) + 'px'; cur.style.top = (M.cursor.y - 3) + 'px';
     if (M.cursor.click >= 0) { rip.style.display = 'block'; const q = M.cursor.click; rip.style.left = M.cursor.x + 'px'; rip.style.top = M.cursor.y + 'px'; rip.style.transform = `scale(${0.4 + q * 1.2})`; rip.style.opacity = 1 - q; } else rip.style.display = 'none';
   } else { cur.style.display = 'none'; rip.style.display = 'none'; }
-  if (k === 'app' && M.hl && M.hl.scene === i && M.hl.app === app && M.hl.rect) { const r = M.hl.rect; hl.style.display = 'block'; hl.style.left = (r.x - 8) + 'px'; hl.style.top = (r.y - 8) + 'px'; hl.style.width = (r.w + 16) + 'px'; hl.style.height = (r.h + 16) + 'px'; hl.style.opacity = 0.6 + 0.4 * Math.abs(Math.sin(t * 3)); } else hl.style.display = 'none';
+  if (k === 'app' && M.hl && M.hl.scene === i && M.hl.app === app && M.hl.rect) { const r = M.hl.rect; hl.style.display = 'block'; hl.style.left = (r.x - 8) + 'px'; hl.style.top = (r.y - 8) + 'px'; hl.style.width = (r.w + 16) + 'px'; hl.style.height = (r.h + 16) + 'px'; hl.style.opacity = (0.6 + 0.4 * Math.round(10 * Math.abs(Math.sin(t * 3))) / 10).toFixed(2); } else hl.style.display = 'none';
   // overlay layers
   const ov = $('ov'), win = $('cam');
   const fin = eo(clamp(lt / 0.35));
@@ -593,6 +593,8 @@ async function draw(t) {
   // captions
   const c = CAPS.find(c => t >= c.t0 && t < c.t1), cap = $('cap');
   if (c && k !== 'chapter') { cap.style.display = 'block'; cap.innerHTML = c.ws.map(w => `<span class="${t >= w.start - 0.03 && t < (w.end + 0.08) ? 'on' : ''}">${esc(w.word.trim())}</span>`).join(' '); } else cap.style.display = 'none';
-  $('pbar').style.width = (100 * t / DUR) + '%';
+  $('pbar').style.width = Math.round(1920 * t / DUR) + 'px';
+  // signature of everything visible: identical frames are not screenshotted again
+  return [i, $('stage').innerHTML.length, $('cam').style.transform, $('cam').style.filter, cur.style.left, cur.style.top, rip.style.display, rip.style.transform, hl.style.display, hl.style.opacity, ov.style.opacity, ov.style.transform, ov.innerHTML, $('bimg').dataset.src || '', br.style.opacity, low.style.opacity, low.style.transform, cap.innerHTML, $('pbar').style.width, k === 'app' ? JSON.stringify(M[app]) : ''].join('|');
 }
 </script></body></html>
