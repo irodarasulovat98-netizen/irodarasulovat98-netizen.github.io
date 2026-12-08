@@ -1,5 +1,5 @@
 {
- "rule": "Upload with vidIQ (free plan: 3 YouTube uploads/day, resets 08:00 UTC). Earliest publish_at first. Public at publish_at.",
+ "rule": "Upload with vidIQ (free plan: 3 YouTube uploads/day, resets 08:00 UTC). Earliest publish_at first. Public at publish_at. Publish time for both channels: 06:00 Tashkent (= 20:00 New York, EST) — user's rule, 8 Dec.",
  "channel_id": "UCwA4L2bUQaIId2K1fqfgeyA",
  "queue": [
   {
@@ -12,7 +12,7 @@
    "status": "scheduled"
   },
   {
-   "publish_at": "2026-12-10T05:00:00+05:00",
+   "publish_at": "2026-12-10T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Could You Pay a Surprise $400 Bill Today? #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-11-30_ml_short_could-you-pay-a-surprise-400-bill-today.mp4",
@@ -30,7 +30,7 @@
    "status": "scheduled"
   },
   {
-   "publish_at": "2026-12-12T05:00:00+05:00",
+   "publish_at": "2026-12-12T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "The $50 Trick That Ends Surprise Bills #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml04_sinking_funds.mp4",
@@ -39,7 +39,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-13T05:00:00+05:00",
+   "publish_at": "2026-12-13T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Free Trials Are Made to Be Forgotten. Do This Instead #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-11-30_ml_short_free-trials-are-made-to-be-forgotten-do-this.mp4",
@@ -48,7 +48,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-14T05:00:00+05:00",
+   "publish_at": "2026-12-14T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "People Underestimate Subscriptions by $133 a Month #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-11-30_ml_short_people-underestimate-subscriptions-by-133-a-month.mp4",
@@ -57,7 +57,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-15T05:00:00+05:00",
+   "publish_at": "2026-12-15T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "One Phone Call Can Lower Your Internet Bill #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml06_retention_call.mp4",
@@ -66,7 +66,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-16T05:00:00+05:00",
+   "publish_at": "2026-12-16T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Snowball or Avalanche? The Fastest Way Out of Debt #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml07_snowball_vs_avalanche.mp4",
@@ -75,7 +75,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-17T05:00:00+05:00",
+   "publish_at": "2026-12-17T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "The 24-Hour Rule That Stops Impulse Buying #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-11-30_ml_short_the-24-hour-rule-that-stops-impulse-buying.mp4",
@@ -84,7 +84,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-18T05:00:00+05:00",
+   "publish_at": "2026-12-18T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "The Small Number on Price Tags That Saves You Money #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml08_unit_price.mp4",
@@ -93,7 +93,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-19T05:00:00+05:00",
+   "publish_at": "2026-12-19T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "\"Pay in 4\" Isn't Free — Here's the Catch #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml09_pay_in_4_trap.mp4",
@@ -102,7 +102,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-20T05:00:00+05:00",
+   "publish_at": "2026-12-20T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Do This Before Anything Else With Your Money #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ml10_starter_emergency_fund.mp4",
@@ -111,7 +111,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-21T05:00:00+05:00",
+   "publish_at": "2026-12-21T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Your $6 Coffee Costs $2,190 a Year (Simple Math) #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-11-30_ml_short_your-6-coffee-costs-2-190-a-year-simple.mp4",
@@ -120,7 +120,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-22T05:00:00+05:00",
+   "publish_at": "2026-12-22T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "2 Bank App Settings That Stop Late and Overdraft Fees #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-12-01_ml_short_2-bank-app-settings-that-stop-late-and-overdraft.mp4",
@@ -129,7 +129,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-23T05:00:00+05:00",
+   "publish_at": "2026-12-23T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Freeze Your Credit Card Payment and Save $4,400 #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-12-01_ml_short_freeze-your-credit-card-payment-and-save-4-400.mp4",
@@ -138,7 +138,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-24T05:00:00+05:00",
+   "publish_at": "2026-12-24T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Half of People Don't Budget. Here's the 1-Minute Version #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-12-01_ml_short_half-of-people-don-t-budget-here-s-the.mp4",
@@ -147,7 +147,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-25T05:00:00+05:00",
+   "publish_at": "2026-12-25T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "Minimum Payments on $5,000: 15 Years to Pay Off #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-12-01_ml_short_minimum-payments-on-5-000-15-years-to-pay.mp4",
@@ -156,7 +156,7 @@
    "status": "todo"
   },
   {
-   "publish_at": "2026-12-26T05:00:00+05:00",
+   "publish_at": "2026-12-26T06:00:00+05:00",
    "channel": "money_leaks",
    "title": "The Box on Your Credit Card Statement Nobody Reads #Shorts",
    "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/money_leaks/2026-12-01_ml_short_the-box-on-your-credit-card-statement-nobody-reads.mp4",

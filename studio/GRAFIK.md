@@ -2,7 +2,7 @@
 
 Vaqtlar **Toshkent vaqti (UTC+5)**. Boshqa vaqt mintaqasida bo'lsangiz ayting — o'zgartiraman.
 
-- **YouTube** (ikkala kanal, auditoriya — AQSh/ingliz tilli): Shorts **05:00** (= Nyu-York 19:00). YouTube Studio'da oldindan rejalashtiriladi, uyg'onib turish shart emas.
+- **YouTube** (ikkala kanal, auditoriya — AQSh/ingliz tilli): hamma videolar (Shorts va uzun) **06:00** (= Nyu-York 20:00, ishdan qaytib telefon ko'radigan vaqt). YouTube Studio'da oldindan rejalashtiriladi, uyg'onib turish shart emas.
 - **Instagram** (auditoriya — Fors ko'rfazi / xalqaro): reel **21:00** (= Dubay 20:00), stories kun davomida.
 
 ## Haftalik ritm
@@ -17,7 +17,7 @@ Vaqtlar **Toshkent vaqti (UTC+5)**. Boshqa vaqt mintaqasida bo'lsangiz ayting �
 | Yakshanba | Dam olish / keyingi hafta g'oyalari. |
 
 ## 1-hafta
-| Sana | Money Leaks (05:00) | AI Nobody Told You (05:00) | Instagram (21:00) |
+| Sana | Money Leaks (06:00) | AI Nobody Told You (06:00) | Instagram (21:00) |
 |---|---|---|---|
 | Du 8.12 | #1 Subscription leak (Blender) | — | Guess the price, 3 raund ≤25 s |
 | Se 9.12 | #2 48-hour rule | #1 ChatGPT training off | Stories: "Dubai yoki Bali?" so'rovnoma |
