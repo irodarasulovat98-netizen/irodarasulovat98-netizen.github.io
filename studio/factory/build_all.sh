@@ -12,6 +12,10 @@ mkdir -p "$WORK/audio" "$WORK/h" "$OUT/shorts" "$OUT/long"
 python3 -I "$HERE/tts.py" "$WORK/audio"
 for id in $(python3 -c "import json;[print(v['id']) for v in json.load(open('$HERE/videos.json'))]"); do
   [ -f "$WORK/audio/$id.words.json" ] || { echo "no audio: $id"; continue; }
+  if [ "$(python3 -c "import json;print(next(v.get('format','short') for v in json.load(open('$HERE/videos.json')) if v['id']=='$id'))")" = tutorial ]; then
+    $PUB has long "$id" || [ -f "$OUT/long/$id.mp4" ] || node "$HERE/render.js" "$id" "$WORK/audio" "$OUT/long/$id.mp4" 1920x1080
+    continue
+  fi
   if ! $PUB has short "$id" && [ ! -f "$OUT/shorts/$id.mp4" ]; then
     node "$HERE/render.js" "$id" "$WORK/audio" "$OUT/shorts/$id.mp4" 1080x1920
   fi

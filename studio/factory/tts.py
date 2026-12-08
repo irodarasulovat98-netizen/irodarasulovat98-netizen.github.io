@@ -44,10 +44,13 @@ def tts(text, ch, wav):
 
 
 def words(wav, out):
+    mp3 = wav[:-4] + ".asr.mp3"  # smaller upload (Groq limit 25 MB) for long voiceovers
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-ac", "1", "-b:a", "64k", mp3], check=True)
     r = subprocess.run(["curl", "-s", "https://api.groq.com/openai/v1/audio/transcriptions",
-                        "-H", "Authorization: Bearer proxy-injected", "-F", f"file=@{wav}",
+                        "-H", "Authorization: Bearer proxy-injected", "-F", f"file=@{mp3}",
                         "-F", "model=whisper-large-v3-turbo", "-F", "response_format=verbose_json",
                         "-F", "timestamp_granularities[]=word"], capture_output=True, text=True, check=True)
+    os.remove(mp3)
     d = json.loads(r.stdout)
     json.dump({"text": d["text"], "words": d["words"]}, open(out, "w"))
 
@@ -59,9 +62,24 @@ for v in json.load(open(os.path.join(HERE, "videos.json"))):
     wj = os.path.join(OUT, v["id"] + ".words.json")
     if os.path.exists(wav) and os.path.exists(wj):
         print("skip", v["id"]); continue
-    text = " ".join(s["say"] for s in v["scenes"])
+    chunks, cur = [], ""
+    for sc in v["scenes"]:  # long videos: voice in chunks of ~1800 chars, then join
+        if cur and len(cur) + len(sc["say"]) > 1800:
+            chunks.append(cur); cur = ""
+        cur = (cur + " " + sc["say"]).strip()
+    chunks.append(cur)
     try:
-        m = tts(text, v["channel"], wav)
+        if len(chunks) == 1:
+            m = tts(chunks[0], v["channel"], wav)
+        else:
+            parts = []
+            for i, c in enumerate(chunks):
+                pw = f"{wav}.part{i}.wav"; m = tts(c, v["channel"], pw); parts.append(pw); time.sleep(2)
+            lst = wav + ".txt"
+            open(lst, "w").write("".join(f"file '{x}'\n" for x in parts))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", wav], check=True)
+            for x in parts + [lst]:
+                os.remove(x)
         words(wav, wj)
         print("ok", v["id"], m, flush=True)
     except Exception as e:
