@@ -5,12 +5,14 @@ Skips videos that already have a .wav and .words.json in OUT_DIR."""
 import json, sys, os, base64, subprocess, time, urllib.request, urllib.error
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1]
-ONLY = set(sys.argv[2:])
+OUT = sys.argv[2] if sys.argv[1] == "--strip" else sys.argv[1]
+ONLY = set(sys.argv[2:]) if sys.argv[1] != "--strip" else set()
 VOICE = {"ai": "Charon", "ml": "Puck"}
 STYLE = {
     "ai": "Read this like a calm, confident tech YouTuber revealing a secret to a friend. Clear, natural, medium-fast pace:",
     "ml": "Read this like a friendly, punchy personal-finance YouTuber talking to a friend. Energetic but natural, quick pace:",
+    "ai_tutorial": "Read this like a patient, friendly tech teacher walking a viewer through their screen step by step. Warm, clear, unhurried pace with natural pauses:",
+    "ml_tutorial": "Read this like a warm, down-to-earth personal-finance teacher guiding a friend through a spreadsheet step by step. Clear, relaxed, unhurried pace with natural pauses:",
 }
 MODELS = ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts"]
 os.makedirs(OUT, exist_ok=True)
@@ -21,8 +23,8 @@ def post(url, body, headers):
     return json.load(urllib.request.urlopen(r, timeout=300))
 
 
-def tts(text, ch, wav):
-    body = json.dumps({"contents": [{"parts": [{"text": f"{STYLE[ch]} {text}"}]}],
+def tts(text, ch, wav, style=None):
+    body = json.dumps({"contents": [{"parts": [{"text": f"{STYLE[style or ch]} {text}"}]}],
                        "generationConfig": {"responseModalities": ["AUDIO"],
                                             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE[ch]}}}}}).encode()
     last = None
@@ -55,13 +57,51 @@ def words(wav, out):
     json.dump({"text": d["text"], "words": d["words"]}, open(out, "w"))
 
 
-for v in json.load(open(os.path.join(HERE, "videos.json"))):
+def strip_leaks(wav, wj):
+    """Gemini TTS sometimes reads the style instruction aloud at the start of a chunk.
+    Find 'Read this like ... pauses/pace:' in the word timings, cut it out of the WAV, re-time the words."""
+    ws = json.load(open(wj))["words"]
+    norm = lambda x: "".join(c for c in x.lower() if c.isalnum())
+    cuts, i = [], 0
+    while i < len(ws) - 2:
+        if norm(ws[i]["word"]) == "read" and norm(ws[i + 1]["word"]) == "this" and norm(ws[i + 2]["word"]) == "like":
+            j = i + 3
+            while j < min(len(ws), i + 45) and not any(k in norm(ws[j]["word"]) for k in ("pauses", "pace")):
+                j += 1
+            if j < len(ws) and norm(ws[j]["word"]) == "pace" and j + 1 < len(ws) and "pauses" in norm(ws[min(j + 3, len(ws) - 1)]["word"]):
+                j = min(j + 3, len(ws) - 1)
+            cuts.append((max(0, ws[i]["start"] - 0.05), ws[j]["end"] + 0.12)); i = j + 1
+        else:
+            i += 1
+    if not cuts:
+        return 0
+    keep, t = [], 0.0
+    for a, b in cuts:
+        keep.append(f"between(t,{t:.3f},{a:.3f})"); t = b
+    keep.append(f"gte(t,{t:.3f})")
+    tmp = wav + ".cut.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", f"aselect='{'+'.join(keep)}',asetpts=N/SR/TB", tmp], check=True)
+    os.replace(tmp, wav)
+    words(wav, wj)
+    return len(cuts)
+
+
+if len(sys.argv) > 2 and sys.argv[1] == "--strip":  # python3 tts.py --strip OUT_DIR ID...
+    for vid in sys.argv[3:]:
+        print("stripped", vid, strip_leaks(os.path.join(sys.argv[2], vid + ".wav"), os.path.join(sys.argv[2], vid + ".words.json")))
+    sys.exit(0)
+
+ALL = json.load(open(os.path.join(HERE, "videos.json")))
+if os.path.exists(os.path.join(HERE, "tutorials.json")):
+    ALL += json.load(open(os.path.join(HERE, "tutorials.json")))
+for v in ALL:
     if ONLY and v["id"] not in ONLY:
         continue
     wav = os.path.join(OUT, v["id"] + ".wav")
     wj = os.path.join(OUT, v["id"] + ".words.json")
     if os.path.exists(wav) and os.path.exists(wj):
         print("skip", v["id"]); continue
+    style = v["channel"] + "_tutorial" if v.get("format") == "tutorial" else None
     chunks, cur = [], ""
     for sc in v["scenes"]:  # long videos: voice in chunks of ~1800 chars, then join
         if cur and len(cur) + len(sc["say"]) > 1800:
@@ -70,18 +110,19 @@ for v in json.load(open(os.path.join(HERE, "videos.json"))):
     chunks.append(cur)
     try:
         if len(chunks) == 1:
-            m = tts(chunks[0], v["channel"], wav)
+            m = tts(chunks[0], v["channel"], wav, style)
         else:
             parts = []
             for i, c in enumerate(chunks):
-                pw = f"{wav}.part{i}.wav"; m = tts(c, v["channel"], pw); parts.append(pw); time.sleep(2)
+                pw = f"{wav}.part{i}.wav"; m = tts(c, v["channel"], pw, style); parts.append(pw); time.sleep(2)
             lst = wav + ".txt"
             open(lst, "w").write("".join(f"file '{x}'\n" for x in parts))
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", wav], check=True)
             for x in parts + [lst]:
                 os.remove(x)
         words(wav, wj)
-        print("ok", v["id"], m, flush=True)
+        n = strip_leaks(wav, wj)
+        print("ok", v["id"], m, f"(removed {n} spoken style prompts)" if n else "", flush=True)
     except Exception as e:
         print("FAIL", v["id"], e, flush=True)
     time.sleep(2)

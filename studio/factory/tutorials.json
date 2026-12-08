@@ -1,0 +1,2832 @@
+[
+ {
+  "id": "tut_ai01_custom_instructions",
+  "channel": "ai",
+  "format": "tutorial",
+  "title": "Make ChatGPT Know You: Custom Instructions Full Tutorial (Claude & Gemini Too)",
+  "scenes": [
+   {
+    "say": "Every time you open ChatGPT, it starts from zero. It doesn't know your job, your goals, your family, or how you like your answers.",
+    "shot": {
+     "k": "broll",
+     "q": "frustrated laptop",
+     "cap": "ChatGPT doesn't know you",
+     "clip": "25575"
+    }
+   },
+   {
+    "say": "So you get the same generic answer everyone else gets. Long, polite, and not really about your life.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "ask",
+       "Give me a meal plan for this week"
+      ],
+      [
+       "reply",
+       "Here is a balanced 7-day meal plan:\n• Monday: grilled salmon with quinoa and asparagus\n• Tuesday: chicken stir-fry with fresh vegetables\n• Wednesday: lentil soup with homemade bread\n• Thursday: beef tacos with guacamole"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Notice what happened there. Salmon, quinoa, homemade bread. It has no idea if you have twenty minutes or two hours, or what your budget is.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "lastreply"
+      ],
+      [
+       "zoom",
+       "lastreply",
+       1.35
+      ]
+     ]
+    }
+   },
+   {
+    "say": "In this video, I'll show you how to fix that once, so every new chat already knows who you are and how you like answers. It takes about two minutes to set up.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "SET IT ONCE",
+     "sub": "every new chat starts already knowing you"
+    }
+   },
+   {
+    "say": "We'll do it step by step on screen. Where the setting lives, exactly what to type in each box, a template you can copy, and how to test that it's working.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Where the setting lives",
+      "What to type in each box",
+      "A template you can copy",
+      "How to test it"
+     ]
+    }
+   },
+   {
+    "say": "Then I'll show you the same idea in Claude and Gemini, and the mistakes that quietly make your answers worse.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Claude",
+      "Gemini",
+      "Mistakes to avoid"
+     ]
+    }
+   },
+   {
+    "say": "If this helps, hit subscribe and like. It tells YouTube to show you more hidden AI settings like this one.",
+    "shot": {
+     "k": "cta"
+    }
+   },
+   {
+    "say": "Chapter one. Why ChatGPT gives you generic answers in the first place.",
+    "shot": {
+     "k": "chapter",
+     "n": 1,
+     "t": "Why the answers feel generic"
+    }
+   },
+   {
+    "say": "A chatbot only knows what's in the conversation. When you open a new chat, the conversation is empty. So it fills the gaps with the most average guess.",
+    "shot": {
+     "k": "broll",
+     "q": "woman researching computer",
+     "clip": "4713"
+    }
+   },
+   {
+    "say": "Ask for a workout plan, and it imagines an average person with an average schedule and average equipment. That person doesn't exist. And it definitely isn't you.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "THE AVERAGE GUESS",
+     "sub": "it fills the gaps with a person who isn't you"
+    }
+   },
+   {
+    "say": "Most people fix this by typing a long explanation at the start of every chat. I work nights. I have kids. Keep it short. That works, but nobody does it every time.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "newchat"
+      ],
+      [
+       "typeonly",
+       "I work nights, I have two kids, keep it short and cheap, and..."
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Custom instructions do that typing for you. You write it once, and it's quietly added to every new conversation in the background.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "CUSTOM INSTRUCTIONS",
+     "sub": "written once · added to every new chat"
+    }
+   },
+   {
+    "say": "It's free. It works on the free plan, on your phone and on your computer. And most people have never opened it.",
+    "shot": {
+     "k": "broll",
+     "q": "man scrolling phone",
+     "cap": "Free · phone + computer",
+     "clip": "50768"
+    }
+   },
+   {
+    "say": "Chapter two. Where to find it.",
+    "shot": {
+     "k": "chapter",
+     "n": 2,
+     "t": "Where to find it"
+    }
+   },
+   {
+    "say": "I'm on the website here, but the app works the same way. First, click your name or your profile picture. On the website it's in the corner. On the phone app, open the side menu and tap your name.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "clear"
+      ],
+      [
+       "click",
+       "profile"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "A small menu opens. Click Settings.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "click",
+       "settings"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now look at the list on the left side. Click Personalization.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "click",
+       "tab_personalization"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And here it is. The custom instructions area. Some versions call it Customize ChatGPT. Same thing.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "ci"
+      ],
+      [
+       "zoom",
+       "ci",
+       1.3
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "One honest warning. These apps update all the time, and menu names move around. If you don't see the exact words, look for the closest match, like personalize or customize, inside Settings.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "CAN'T FIND IT?",
+     "sub": "look for personalize or customize inside Settings"
+    }
+   },
+   {
+    "say": "On the phone, the path is the same idea. Your name, Settings, Personalization, then Custom instructions.",
+    "shot": {
+     "k": "card",
+     "type": "path",
+     "steps": [
+      "Your name",
+      "Settings",
+      "Personalization",
+      "Custom instructions"
+     ]
+    }
+   },
+   {
+    "say": "Chapter three. The boxes, and what each one is for.",
+    "shot": {
+     "k": "chapter",
+     "n": 3,
+     "t": "The four boxes"
+    }
+   },
+   {
+    "say": "You'll usually see four boxes. Let's go through them one by one.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "ci"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The first one asks what ChatGPT should call you. Just a first name or a nickname is fine. You don't need your full name.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "nick"
+      ],
+      [
+       "type",
+       "nick",
+       "Sam"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The second one asks what you do. This is about your life. Your job, your situation, what you're working on.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "job"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The third one is the most powerful box. It asks what traits ChatGPT should have. This is where you tell it how to answer you.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "traits"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And the last one is for anything else it should know. Think of it as extra rules and extra context.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "more"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "So the simple way to remember it: one box is about who you are, and one box is about how you want answers. Get those two right, and you've done ninety percent of the work.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Remember it like this",
+     "items": [
+      "Who you are → what you do",
+      "How to answer → traits"
+     ]
+    }
+   },
+   {
+    "say": "Chapter four. Step one. Tell it who you are.",
+    "shot": {
+     "k": "chapter",
+     "n": 4,
+     "t": "Step 1 · Who you are"
+    }
+   },
+   {
+    "say": "The biggest mistake here is writing one word. Nurse. Teacher. Student. That tells it almost nothing.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Too short",
+     "bad": true,
+     "items": [
+      "Nurse",
+      "Teacher",
+      "Student"
+     ]
+    }
+   },
+   {
+    "say": "Instead, give it context. What's your day like? What are you trying to do right now? What limits do you have, like time or money?",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "What your day is like",
+      "What you're trying to do",
+      "Your limits: time, money"
+     ]
+    }
+   },
+   {
+    "say": "Here's an example. I'm a nurse working night shifts. I have two kids. I'm trying to save money and cook healthy on a budget.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "zoom",
+       "job",
+       1.5
+      ],
+      [
+       "type",
+       "job",
+       "I'm a nurse working night shifts. I have two kids. I'm trying to save money and cook healthy on a budget."
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Three short sentences. But now it knows your schedule is upside down, you're busy, and every dollar matters.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "job"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "A college student might write: I'm studying biology. I work part-time at a coffee shop. I have exams in three weeks and I learn best with examples.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "I'm studying biology. I work part-time at a coffee shop. Exams in 3 weeks. I learn best with examples."
+    }
+   },
+   {
+    "say": "A small business owner might write: I run a small bakery with three employees. I handle the marketing myself, and I don't have much time for it.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "I run a small bakery with 3 employees. I do the marketing myself and I don't have much time."
+    }
+   },
+   {
+    "say": "A parent might write: I'm a stay-at-home dad with a toddler and a seven-year-old. I want ideas that take ten minutes and don't need special supplies.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "Stay-at-home dad, a toddler and a 7-year-old. I want ideas that take 10 minutes and need no special supplies."
+    }
+   },
+   {
+    "say": "And someone retired might write: I'm sixty-eight, recently retired, and new to smartphones. Please explain technology slowly, without jargon.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "I'm 68, recently retired, new to smartphones. Explain technology slowly, without jargon."
+    }
+   },
+   {
+    "say": "See the pattern? Your role, your situation, and what you're trying to get done. You don't need to write an essay. Three or four sentences is plenty.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Your role",
+      "Your situation",
+      "Your goal right now"
+     ]
+    }
+   },
+   {
+    "say": "Chapter five. Step two. Tell it how to answer. This is where most people get the biggest upgrade.",
+    "shot": {
+     "k": "chapter",
+     "n": 5,
+     "t": "Step 2 · How to answer"
+    }
+   },
+   {
+    "say": "By default, answers tend to be long, polite, and full of warm-up sentences before the useful part. You can change that with a few plain lines.",
+    "shot": {
+     "k": "broll",
+     "q": "man glasses computer",
+     "cap": "Long answers by default",
+     "clip": "38355"
+    }
+   },
+   {
+    "say": "Here's a version you can copy. I'll type it in, then explain each line.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "zoom",
+       "traits",
+       1.5
+      ],
+      [
+       "type",
+       "traits",
+       "Be direct and use simple words.\nGive the answer first, then explain.\nUse short bullet points.\nIf you're not sure, say so."
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Line one. Be direct and use simple words. That cuts the fluff and the fancy vocabulary.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hlline",
+       "traits",
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Line two. Give the answer first, then explain. So you don't have to scroll through three paragraphs to find the one thing you asked for.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hlline",
+       "traits",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Line three. Use short bullet points. Much easier to read on a phone, and easier to come back to later.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hlline",
+       "traits",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And line four is the one that matters most. If you're not sure, say so.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hlline",
+       "traits",
+       3
+      ],
+      [
+       "zoom",
+       "traits",
+       1.6
+      ]
+     ]
+    }
+   },
+   {
+    "say": "AI tools can sound confident even when they're wrong. This line tells it to admit when it doesn't know, instead of filling the gap with something that only sounds right. It doesn't make it perfect, so still double-check anything important.",
+    "shot": {
+     "k": "card",
+     "type": "check",
+     "big": "LESS MAKING THINGS UP",
+     "sub": "it's told to admit when it's unsure · still double-check"
+    }
+   },
+   {
+    "say": "You can add your own style rules too. Maybe you want examples in every answer. Maybe you want it to skip the warnings you've already heard. Maybe you want answers under a hundred words unless you ask for more.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Optional extra rules",
+     "items": [
+      "Give one example in every answer",
+      "Skip warnings I've already heard",
+      "Under 100 words unless I ask for more"
+     ]
+    }
+   },
+   {
+    "say": "Keep each rule short and clear. A list of simple rules works better than one long paragraph.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "SHORT RULES WIN",
+     "sub": "a list beats one long paragraph"
+    }
+   },
+   {
+    "say": "And if you're learning something, you can flip the style. Explain it like I'm new to this. Check that I understood before moving on. That turns ChatGPT into a patient tutor instead of an answer machine.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "For learning",
+     "items": [
+      "Explain it like I'm new to this",
+      "Check I understood before moving on"
+     ]
+    }
+   },
+   {
+    "say": "If you use it for work emails, try: match my tone, keep it friendly but professional, and avoid buzzwords I'd never use. Small rules like that make the writing sound more like you.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "For work writing",
+     "items": [
+      "Match my tone",
+      "Friendly but professional",
+      "Avoid buzzwords I don't use"
+     ]
+    }
+   },
+   {
+    "say": "Chapter six. Step three. One line that makes big answers much better.",
+    "shot": {
+     "k": "chapter",
+     "n": 6,
+     "t": "Step 3 · The 3-questions line"
+    }
+   },
+   {
+    "say": "In the last box, type this. Before you answer something big, ask me up to three questions you need to do it well.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "zoom",
+       "more",
+       1.5
+      ],
+      [
+       "type",
+       "more",
+       "Before you answer something big, ask me up to 3 questions you need to do it well."
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Why does this work? Because for big requests, like a meal plan, a budget, a cover letter, or a trip, the best answer depends on details only you know.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Big requests",
+     "items": [
+      "Meal plan",
+      "Budget",
+      "Cover letter",
+      "Trip plan"
+     ]
+    }
+   },
+   {
+    "say": "Without this line, it guesses those details. With it, it stops and asks first. Your schedule, your budget, your goal. Then the answer actually fits your life.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "ASK FIRST",
+     "sub": "then the answer fits your life"
+    }
+   },
+   {
+    "say": "I said up to three on purpose. Without a limit, some answers turn into a long list of questions before you get anything useful.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "UP TO 3",
+     "sub": "a limit keeps it quick"
+    }
+   },
+   {
+    "say": "Small requests, like fixing a sentence or explaining a word, still get answered right away. It only asks when the task is big enough to need it.",
+    "shot": {
+     "k": "broll",
+     "q": "woman working home",
+     "clip": "21251"
+    }
+   },
+   {
+    "say": "Here are three more lines that work really well in that last box. Pick the ones that fit you.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "3 MORE POWER LINES",
+     "sub": "pick the ones that fit you"
+    }
+   },
+   {
+    "say": "One. When there are different ways to do something, give me two options and tell me which one you'd pick. Now you get a recommendation, not just a list.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "When there are different ways to do something, give me 2 options and say which you'd pick."
+    }
+   },
+   {
+    "say": "Two. When you give me steps, number them and keep each step to one action. Perfect for anything technical, like settings on your phone.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "When you give me steps, number them, one action per step."
+    }
+   },
+   {
+    "say": "Three. Use my units and my country. For example: I'm in the United States, use dollars and Fahrenheit. That saves a lot of converting.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "I'm in the United States. Use dollars, miles and Fahrenheit."
+    }
+   },
+   {
+    "say": "Chapter seven. Two settings that sit right next to custom instructions on the same page.",
+    "shot": {
+     "k": "chapter",
+     "n": 7,
+     "t": "Style and memory"
+    }
+   },
+   {
+    "say": "Depending on your version, you may see a personality or style option. It changes the general tone, like more friendly or more to the point. It's optional. Your custom instructions still do the heavy lifting.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "personality"
+      ],
+      [
+       "zoom",
+       "personality",
+       1.4
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "You'll also see Memory. Memory is different. Custom instructions are what you write on purpose. Memory is what ChatGPT picks up from your chats over time, when it's turned on.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "hl",
+       "memory"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The easy way to think about it: custom instructions are your rules. Memory is its notes. You control both, and you can open Manage memories to see or delete what it saved.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Two different things",
+     "items": [
+      "Custom instructions = your rules",
+      "Memory = its notes about you",
+      "You can view and delete memories"
+     ]
+    }
+   },
+   {
+    "say": "If you share sensitive things in chat, it's worth checking that memory list now and then, and removing anything you don't want saved.",
+    "shot": {
+     "k": "broll",
+     "q": "woman researching computer",
+     "cap": "Check your memory list",
+     "clip": "43246"
+    }
+   },
+   {
+    "say": "Chapter eight. What not to put in there.",
+    "shot": {
+     "k": "chapter",
+     "n": 8,
+     "t": "What never to add"
+    }
+   },
+   {
+    "say": "This box is added to every chat, so treat it like something you'd write on a form, not in a diary.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "KEEP IT GENERAL",
+     "sub": "like a form, not a diary"
+    }
+   },
+   {
+    "say": "Never add passwords, bank or card numbers, your home address, your ID numbers, or medical records. The AI doesn't need any of that to give you better answers.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Never add",
+     "bad": true,
+     "items": [
+      "Passwords",
+      "Bank or card numbers",
+      "Home address",
+      "ID numbers",
+      "Medical records"
+     ]
+    }
+   },
+   {
+    "say": "Nurse working night shifts is helpful. Your hospital's name and your exact address are not. General context gives you all the benefit with much less risk.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Good vs. too much",
+     "items": [
+      "✓ Nurse on night shifts",
+      "✗ Hospital name + home address"
+     ]
+    }
+   },
+   {
+    "say": "Also, if you share a device with someone else, they'll see this too. So write it as if anyone using that account could read it.",
+    "shot": {
+     "k": "broll",
+     "q": "business people meeting",
+     "clip": "8835"
+    }
+   },
+   {
+    "say": "Chapter nine. Save it, and test that it works.",
+    "shot": {
+     "k": "chapter",
+     "n": 9,
+     "t": "Save and test"
+    }
+   },
+   {
+    "say": "Click Save. Now here's the part people miss. Custom instructions apply to new chats. Not the chat you already have open.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "click",
+       "save"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "So click New chat to start fresh.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "click",
+       "newchat"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Test one. Ask it: what do you know about how I like answers? If it repeats your rules back, direct, answer first, bullet points, it's working.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "ask",
+       "What do you know about how I like answers?"
+      ],
+      [
+       "reply",
+       "You like answers that are:\n• Direct, in simple words\n• Answer first, then the explanation\n• Short bullet points\n• Honest when I'm not sure"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Test two. Ask the same question from the start of this video. Give me a meal plan for this week.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "clear"
+      ],
+      [
+       "ask",
+       "Give me a meal plan for this week"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "This time it asks first. How much time do you have after a night shift? What's your weekly budget? Any foods the kids won't eat?",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "reply",
+       "Quick questions first:\n1. How many minutes can you cook after a night shift?\n2. What's your weekly food budget?\n3. Any foods your kids won't eat?"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "You answer in one line, and the plan you get is quick, cheap, and built around your shifts. That's the difference two minutes of setup makes.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "ask",
+       "20 minutes, $80 a week, no fish"
+      ],
+      [
+       "reply",
+       "Got it. Night-shift plan, about $80:\n• Sheet-pan chicken + rice (cook once, eat twice)\n• Bean and cheese quesadillas (10 min)\n• Big pot of chili for 3 meals"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Test three. Ask it to explain something you already know well. If the answer is short, clear, and starts with the point, your rules are doing their job.",
+    "shot": {
+     "k": "broll",
+     "q": "woman finishes computer",
+     "clip": "42653"
+    }
+   },
+   {
+    "say": "What if it ignores your rules? First, check that you clicked Save and that the setting is switched on. Some versions have a toggle to enable it for new chats.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "click",
+       "profile"
+      ],
+      [
+       "click",
+       "settings"
+      ],
+      [
+       "click",
+       "tab_personalization"
+      ],
+      [
+       "hl",
+       "enable"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Second, make sure you're in a new chat. And third, shorten your rules. If one rule keeps getting ignored, move it to the top and make it clearer.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Saved + switched on?",
+      "Testing in a new chat?",
+      "Shorten, put the key rule first"
+     ]
+    }
+   },
+   {
+    "say": "And remember, you can always override it in the moment. If you want a long, detailed answer today, just ask for one. Your instructions are a starting point, not a cage.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "close"
+      ],
+      [
+       "clear"
+      ],
+      [
+       "typeonly",
+       "Today, give me a long, detailed answer: how do vaccines work?"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "One more real example. Ask it to help you write a message to your kid's teacher about missing school.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "clear"
+      ],
+      [
+       "ask",
+       "Help me write a message to my kid's teacher. She missed school yesterday."
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Before setup, you'd get a long, formal letter. Now you get a short, friendly message you can send from your phone in ten seconds, because it knows you're busy and you like things short.",
+    "shot": {
+     "k": "app",
+     "app": "gpt",
+     "acts": [
+      [
+       "reply",
+       "Here's a short one:\n\nHi Ms. Lopez, Mia was home sick yesterday. Could you share anything she missed? Thanks so much!\n\nWant it more formal?"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Chapter ten. This isn't just a ChatGPT trick. Claude has the same idea.",
+    "shot": {
+     "k": "chapter",
+     "n": 10,
+     "t": "Claude"
+    }
+   },
+   {
+    "say": "In Claude, click your name or initials, then Settings.",
+    "shot": {
+     "k": "app",
+     "app": "claude",
+     "acts": [
+      [
+       "click",
+       "profile"
+      ],
+      [
+       "click",
+       "settings"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Look for the box about personal preferences. It asks what personal preferences Claude should consider in its responses.",
+    "shot": {
+     "k": "app",
+     "app": "claude",
+     "acts": [
+      [
+       "hl",
+       "prefs"
+      ],
+      [
+       "zoom",
+       "prefs",
+       1.4
+      ]
+     ]
+    }
+   },
+   {
+    "say": "You can paste a short version of the same text. Who you are, how you want answers, and the three-questions line, all in one box.",
+    "shot": {
+     "k": "app",
+     "app": "claude",
+     "acts": [
+      [
+       "type",
+       "prefs",
+       "I'm a nurse on night shifts with two kids. Be direct, answer first, use short bullet points, and ask me up to 3 questions before big answers."
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Save it, start a new chat, and run the same test. What do you know about how I like answers?",
+    "shot": {
+     "k": "app",
+     "app": "claude",
+     "acts": [
+      [
+       "click",
+       "save"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Chapter eleven. Gemini has a version of this too.",
+    "shot": {
+     "k": "chapter",
+     "n": 11,
+     "t": "Gemini"
+    }
+   },
+   {
+    "say": "Open Settings and look for Saved info. Depending on your version, it may be called personal context or something similar.",
+    "shot": {
+     "k": "app",
+     "app": "gemini",
+     "acts": [
+      [
+       "click",
+       "settings"
+      ],
+      [
+       "click",
+       "savedinfo"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Add your information there, the same text, in plain sentences. Gemini can then use it in future chats.",
+    "shot": {
+     "k": "app",
+     "app": "gemini",
+     "acts": [
+      [
+       "click",
+       "add"
+      ],
+      [
+       "type",
+       "saved",
+       "I'm a nurse on night shifts with two kids. Be direct, answer first, use short bullet points, and ask me up to 3 questions before big answers."
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Again, menu names can differ between versions and countries. If you don't see it, search the help page for saved info.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "NAMES CAN DIFFER",
+     "sub": "search help for saved info"
+    }
+   },
+   {
+    "say": "The nice part is you only have to write your text once. Keep it in a note on your phone, and paste it into any AI tool you use.",
+    "shot": {
+     "k": "broll",
+     "q": "young man phone",
+     "cap": "Write once · paste anywhere",
+     "clip": "47207"
+    }
+   },
+   {
+    "say": "Chapter twelve. Two pro tips and the most common mistakes.",
+    "shot": {
+     "k": "chapter",
+     "n": 12,
+     "t": "Pro tips and mistakes"
+    }
+   },
+   {
+    "say": "Pro tip one. If you use AI for very different things, like work and home, many tools let you create projects with their own instructions.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Separate instructions",
+     "items": [
+      "Work project: formal, detailed",
+      "Home project: quick, casual"
+     ]
+    }
+   },
+   {
+    "say": "Your work project can say: be formal and detailed. Your home project can say: keep it quick and casual. Each one only applies inside that project.",
+    "shot": {
+     "k": "broll",
+     "q": "open office space",
+     "clip": "914"
+    }
+   },
+   {
+    "say": "Pro tip two. Update your instructions every few months. New job, new goal, new habits. It takes ten seconds, and the AI keeps up with your life.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "UPDATE IT",
+     "sub": "every few months · 10 seconds"
+    }
+   },
+   {
+    "say": "Now the mistakes. Mistake one. Writing too much. A wall of text with twenty rules makes it harder for the AI to know what matters most. Keep it to the essentials.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 1",
+     "bad": true,
+     "items": [
+      "20 rules in one wall of text"
+     ]
+    }
+   },
+   {
+    "say": "Mistake two. Rules that fight each other. Be very detailed and keep it under fifty words can't both be true. Pick one.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 2",
+     "bad": true,
+     "items": [
+      "Very detailed",
+      "Under 50 words"
+     ]
+    }
+   },
+   {
+    "say": "Mistake three. Testing in an old chat and thinking it didn't work. Always test in a brand-new chat.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "TEST IN A NEW CHAT",
+     "sub": "old chats don't pick it up"
+    }
+   },
+   {
+    "say": "And mistake four. Adding private details you'd never post online. Keep it general.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 4",
+     "bad": true,
+     "items": [
+      "Private details you'd never post"
+     ]
+    }
+   },
+   {
+    "say": "Before the recap, here's the full template one more time. Pause the video and copy it, then swap in your own details.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "What you do (example)",
+     "items": [
+      "My role: nurse on night shifts",
+      "My situation: two kids, busy weeks",
+      "My goal: save money, cook healthy"
+     ]
+    }
+   },
+   {
+    "say": "For the traits box: be direct and use simple words. Answer first, then explain. Short bullet points. If you're not sure, say so.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Traits box (copy)",
+     "items": [
+      "Be direct, simple words",
+      "Answer first, then explain",
+      "Short bullet points",
+      "If you're not sure, say so"
+     ]
+    }
+   },
+   {
+    "say": "And for the last box: before you answer something big, ask me up to three questions you need to do it well. Plus any of the power lines you liked.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Anything else (copy)",
+     "items": [
+      "Ask me up to 3 questions before big answers",
+      "Give 2 options + your pick",
+      "Number steps, one action each"
+     ]
+    }
+   },
+   {
+    "say": "Here's a quick challenge. Set up your custom instructions today, then come back and tell me in the comments what changed in your answers. I read them, and the best tips might end up in a future video.",
+    "shot": {
+     "k": "broll",
+     "q": "woman working home",
+     "clip": "49925",
+     "cap": "Tell me in the comments"
+    }
+   },
+   {
+    "say": "And if you found even one useful line in this video, save it to a playlist, so the template is easy to find the next time you set up a new AI tool.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "SAVE THIS VIDEO",
+     "sub": "the template, ready next time"
+    }
+   },
+   {
+    "say": "Let's recap. Find Personalization in Settings. Tell it who you are in three or four sentences. Tell it how to answer with a few short rules.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Settings → Personalization",
+      "Who you are: 3–4 sentences",
+      "How to answer: short rules"
+     ]
+    }
+   },
+   {
+    "say": "Add the three-questions line. Keep private details out. Save, and test in a new chat.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "The 3-questions line",
+      "No private details",
+      "Save + test in a new chat"
+     ]
+    }
+   },
+   {
+    "say": "Do it right now, before you forget. It takes two minutes, and every answer after that gets better.",
+    "shot": {
+     "k": "broll",
+     "q": "woman working home",
+     "cap": "Do it now · 2 minutes",
+     "clip": "49925"
+    }
+   },
+   {
+    "say": "Subscribe for a new hidden AI setting every week, and send this to the friend who still talks to ChatGPT like a stranger.",
+    "shot": {
+     "k": "cta"
+    }
+   }
+  ]
+ },
+ {
+  "id": "tut_ml01_zero_based_budget",
+  "channel": "ml",
+  "format": "tutorial",
+  "title": "Build a Zero-Based Budget in Google Sheets: Full Step-by-Step Tutorial (Free)",
+  "scenes": [
+   {
+    "say": "Payday comes, and a week later the money is just gone. You didn't buy anything big. So where did it go?",
+    "shot": {
+     "k": "broll",
+     "q": "worried woman bills",
+     "cap": "Where did my money go?",
+     "clip": "18299"
+    }
+   },
+   {
+    "say": "Today we'll build a simple budget in Google Sheets, step by step, right here on screen. It's free, you don't need a finance degree, and you'll finish with a sheet you can use every single month.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "open"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "We'll set up the columns, list every place your money goes, use one formula that keeps the whole budget honest, and make overspending turn red automatically.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Set up the columns",
+      "List where money goes",
+      "One formula that keeps it honest",
+      "Overspending turns red"
+     ]
+    }
+   },
+   {
+    "say": "Then I'll show you how to fix a month that goes wrong, how to handle bills that only come once a year, and how to start next month in ten seconds.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Fix a month that goes wrong",
+      "Once-a-year bills",
+      "Next month in 10 seconds"
+     ]
+    }
+   },
+   {
+    "say": "If you want more money tips in plain English, subscribe and hit like. It really helps the channel.",
+    "shot": {
+     "k": "cta"
+    }
+   },
+   {
+    "say": "Chapter one. The method, in plain English.",
+    "shot": {
+     "k": "chapter",
+     "n": 1,
+     "t": "The method"
+    }
+   },
+   {
+    "say": "This method is called a zero-based budget. It sounds fancy. It's not. It means every dollar gets a job, before the month starts.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "EVERY DOLLAR",
+     "sub": "gets a job before the month starts"
+    }
+   },
+   {
+    "say": "Rent is a job. Groceries is a job. Savings is a job. Even fun money is a job. The point is that nothing is left floating around without a plan.",
+    "shot": {
+     "k": "broll",
+     "q": "woman counting cash",
+     "cap": "Every dollar gets a job",
+     "clip": "23524"
+    }
+   },
+   {
+    "say": "Here's the rule. Your income, minus everything you plan, should equal zero.",
+    "shot": {
+     "k": "card",
+     "type": "math",
+     "lines": [
+      "Income − Plan",
+      "= $0 unassigned"
+     ]
+    }
+   },
+   {
+    "say": "And that does not mean zero dollars in your bank account. It means zero dollars without a plan. Your savings are still there. They just have a name now.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "NOT $0 IN THE BANK",
+     "sub": "$0 without a plan"
+    }
+   },
+   {
+    "say": "Why does this work better than just trying to spend less? Because money with no job gets spent on little things. A coffee here, a delivery fee there. And at the end of the month, you can't remember where it went.",
+    "shot": {
+     "k": "broll",
+     "q": "man coffee shop phone",
+     "clip": "16225"
+    }
+   },
+   {
+    "say": "When every dollar has a job, those little leaks have nowhere to hide. You see them, and you decide on purpose.",
+    "shot": {
+     "k": "card",
+     "type": "check",
+     "big": "NO HIDDEN LEAKS",
+     "sub": "you decide on purpose"
+    }
+   },
+   {
+    "say": "Chapter two. Set up the sheet.",
+    "shot": {
+     "k": "chapter",
+     "n": 2,
+     "t": "Set up the sheet"
+    }
+   },
+   {
+    "say": "Open Google Sheets and start a blank spreadsheet. A quick shortcut: type sheets dot new into your browser and it opens a fresh one instantly.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "urltype",
+       "sheets.new"
+      ],
+      [
+       "open"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Step one. Type four headers across the top row. In A1, type Category.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "A1",
+       "Category"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "In B1, Planned. In C1, Actual. And in D1, Left.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "B1",
+         "Planned"
+        ],
+        [
+         "C1",
+         "Actual"
+        ],
+        [
+         "D1",
+         "Left"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Planned is what you decide at the start of the month. Actual is what you really spend. And Left is the difference. We'll fill that in with a formula later.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "B1:D1"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Let's make the headers stand out. Select row one and make it bold.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "selrow",
+       "1"
+      ],
+      [
+       "bold",
+       "1"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Then click View, Freeze, and one row. Now the headers stay on screen when you scroll down.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "freeze"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Step two. Off to the side, in cell F1, type Income.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "F1",
+       "Income"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "In G1, type what you take home this month, after tax. Not your salary before tax. The money that actually lands in your account. For this example, three thousand dollars.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "G1",
+       "3000"
+      ],
+      [
+       "zoom",
+       "G1",
+       1.8
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "If your paycheck changes from month to month, use your lowest normal month. I'll come back to that tip later.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "INCOME CHANGES?",
+     "sub": "use your lowest normal month"
+    }
+   },
+   {
+    "say": "Chapter three. List where your money goes.",
+    "shot": {
+     "k": "chapter",
+     "n": 3,
+     "t": "Every category"
+    }
+   },
+   {
+    "say": "Step three. Down column A, list every place your money goes. Start with the must-pays, the bills that keep a roof over your head and the lights on.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "sel",
+       "A2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Rent. Utilities. Groceries. Transport. And your minimum debt payments.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "A2",
+         "Rent"
+        ],
+        [
+         "A3",
+         "Utilities"
+        ],
+        [
+         "A4",
+         "Groceries"
+        ],
+        [
+         "A5",
+         "Transport"
+        ],
+        [
+         "A6",
+         "Minimum debt payments"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Those come first for a reason. If money is tight, these get paid before anything else.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "A2:A6"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now add the things people forget. Phone. Subscriptions. Gifts. Car repairs. And savings.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "A7",
+         "Phone"
+        ],
+        [
+         "A8",
+         "Subscriptions"
+        ],
+        [
+         "A9",
+         "Gifts"
+        ],
+        [
+         "A10",
+         "Car repairs"
+        ],
+        [
+         "A11",
+         "Savings"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Yes, savings is a category. Treat it like a bill you pay to yourself. If you wait to save whatever is left at the end of the month, there's usually nothing left.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "PAY YOURSELF",
+     "sub": "savings is a bill, not a leftover"
+    }
+   },
+   {
+    "say": "Gifts and car repairs are on the list because they always happen, just not every month. Birthdays come every year. Cars always need something eventually. These are the bills that wreck budgets when you pretend they won't come.",
+    "shot": {
+     "k": "broll",
+     "q": "car mechanic",
+     "cap": "Not monthly, but they always come",
+     "clip": "4716"
+    }
+   },
+   {
+    "say": "Here's the trick for once-a-year costs. Take the yearly amount and divide by twelve. If your car registration and an oil change come to about two hundred forty dollars a year, that's twenty dollars a month.",
+    "shot": {
+     "k": "card",
+     "type": "math",
+     "lines": [
+      "$240 a year ÷ 12",
+      "= $20 a month"
+     ]
+    }
+   },
+   {
+    "say": "Put that monthly amount in your budget every month, so when the bill shows up, the money is already waiting.",
+    "shot": {
+     "k": "card",
+     "type": "check",
+     "big": "MONEY WAITING",
+     "sub": "when the yearly bill arrives"
+    }
+   },
+   {
+    "say": "Look through your bank app for anything else you pay regularly. Gym, pet food, school costs, haircuts. If it happens, it gets a row.",
+    "shot": {
+     "k": "broll",
+     "q": "woman phone banking app",
+     "cap": "If it happens, it gets a row",
+     "clip": "38481"
+    }
+   },
+   {
+    "say": "While you're in the bank app, look for the three classic leaks: subscriptions you forgot about, delivery fees, and small daily purchases like coffee or snacks. They're tiny one at a time, and huge over a month.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Classic leaks",
+     "bad": true,
+     "items": [
+      "Forgotten subscriptions",
+      "Delivery and service fees",
+      "Small daily purchases"
+     ]
+    }
+   },
+   {
+    "say": "Add up a week of small purchases and multiply by four. Most people are surprised by that number. If it's big, it deserves its own row, so you can plan it on purpose.",
+    "shot": {
+     "k": "card",
+     "type": "math",
+     "lines": [
+      "1 week of small buys × 4",
+      "= the real monthly cost"
+     ]
+    }
+   },
+   {
+    "say": "Chapter four. Plan an amount for each one.",
+    "shot": {
+     "k": "chapter",
+     "n": 4,
+     "t": "Plan each line"
+    }
+   },
+   {
+    "say": "Step four. In column B, type how much you plan for each category this month.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "sel",
+       "B2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Rent is easy. It's the same every month. Twelve hundred.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "B2",
+       "1200"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "For the rest, open last month's bank statement and use real numbers. Be realistic, not hopeful. If you spent four hundred on groceries last month, don't write two hundred and hope.",
+    "shot": {
+     "k": "broll",
+     "q": "man reviewing bills",
+     "cap": "Realistic, not hopeful",
+     "clip": "46994"
+    }
+   },
+   {
+    "say": "No statement handy, or this is your very first budget? That's fine. Make your best guess now, and adjust next month once you have real numbers. A rough plan beats no plan.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "FIRST TIME?",
+     "sub": "guess now · adjust next month"
+    }
+   },
+   {
+    "say": "Utilities one-eighty. Groceries four hundred. Transport two-fifty. Minimum debt payments two hundred.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "B3",
+         "180"
+        ],
+        [
+         "B4",
+         "400"
+        ],
+        [
+         "B5",
+         "250"
+        ],
+        [
+         "B6",
+         "200"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Phone sixty. Subscriptions forty. Gifts fifty. Car repairs one-twenty. And savings two hundred.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "B7",
+         "60"
+        ],
+        [
+         "B8",
+         "40"
+        ],
+        [
+         "B9",
+         "50"
+        ],
+        [
+         "B10",
+         "120"
+        ],
+        [
+         "B11",
+         "200"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "To make the numbers look like money, select columns B, C and D, then click Format, Number, Currency.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "selcols",
+       "B:D"
+      ],
+      [
+       "currency"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Chapter five. The one formula that keeps the budget honest.",
+    "shot": {
+     "k": "chapter",
+     "n": 5,
+     "t": "The magic cell"
+    }
+   },
+   {
+    "say": "Step five. In F2, type Left to assign.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "F2",
+       "Left to assign"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now in G2, type this formula. Equals G1, minus SUM, open bracket, B2 colon B20, close bracket. Then press Enter.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "zoom",
+       "G2",
+       1.6
+      ],
+      [
+       "cell",
+       "G2",
+       "=G1-SUM(B2:B20)"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "In plain English, that says: take my income, and subtract everything I've planned in column B.",
+    "shot": {
+     "k": "card",
+     "type": "quote",
+     "text": "=G1-SUM(B2:B20)  →  income minus everything planned"
+    }
+   },
+   {
+    "say": "I used B2 to B20 instead of B2 to B11 on purpose. That leaves room to add more categories later without fixing the formula.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "unzoom"
+      ],
+      [
+       "hl",
+       "B2:B20"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Right now it says three hundred dollars. That's three hundred dollars that still has no job. Your goal is to bring that number to exactly zero.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "zoom",
+       "G2",
+       2
+      ],
+      [
+       "hl",
+       "G2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Chapter six. Getting to zero.",
+    "shot": {
+     "k": "chapter",
+     "n": 6,
+     "t": "Getting to zero"
+    }
+   },
+   {
+    "say": "If the number is above zero, like our three hundred, give it a job. Don't leave it floating, because floating money is exactly the money that disappears.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "unzoom"
+      ],
+      [
+       "hl",
+       "G2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Good jobs for extra money: an extra debt payment, your emergency fund, or something you're saving up for, like a holiday or a new laptop.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Good jobs for extra money",
+     "items": [
+      "Extra debt payment",
+      "Emergency fund",
+      "A goal: holiday, laptop"
+     ]
+    }
+   },
+   {
+    "say": "Let's add a new row. Emergency fund, three hundred.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "A12",
+         "Emergency fund"
+        ],
+        [
+         "B12",
+         "300"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And look. Left to assign is now zero. Every single dollar has a job.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "zoom",
+       "G2",
+       2
+      ],
+      [
+       "hl",
+       "G2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now, what if the number is below zero? That means you planned to spend more than you earn. That's not a disaster. It's information.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "BELOW ZERO?",
+     "sub": "you planned more than you earn"
+    }
+   },
+   {
+    "say": "Go down the list and cut. Start with the wants, like subscriptions or eating out, before the needs. Lower a line, watch the number move, and stop when you hit exactly zero.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Cut wants before needs",
+      "Lower one line",
+      "Stop at exactly $0"
+     ]
+    }
+   },
+   {
+    "say": "A simple order that works for most people: first the must-pays, then minimum debt payments, then a small emergency fund, then everything else.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Must-pays",
+      "Minimum debt payments",
+      "Small emergency fund",
+      "Everything else"
+     ]
+    }
+   },
+   {
+    "say": "Many people who try this for the first time find subscriptions they forgot they were paying for. Canceling just two of those can fix a negative number.",
+    "shot": {
+     "k": "broll",
+     "q": "woman laptop credit card",
+     "cap": "Forgotten subscriptions",
+     "clip": "28723"
+    }
+   },
+   {
+    "say": "If you still can't reach zero after cutting the wants, that's a sign the problem isn't spending. It's income or a big fixed bill. And that's worth knowing too.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "STILL BELOW?",
+     "sub": "it may be income or a big fixed bill"
+    }
+   },
+   {
+    "say": "Chapter seven. Track what you really spend.",
+    "shot": {
+     "k": "chapter",
+     "n": 7,
+     "t": "Track it"
+    }
+   },
+   {
+    "say": "Step six. During the month, type what you actually spend in column C.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "unzoom"
+      ],
+      [
+       "sel",
+       "C2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "You don't need to do it every day. Once a week is enough. Five minutes on a Sunday with your bank app open.",
+    "shot": {
+     "k": "broll",
+     "q": "sunday coffee laptop",
+     "cap": "5 minutes every Sunday",
+     "clip": "43259"
+    }
+   },
+   {
+    "say": "One small tip while you track. Decide what counts in each category and stick to it. If you buy shampoo at the grocery store, does it go in groceries or household? Either is fine. Just be consistent, so the numbers mean something.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "BE CONSISTENT",
+     "sub": "same purchase · same category · every time"
+    }
+   },
+   {
+    "say": "Let's say by the end of the month: rent twelve hundred. Utilities one sixty-five. Groceries four fifty-five. Transport two-thirty.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "C2",
+         "1200"
+        ],
+        [
+         "C3",
+         "165"
+        ],
+        [
+         "C4",
+         "455"
+        ],
+        [
+         "C5",
+         "230"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Debt two hundred. Phone sixty. Subscriptions forty. Gifts thirty. Car repairs zero. Savings two hundred. Emergency fund three hundred.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cells",
+       [
+        [
+         "C6",
+         "200"
+        ],
+        [
+         "C7",
+         "60"
+        ],
+        [
+         "C8",
+         "40"
+        ],
+        [
+         "C9",
+         "30"
+        ],
+        [
+         "C10",
+         "0"
+        ],
+        [
+         "C11",
+         "200"
+        ],
+        [
+         "C12",
+         "300"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now the Left column. In D2, type: equals B2 minus C2. Planned minus actual.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "D2",
+       "=B2-C2"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Then grab the little square in the corner of the cell, called the fill handle, and drag it down to row twelve. Or just double-click it.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "fill",
+       "D2",
+       "D12"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Now every row shows what's left in that category. Car repairs still has a hundred twenty. Utilities has fifteen. But groceries shows minus fifty-five.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "D2:D12"
+      ],
+      [
+       "zoom",
+       "D4",
+       1.6
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Minus fifty-five means you overspent groceries by fifty-five dollars. And right now, it's easy to miss. Let's fix that.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "D4"
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Chapter eight. Make overspending turn red.",
+    "shot": {
+     "k": "chapter",
+     "n": 8,
+     "t": "Make leaks turn red"
+    }
+   },
+   {
+    "say": "Step seven. Select column D by clicking the letter D at the top.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "selcol",
+       "D"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Click Format, then Conditional formatting. A panel opens on the right.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "menu",
+       "Format"
+      ],
+      [
+       "item",
+       "Conditional formatting"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Under Format cells if, choose Less than. In the value box, type zero.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cf",
+       "Less than",
+       "0"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Under Formatting style, pick a red fill, and click Done.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cfred"
+      ],
+      [
+       "cfdone"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And there it is. Groceries turns red. Any category you overspend now lights up the same week, not at the end of the month when it's too late.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "zoom",
+       "D4",
+       1.7
+      ],
+      [
+       "hl",
+       "D4"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "This is the best part of the whole sheet. You don't have to read every number. You just look for red.",
+    "shot": {
+     "k": "card",
+     "type": "check",
+     "big": "JUST LOOK FOR RED",
+     "sub": "no need to read every number"
+    }
+   },
+   {
+    "say": "Chapter nine. Add totals so you can see the big picture.",
+    "shot": {
+     "k": "chapter",
+     "n": 9,
+     "t": "Totals"
+    }
+   },
+   {
+    "say": "Scroll down a little. In A21, type Total. In B21, type equals SUM of B2 to B20. And in C21, equals SUM of C2 to C20. I'm using row twenty-one on purpose, so the total sits below the budget and never gets counted twice by our left-to-assign formula.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "unzoom"
+      ],
+      [
+       "cells",
+       [
+        [
+         "A21",
+         "Total"
+        ],
+        [
+         "B21",
+         "=SUM(B2:B20)"
+        ],
+        [
+         "C21",
+         "=SUM(C2:C20)"
+        ]
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Planned total, three thousand. Actual total, two thousand eight hundred eighty. So even with the grocery overspend, you finished the month a hundred twenty under plan.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "B21:C21"
+      ],
+      [
+       "zoom",
+       "B21",
+       1.6
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "That's the kind of thing you'd never notice without a sheet. One red line doesn't mean the whole month went wrong.",
+    "shot": {
+     "k": "broll",
+     "q": "happy woman laptop",
+     "cap": "One red line ≠ a bad month",
+     "clip": "4876"
+    }
+   },
+   {
+    "say": "Chapter ten. What to do when a line goes red.",
+    "shot": {
+     "k": "chapter",
+     "n": 10,
+     "t": "Fixing a red line"
+    }
+   },
+   {
+    "say": "A red line doesn't mean you failed. It means real life happened. Prices went up, a friend's birthday came early, you hosted dinner. It happens to everyone.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "RED ≠ FAILED",
+     "sub": "real life happened"
+    }
+   },
+   {
+    "say": "The fix is simple. Move money from another category to cover it, so the plan still adds up to zero.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "MOVE THE MONEY",
+     "sub": "so the plan still adds up to zero"
+    }
+   },
+   {
+    "say": "Car repairs has a hundred twenty and nothing happened to the car this month. So take fifty-five from car repairs. Change it from one-twenty to sixty-five.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "B10",
+       "65"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "And raise groceries from four hundred to four fifty-five.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "B4",
+       "455"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The red is gone. And look at Left to assign. Still zero. You didn't break the budget, you adjusted it. That's the whole skill.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "hl",
+       "D4"
+      ],
+      [
+       "zoom",
+       "G2",
+       1.8
+      ],
+      [
+       "unzoom"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "If the same line goes red every month, that's a message. The plan is too low. Next month, plan a realistic number for it, and take the difference from somewhere else.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "RED EVERY MONTH?",
+     "sub": "the plan is too low · fix the plan"
+    }
+   },
+   {
+    "say": "Chapter eleven. If your income changes every month.",
+    "shot": {
+     "k": "chapter",
+     "n": 11,
+     "t": "Irregular income"
+    }
+   },
+   {
+    "say": "If you freelance, work shifts, or earn tips, your income moves around. Here's how to handle it.",
+    "shot": {
+     "k": "broll",
+     "q": "delivery driver",
+     "cap": "Freelance · shifts · tips",
+     "clip": "31136"
+    }
+   },
+   {
+    "say": "Build your budget on your lowest normal month. Not your best month. Your lowest normal one.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "LOWEST NORMAL MONTH",
+     "sub": "build the plan on that"
+    }
+   },
+   {
+    "say": "When a better month comes, you'll have extra money to assign. Put it in the emergency fund or toward debt first. That cushion is what gets you through the slow months.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Better month? Extra goes to",
+     "items": [
+      "Emergency fund first",
+      "Then extra debt payments",
+      "Then your goals"
+     ]
+    }
+   },
+   {
+    "say": "Chapter twelve. Next month, in ten seconds.",
+    "shot": {
+     "k": "chapter",
+     "n": 12,
+     "t": "Next month"
+    }
+   },
+   {
+    "say": "First, give this tab a name. Double-click the tab at the bottom and type the month. December.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "renametab",
+       "December"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "When the new month starts, right-click the tab and click Duplicate.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "tabmenu"
+      ],
+      [
+       "item",
+       "Duplicate"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "You get an exact copy, with all your categories, formulas and red rules already in place. Rename it to the new month.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "renametab2",
+       "January"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Then update your income, adjust the planned numbers, and clear column C so you start fresh. Ten seconds, and you're ready.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "cell",
+       "G1",
+       "3000"
+      ],
+      [
+       "clearcol",
+       "C"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Keep the old tabs. After three months, you can flip back and see exactly where your money goes. That's when the real changes start.",
+    "shot": {
+     "k": "broll",
+     "q": "woman writing notebook",
+     "cap": "Keep the old months",
+     "clip": "14604"
+    }
+   },
+   {
+    "say": "Chapter thirteen. Four bonus tips that make this much easier to stick with.",
+    "shot": {
+     "k": "chapter",
+     "n": 13,
+     "t": "Bonus tips"
+    }
+   },
+   {
+    "say": "Bonus tip one. Install the Google Sheets app on your phone. Then you can type a purchase into the Actual column while you're still standing in the store. Ten seconds, and you never fall behind.",
+    "shot": {
+     "k": "broll",
+     "q": "young man phone",
+     "cap": "Track from your phone",
+     "clip": "8875"
+    }
+   },
+   {
+    "say": "Bonus tip two. If you share money with a partner, click the Share button and invite them. You both see the same sheet, and the money talks get a lot calmer when the numbers are right there.",
+    "shot": {
+     "k": "app",
+     "app": "sheet",
+     "acts": [
+      [
+       "share"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "A good habit for couples: a short budget check once a week. Ten minutes, look for red, move money if needed, done. No blame, just numbers.",
+    "shot": {
+     "k": "broll",
+     "q": "couple laptop kitchen",
+     "cap": "10-minute weekly check",
+     "clip": "6083"
+    }
+   },
+   {
+    "say": "Bonus tip three. Use the fifty-thirty-twenty rule as a quick sanity check. It's a popular guideline: about fifty percent of take-home pay on needs, thirty on wants, and twenty on savings and extra debt payments.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "50/30/20 guideline",
+     "items": [
+      "50% needs",
+      "30% wants",
+      "20% savings + extra debt"
+     ]
+    }
+   },
+   {
+    "say": "Your numbers don't have to match it exactly, especially if rent is high where you live. But if your savings line is close to zero, that's the line to grow, a little at a time.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "GROW SAVINGS SLOWLY",
+     "sub": "a little more each month"
+    }
+   },
+   {
+    "say": "Bonus tip four. Build your emergency fund in steps. A common first goal is one thousand dollars. After that, many experts suggest working toward three to six months of essential expenses.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "First goal: $1,000",
+      "Then: 3–6 months of essentials"
+     ]
+    }
+   },
+   {
+    "say": "Keep that money in a separate savings account, so it's not sitting next to your spending money tempting you. Out of sight really does help.",
+    "shot": {
+     "k": "broll",
+     "q": "piggy bank coins",
+     "cap": "Separate account · out of sight",
+     "clip": "47014"
+    }
+   },
+   {
+    "say": "Chapter fourteen. The mistakes that make people quit.",
+    "shot": {
+     "k": "chapter",
+     "n": 14,
+     "t": "Mistakes to avoid"
+    }
+   },
+   {
+    "say": "Mistake one. Making the plan too strict. If you budget zero for fun, you'll break it in week one and give up. Give yourself a small fun line. It keeps the whole thing alive.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 1",
+     "bad": true,
+     "items": [
+      "$0 for fun → quit in week one"
+     ]
+    }
+   },
+   {
+    "say": "Mistake two. Forgetting irregular costs. Birthdays, car stuff, yearly subscriptions. Use the divide-by-twelve trick.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 2",
+     "bad": true,
+     "items": [
+      "Forgetting yearly bills"
+     ]
+    }
+   },
+   {
+    "say": "Mistake three. Not tracking. A plan without the Actual column is just a wish. Five minutes a week is all it takes.",
+    "shot": {
+     "k": "card",
+     "type": "list",
+     "title": "Mistake 3",
+     "bad": true,
+     "items": [
+      "Plan without tracking = a wish"
+     ]
+    }
+   },
+   {
+    "say": "And mistake four. Expecting the first month to be perfect. It won't be. Month one is for learning. By month three, most people feel in control.",
+    "shot": {
+     "k": "card",
+     "type": "big",
+     "big": "MONTH 1 = LEARNING",
+     "sub": "by month 3 you feel in control"
+    }
+   },
+   {
+    "say": "Let's recap. Four headers and your income. List every category, including savings and once-a-year costs. Plan each line using real numbers.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "4 headers + income",
+      "Every category + yearly costs",
+      "Plan with real numbers"
+     ]
+    }
+   },
+   {
+    "say": "Use the left-to-assign formula and bring it to zero. Track weekly. Red means move money, not give up. And duplicate the tab each month.",
+    "shot": {
+     "k": "card",
+     "type": "steps",
+     "items": [
+      "Left to assign = $0",
+      "Track weekly",
+      "Red = move money",
+      "Duplicate each month"
+     ]
+    }
+   },
+   {
+    "say": "Build it tonight. Your first month won't be perfect. By month three, you'll know exactly where every dollar goes.",
+    "shot": {
+     "k": "broll",
+     "q": "happy couple laptop",
+     "cap": "Build it tonight",
+     "clip": "5513"
+    }
+   },
+   {
+    "say": "This is education, not personal financial advice. Subscribe for one money leak fixed every week.",
+    "shot": {
+     "k": "cta"
+    }
+   }
+  ]
+ }
+]

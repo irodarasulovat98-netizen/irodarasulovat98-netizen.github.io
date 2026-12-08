@@ -1,0 +1,598 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IB;src:url(file:///usr/share/fonts/opentype/inter/InterDisplay-Black.otf)}
+@font-face{font-family:IX;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+@font-face{font-family:IS;src:url(file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf)}
+@font-face{font-family:IR;src:url(file:///usr/share/fonts/opentype/inter/Inter-Regular.otf)}
+@font-face{font-family:IM;src:url(file:///usr/share/fonts/opentype/inter/Inter-Medium.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;overflow:hidden;font-family:IR;color:#111}
+#desk{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#2b3445 0,#141922 60%,#0b0e13 100%)}
+.ml #desk{background:radial-gradient(circle at 50% 30%,#22332a 0,#121a15 60%,#0a0e0b 100%)}
+#cam{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+#win{position:absolute;left:80px;top:46px;width:1760px;height:940px;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+#chrome{height:52px;background:#e9eaee;display:flex;align-items:center;padding:0 18px;gap:9px;border-bottom:1px solid #d5d7dc}
+#chrome i{width:13px;height:13px;border-radius:50%;display:block}
+#url{margin-left:90px;flex:1;max-width:900px;height:32px;border-radius:16px;background:#fff;font:15px IR;color:#333;display:flex;align-items:center;padding:0 18px;gap:10px}
+#url b{font-family:IR;font-weight:normal;color:#8a8f98}
+.app{position:absolute;left:0;top:52px;width:1760px;height:888px;display:none;overflow:hidden}
+.cursor{position:absolute;width:30px;height:30px;z-index:50;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.ripple{position:absolute;width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;border:3px solid rgba(66,133,244,.9);z-index:49}
+.hlbox{position:absolute;border:4px solid #ff9f1c;border-radius:12px;box-shadow:0 0 0 6px rgba(255,159,28,.22);z-index:40;pointer-events:none}
+/* ---- ChatGPT-like */
+#gpt{background:#fff;font-family:IR}
+#gpt .side{position:absolute;left:0;top:0;bottom:0;width:260px;background:#f9f9f9;border-right:1px solid #ececec;padding:14px 10px}
+#gpt .nc{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font:15px IM;color:#222}
+#gpt .nc:hover{background:#ececec}
+#gpt .hist{margin-top:22px;font:13px IM;color:#8e8e8e;padding:0 12px}
+#gpt .hist div{font:14px IR;color:#333;padding:9px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#gpt .prof{position:absolute;left:10px;right:10px;bottom:14px;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font:15px IM}
+.av{width:32px;height:32px;border-radius:50%;background:#6c5ce7;color:#fff;display:flex;align-items:center;justify-content:center;font:15px IX}
+#gpt .main{position:absolute;left:260px;right:0;top:0;bottom:0}
+#gpt .top{height:56px;display:flex;align-items:center;padding:0 24px;font:18px IM;color:#444}
+#gpt .greet{position:absolute;left:0;right:0;top:300px;text-align:center;font:30px IM;color:#222}
+#gpt .msgs{position:absolute;left:0;right:0;top:56px;bottom:120px;overflow:hidden;padding:20px 0}
+#gpt .col{width:820px;margin:0 auto}
+#gpt .u{margin:18px 0 18px auto;max-width:560px;width:max-content;background:#f1f1f1;border-radius:22px;padding:12px 20px;font:18px IR;line-height:1.5}
+#gpt .a{margin:18px 0;font:18px IR;line-height:1.65;white-space:pre-wrap;color:#1a1a1a}
+#gpt .comp{position:absolute;left:50%;bottom:34px;width:820px;margin-left:-410px;min-height:58px;border-radius:28px;border:1px solid #dcdcdc;box-shadow:0 2px 10px rgba(0,0,0,.06);padding:16px 64px 16px 24px;font:18px IR;color:#1a1a1a;background:#fff}
+#gpt .comp.ph{color:#9a9a9a}
+#gpt .send{position:absolute;right:10px;bottom:9px;width:40px;height:40px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font:20px IX}
+.menu{position:absolute;background:#fff;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.06);padding:8px;font:15px IR;color:#222;z-index:20}
+.menu div{padding:10px 16px;border-radius:8px;white-space:nowrap}
+.menu div.on{background:#f0f0f0}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:10}
+.modal{position:absolute;left:50%;top:50%;width:940px;height:680px;margin:-340px 0 0 -470px;background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.25);z-index:11;overflow:hidden}
+.modal h3{font:20px IX;padding:22px 28px;border-bottom:1px solid #eee}
+.modal .x{position:absolute;right:22px;top:20px;font:22px IR;color:#666}
+.modal .nav{position:absolute;left:0;top:69px;bottom:0;width:230px;padding:14px 10px;border-right:1px solid #f0f0f0}
+.modal .nav div{padding:11px 14px;border-radius:10px;font:15px IM;color:#333;margin-bottom:2px}
+.modal .nav div.on{background:#ececec}
+.modal .content{position:absolute;left:230px;right:0;top:69px;bottom:70px;overflow:hidden;padding:0 30px}
+.modal .inner{position:relative;padding:20px 0 40px}
+.modal .foot{position:absolute;left:230px;right:0;bottom:0;height:70px;border-top:1px solid #eee;display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:0 26px}
+.btn{padding:10px 20px;border-radius:999px;font:15px IM;border:1px solid #ddd;background:#fff}
+.btn.dark{background:#111;color:#fff;border-color:#111}
+.row{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #f1f1f1;font:15px IR}
+.sec{font:16px IX;margin:22px 0 4px}
+.lab{font:14px IM;color:#555;margin:16px 0 8px}
+.field{border:1px solid #d9d9d9;border-radius:12px;padding:12px 14px;font:15px IR;line-height:1.55;min-height:46px;white-space:pre-wrap;color:#1a1a1a;background:#fff}
+.field.ta{min-height:104px}
+.field.focus{border-color:#4a8cff;box-shadow:0 0 0 3px rgba(74,140,255,.18)}
+.field .mk{background:#ffe58a;border-radius:4px}
+.tg{width:44px;height:26px;border-radius:13px;background:#10a37f;position:relative;flex:none}
+.tg:after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.dd{border:1px solid #ddd;border-radius:10px;padding:8px 14px;font:15px IM}
+.caret{display:inline-block;width:2px;height:1.15em;background:#111;vertical-align:-3px;margin-left:1px}
+.toast{position:absolute;left:50%;bottom:40px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 22px;border-radius:12px;font:15px IM;z-index:30}
+/* ---- Claude-like */
+#claude{background:#f5f4ef;font-family:IR}
+#claude .side{position:absolute;left:0;top:0;bottom:0;width:250px;background:#efeee8;border-right:1px solid #e3e1d8;padding:18px 14px}
+#claude .side .t{font:20px IX;color:#3d3929;margin-bottom:26px}
+#claude .side .h div{font:14px IR;color:#4a4636;padding:8px 6px}
+#claude .prof{position:absolute;left:14px;right:14px;bottom:16px;display:flex;align-items:center;gap:10px;font:15px IM;color:#3d3929;padding:8px}
+#claude .prof .av{background:#c96442}
+#claude .main{position:absolute;left:250px;right:0;top:0;bottom:0}
+#claude .hello{position:absolute;left:0;right:0;top:300px;text-align:center;font:34px IR;color:#3d3929}
+#claude .settings{position:absolute;inset:0;background:#f5f4ef;padding:40px 80px;display:none}
+#claude .settings h2{font:28px IX;color:#3d3929;margin-bottom:20px}
+#claude .tabs{display:flex;gap:6px;margin-bottom:24px}
+#claude .tabs div{padding:9px 16px;border-radius:10px;font:15px IM;color:#5b5646}
+#claude .tabs div.on{background:#e6e3d8;color:#2b2818}
+#claude .card{background:#fff;border:1px solid #e3e1d8;border-radius:16px;padding:26px 30px;width:900px}
+/* ---- Gemini-like */
+#gemini{background:#fff}
+#gemini .side{position:absolute;left:0;top:0;bottom:0;width:250px;background:#f0f4f9;padding:20px 14px}
+#gemini .side .t{font:22px IM;color:#1f1f1f;margin:0 0 30px 8px}
+#gemini .side .set{position:absolute;left:14px;right:14px;bottom:18px;padding:10px 12px;border-radius:999px;font:15px IM;color:#1f1f1f}
+#gemini .main{position:absolute;left:250px;right:0;top:0;bottom:0}
+#gemini .hello{position:absolute;left:0;right:0;top:300px;text-align:center;font:40px IM;background:linear-gradient(90deg,#4285f4,#9b72cb,#d96570);-webkit-background-clip:text;color:transparent}
+#gemini .page{position:absolute;inset:0;background:#fff;padding:50px 120px;display:none}
+#gemini .page h2{font:30px IR;color:#1f1f1f;margin-bottom:12px}
+#gemini .page p{font:16px IR;color:#444;margin-bottom:26px;max-width:760px}
+/* ---- Sheets-like */
+#sheet{background:#fff;font-family:IR}
+#sheet .tt{height:56px;display:flex;align-items:center;padding:0 16px;gap:12px}
+#sheet .logo{width:28px;height:36px;border-radius:4px;background:#0f9d58;position:relative}
+#sheet .logo:after{content:"";position:absolute;left:6px;right:6px;top:12px;height:14px;border:2px solid #fff;border-radius:1px}
+#sheet .name{font:18px IR;color:#1f1f1f}
+#sheet .share{position:absolute;right:20px;top:10px;background:#c2e7ff;color:#001d35;border-radius:999px;padding:9px 22px;font:15px IM}
+#sheet .mb{height:34px;display:flex;align-items:center;padding:0 56px;gap:4px;font:14px IR;color:#1f1f1f}
+#sheet .mb span{padding:5px 8px;border-radius:4px}
+#sheet .mb span.on{background:#e8eaed}
+#sheet .tb{height:40px;margin:0 10px;border-radius:20px;background:#edf2fa;display:flex;align-items:center;padding:0 18px;gap:18px;font:14px IM;color:#444}
+#sheet .fb{height:34px;display:flex;align-items:center;border-bottom:1px solid #e1e1e1;font:14px IR}
+#sheet .nm{width:100px;padding-left:12px;color:#444;border-right:1px solid #e1e1e1;height:100%;display:flex;align-items:center}
+#sheet .fx{padding:0 12px;color:#999;font:14px IM}
+#sheet .fv{color:#1f1f1f}
+#grid{position:absolute;left:0;top:164px;right:0;bottom:40px;overflow:hidden}
+.ch,.rh,.cell{position:absolute;font:14px IR;white-space:nowrap;overflow:hidden}
+.ch{top:0;height:26px;background:#f8f9fa;border-right:1px solid #e1e1e1;border-bottom:1px solid #c4c7c5;text-align:center;line-height:26px;color:#444;font-size:12px}
+.rh{left:0;width:46px;height:30px;background:#f8f9fa;border-bottom:1px solid #e1e1e1;border-right:1px solid #c4c7c5;text-align:center;line-height:30px;color:#444;font-size:12px}
+.ch.on,.rh.on{background:#d3e3fd;color:#0b57d0}
+.cell{height:30px;border-right:1px solid #e8e8e8;border-bottom:1px solid #e8e8e8;line-height:29px;padding:0 6px;color:#1f1f1f;font-size:15px}
+.cell.num{text-align:right}
+.cell.b{font-family:IX}
+.cell.red{background:#f4c7c3;color:#a50e0e}
+.cell.colsel{background:#e8f0fe}
+#selbox{position:absolute;border:2px solid #1a73e8;z-index:5;pointer-events:none}
+#selbox i{position:absolute;right:-5px;bottom:-5px;width:8px;height:8px;background:#1a73e8;border:1px solid #fff}
+#frz{position:absolute;left:0;right:0;height:4px;background:#c4c7c5;z-index:4}
+#sheet .tabs{position:absolute;left:0;right:0;bottom:0;height:40px;background:#f8f9fa;border-top:1px solid #e1e1e1;display:flex;align-items:center;padding-left:90px;gap:4px;font:14px IM;color:#444}
+#sheet .tab{padding:9px 18px;border-radius:8px 8px 0 0}
+#sheet .tab.on{background:#e1e9f7;color:#0b57d0}
+#cfp{position:absolute;right:0;top:56px;bottom:40px;width:330px;background:#fff;border-left:1px solid #e1e1e1;box-shadow:-6px 0 16px rgba(0,0,0,.06);padding:20px;z-index:15;display:none;font:14px IR}
+#cfp h4{font:17px IM;margin-bottom:18px}
+#cfp .lab{margin:14px 0 6px}
+#cfp .sw{display:flex;gap:8px;margin-top:8px}
+#cfp .sw i{width:28px;height:28px;border-radius:6px;display:block;border:2px solid transparent}
+#cfp .sw i.on{border-color:#1a73e8}
+/* ---- overlays */
+#broll{position:absolute;inset:0;display:none;overflow:hidden;background:#000}
+#broll img{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:50% 50%}
+#broll .vig{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#lower{position:absolute;left:90px;bottom:190px;display:none;z-index:60}
+#lower div{display:inline-block;background:var(--acc);color:#111;font:46px IB;padding:14px 26px;border-radius:12px;letter-spacing:-1px}
+#ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;z-index:55;text-align:center;color:#fff}
+#ov .big{font:120px IB;letter-spacing:-4px;line-height:1;text-shadow:0 8px 30px rgba(0,0,0,.5)}
+#ov .sub{font:42px IX;color:#e6ebf2;margin-top:26px}
+#ov .card{background:#fff;color:#111;border-radius:30px;padding:40px 56px;min-width:900px;max-width:1300px;text-align:left;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#ov .ct{font:30px IX;color:#6b7280;margin-bottom:14px}
+#ov .li{display:flex;align-items:center;gap:24px;font:44px IX;padding:16px 0;border-bottom:2px solid #eef0f3}
+#ov .li:last-child{border-bottom:none}
+#ov .mk{flex:none;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:32px IB}
+#ov .num{flex:none;width:76px;height:76px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font:42px IB}
+#ov .step{display:flex;align-items:center;gap:28px;font:46px IX;margin:14px 0;text-align:left;color:#fff;min-width:900px}
+#ov .q{background:#fff;color:#111;border-radius:30px;padding:48px 60px;max-width:1350px;font:50px IX;line-height:1.3;text-align:left;box-shadow:0 30px 80px rgba(0,0,0,.5);border-left:16px solid var(--acc)}
+#ov .ml{font:96px IB;line-height:1.2;letter-spacing:-2px}
+#ov .chk{width:190px;height:190px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;margin-bottom:30px;box-shadow:0 0 70px rgba(34,197,94,.45)}
+#ov .chips{display:flex;align-items:center;gap:22px;flex-wrap:wrap;justify-content:center;max-width:1700px}
+#ov .chip{font:44px IX;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.3);padding:20px 34px;border-radius:22px}
+#ov .chip.last{background:var(--acc);color:#111;border-color:var(--acc)}
+#ov .arr{font:44px IB;color:rgba(255,255,255,.6)}
+#ov .chn{font:40px IX;color:var(--acc);letter-spacing:8px;margin-bottom:22px}
+#ov .cht{font:110px IB;letter-spacing:-3px;line-height:1.05;max-width:1600px}
+#ov .sb{margin-top:40px;display:flex;align-items:center;gap:28px}
+#ov .sbb{font:44px IX;padding:22px 48px;border-radius:999px;background:#ff0033;color:#fff}
+#ov .sbb.done{background:#3d3d3d;color:#ddd}
+#ov .chav{width:120px;height:120px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font:46px IB}
+#chip{position:absolute;left:40px;top:12px;z-index:70;display:none;font:22px IX;color:#fff;background:rgba(0,0,0,.55);padding:8px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+#chip b{color:var(--acc);font-family:IX;font-weight:normal;margin-right:8px}
+#capw{position:absolute;left:0;right:0;bottom:46px;display:flex;justify-content:center;z-index:80}
+#cap{max-width:1500px;background:rgba(10,12,16,.78);color:#fff;font:40px IS;line-height:1.3;padding:12px 26px;border-radius:14px;text-align:center}
+#cap .on{color:var(--acc)}
+#pbar{position:absolute;left:0;bottom:0;height:6px;background:var(--acc);z-index:90}
+</style></head><body><div id="stage">
+<div id="desk"></div>
+<div id="cam"><div id="win">
+ <div id="chrome"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div id="url"><b>&#128274;</b><span id="urlt"></span></div></div>
+ <div class="app" id="gpt">
+  <div class="side"><div class="nc" id="g_newchat">&#9998;&nbsp; New chat</div>
+   <div class="hist">Recent<div>Weekend trip ideas</div><div>Fix my resume summary</div><div>Explain compound interest</div><div>Birthday message for mom</div><div>Kid-friendly dinner ideas</div></div>
+   <div class="prof" id="g_profile"><div class="av">S</div>Sam</div></div>
+  <div class="main"><div class="top">ChatGPT &#9662;</div><div class="greet" id="g_greet">What can I help with?</div>
+   <div class="msgs"><div class="col" id="g_msgs"></div></div>
+   <div class="comp" id="g_comp"></div></div>
+  <div class="menu" id="g_menu" style="left:16px;bottom:70px;width:228px"><div>&#9881;&nbsp; Personalization</div><div id="g_settings">&#9881;&nbsp; Settings</div><div>&#63;&nbsp; Help</div><div>&#8617;&nbsp; Log out</div></div>
+  <div class="overlay" id="g_ovl"></div>
+  <div class="modal" id="g_modal"><h3>Settings</h3><div class="x" id="g_close">&#10005;</div>
+   <div class="nav"><div id="g_tab_general">General</div><div>Notifications</div><div id="g_tab_personalization">Personalization</div><div>Apps</div><div>Data controls</div><div>Security</div><div>Account</div></div>
+   <div class="content" id="g_content"><div class="inner" id="g_inner"></div></div>
+   <div class="foot"><div class="btn">Cancel</div><div class="btn dark" id="g_save">Save</div></div></div>
+  <div class="toast" id="g_toast">Changes saved</div>
+ </div>
+ <div class="app" id="claude">
+  <div class="side"><div class="t">Claude</div><div class="h"><div>+ New chat</div><div style="margin-top:14px;color:#8a8573">Recents</div><div>Packing list for a trip</div><div>Email to landlord</div><div>Study plan for exams</div></div>
+   <div class="prof" id="c_profile"><div class="av">S</div>Sam</div></div>
+  <div class="main"><div class="hello">How can I help you today?</div>
+   <div class="settings" id="c_settings"><h2>Settings</h2><div class="tabs"><div class="on">Profile</div><div>Appearance</div><div>Account</div><div>Privacy</div></div>
+    <div class="card"><div class="lab">Full name</div><div class="field">Sam</div><div class="lab">What should Claude call you?</div><div class="field">Sam</div>
+     <div class="lab">What personal preferences should Claude consider in responses?</div><div class="field ta" id="c_prefs"></div>
+     <div style="display:flex;justify-content:flex-end;margin-top:18px"><div class="btn dark" id="c_save">Save changes</div></div></div></div></div>
+  <div class="menu" id="c_menu" style="left:16px;bottom:70px;width:220px"><div id="c_settings_item">Settings</div><div>Language</div><div>Get help</div><div>Log out</div></div>
+  <div class="toast" id="c_toast">Preferences saved</div>
+ </div>
+ <div class="app" id="gemini">
+  <div class="side"><div class="t">Gemini</div><div style="font:14px IR;color:#444;margin-left:8px;line-height:2.2">Recent<br>Meal ideas for the week<br>Rewrite my bio<br>Plan a budget trip</div>
+   <div class="set" id="m_settings">&#9881;&nbsp; Settings &amp; help</div></div>
+  <div class="main"><div class="hello">Hello, Sam</div>
+   <div class="page" id="m_page"><h2>Saved info</h2><p>Share info about your life and preferences to get more helpful responses. Gemini can use it in future chats.</p>
+    <div class="btn" id="m_add" style="display:inline-block">+ Add</div>
+    <div id="m_editor" style="display:none;margin-top:24px;width:820px"><div class="field ta" id="m_saved"></div><div style="display:flex;justify-content:flex-end;margin-top:14px"><div class="btn dark">Submit</div></div></div></div></div>
+  <div class="menu" id="m_menu" style="left:20px;bottom:70px;width:230px"><div>Apps</div><div id="m_savedinfo">Saved info</div><div>Activity</div><div>Theme</div><div>Help</div></div>
+ </div>
+ <div class="app" id="sheet">
+  <div class="tt"><div class="logo"></div><div class="name" id="s_name">Untitled spreadsheet</div></div>
+  <div class="share" id="s_share">Share</div>
+  <div class="mb"><span>File</span><span>Edit</span><span id="s_m_View">View</span><span>Insert</span><span id="s_m_Format">Format</span><span>Data</span><span>Tools</span><span>Extensions</span><span>Help</span></div>
+  <div class="tb"><span>&#8630;</span><span>&#8631;</span><span>100%</span><span>$</span><span>%</span><span>.0</span><span>123</span><span>Default</span><span>10</span><span style="font-family:IX">B</span><span style="font-style:italic">I</span><span>A</span></div>
+  <div class="fb"><div class="nm" id="s_nm">A1</div><div class="fx">fx</div><div class="fv" id="s_fv"></div></div>
+  <div id="grid"></div>
+  <div class="tabs"><span style="position:absolute;left:24px;font-size:20px">+ &#8801;</span><div id="s_tabs" style="display:flex;gap:4px"></div></div>
+  <div class="menu" id="s_menu"></div>
+  <div class="menu" id="s_sub"></div>
+  <div id="cfp"><h4>Conditional format rules</h4><div class="lab">Apply to range</div><div class="field" style="min-height:0">D1:D1000</div>
+   <div class="lab">Format cells if…</div><div class="field" id="s_cfc" style="min-height:0">Is not empty</div>
+   <div class="field" id="s_cfv" style="min-height:0;margin-top:8px;color:#999">Value or formula</div>
+   <div class="lab">Formatting style</div><div class="sw"><i style="background:#b7e1cd"></i><i id="s_red" style="background:#f4c7c3"></i><i style="background:#fce8b2"></i><i style="background:#c9daf8"></i></div>
+   <div style="display:flex;justify-content:flex-end;margin-top:26px;gap:10px"><div class="btn">Cancel</div><div class="btn" id="s_done" style="background:#0b57d0;color:#fff;border-color:#0b57d0">Done</div></div></div>
+  <div class="overlay" id="s_ovl"></div>
+  <div class="modal" id="s_sharedlg" style="height:330px;margin-top:-165px;width:700px;margin-left:-350px"><h3 id="s_shh">Share “Untitled spreadsheet”</h3><div style="padding:24px 28px"><div class="field" id="s_shin" style="min-height:0"></div><div style="font:14px IM;margin:24px 0 10px">People with access</div><div style="font:15px IR">Sam (you) · Owner</div></div><div style="position:absolute;right:26px;bottom:22px" class="btn dark">Send</div></div>
+ </div>
+ <svg class="cursor" id="cur" viewBox="0 0 24 24"><path d="M4 2 L4 19 L8.5 15 L11.5 22 L14.5 20.7 L11.6 14 L17.5 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg>
+ <div class="ripple" id="rip"></div>
+ <div class="hlbox" id="hl"></div>
+</div></div>
+<div id="broll"><img id="bimg"><div class="vig"></div></div>
+<div id="lower"><div id="lowt"></div></div>
+<div id="ov"></div>
+<div id="chip"></div>
+<div id="capw"><div id="cap"></div></div>
+<div id="pbar"></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const eio = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const eo = p => 1 - Math.pow(1 - p, 3);
+const eob = p => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2); };
+const lerp = (a, b, p) => a + (b - a) * p;
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+let SP, SC, ACTS = [], CAPS = [], CH = 'ai', DUR, BDIR, CHAPS = [];
+const WX = 80, WY = 46;
+const URLS = { gpt: 'chatgpt.com', claude: 'claude.ai/settings', gemini: 'gemini.google.com', sheet: 'docs.google.com/spreadsheets' };
+const CHANNEL = { ai: 'AI Nobody Told You', ml: 'Money Leaks' };
+
+/* ---------------- sheet geometry + formulas */
+const COLS = 'ABCDEFGHIJ'.split(''), CW = { A: 300, B: 150, C: 150, D: 150, E: 70, F: 200, G: 150, H: 140, I: 140, J: 140 };
+const GT = 164, RH = 30, HH = 26, RW = 46;
+function colX(c) { let x = RW; for (const k of COLS) { if (k === c) return x; x += CW[k]; } return x; }
+function cellRect(ref) { const m = ref.match(/^([A-J])(\d+)$/); const c = m[1], r = +m[2]; return { x: colX(c), y: GT + HH + (r - 1) * RH, w: CW[c], h: RH }; }
+function rangeRect(a, b) { const r1 = cellRect(a), r2 = cellRect(b); return { x: r1.x, y: r1.y, w: r2.x + r2.w - r1.x, h: r2.y + r2.h - r1.y }; }
+function anyRect(s) { if (/^[A-J]$/.test(s)) return { x: colX(s), y: GT, w: CW[s], h: HH + 20 * RH }; if (s.includes(':')) { const [a, b] = s.split(':'); if (/^[A-J]$/.test(a)) return { x: colX(a), y: GT, w: colX(b) + CW[b] - colX(a), h: HH + 20 * RH }; return rangeRect(a, b); } return cellRect(s); }
+function evalCell(cells, ref, depth = 0) {
+  const raw = cells[ref]; if (raw == null || raw === '') return null;
+  if (raw[0] !== '=') { const n = Number(raw); return isNaN(n) ? raw : n; }
+  if (depth > 8) return 0;
+  let ex = raw.slice(1).replace(/SUM\(([A-J])(\d+):([A-J])(\d+)\)/g, (_, c1, r1, c2, r2) => {
+    let s = 0; for (let r = +r1; r <= +r2; r++) { const v = evalCell(cells, c1 + r, depth + 1); if (typeof v === 'number') s += v; } return '(' + s + ')'; });
+  ex = ex.replace(/([A-J])(\d+)/g, (_, c, r) => { const v = evalCell(cells, c + r, depth + 1); return '(' + (typeof v === 'number' ? v : 0) + ')'; });
+  if (!/^[\d\s+\-*/().]+$/.test(ex)) return '#ERROR!';
+  return Function('return ' + ex)();
+}
+function fmt(v, cur) { if (typeof v !== 'number') return v == null ? '' : v; if (!cur) return String(v); const s = Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); return (v < 0 ? '-$' : '$') + s; }
+function shiftF(f, dr) { return f.replace(/([A-J])(\d+)/g, (_, c, r) => c + (+r + dr)); }
+
+/* ---------------- models */
+function initModel() {
+  return {
+    gpt: { chat: [], comp: '', compPh: true, menu: false, modal: false, tab: 'general', f: { nick: '', job: '', traits: '', more: '' }, focus: null, mark: null, scroll: 0, toast: -1 },
+    claude: { menu: false, settings: false, prefs: '', focus: null, toast: -1 },
+    gemini: { menu: false, page: false, editor: false, saved: '', focus: null },
+    sheet: { cells: {}, sel: 'A1', selEnd: null, edit: null, colSel: null, rowSel: null, bold: {}, frozen: false, cur: {}, cf: null, menu: null, hover: null, sub: null, subHover: null, panel: false, cfc: 'Is not empty', cfv: '', cfred: false, tabs: ['Sheet1'], tab: 0, tabMenu: false, name: 'Untitled spreadsheet', share: false, shin: '', url: null },
+    cam: { x: 960, y: 540, z: 1 }, cursor: null, hl: null, url: null
+  };
+}
+function apply(M, a, p) {
+  const app = a.app, m = M[app], A = a.args;
+  if (a.pt) { const prev = M.cursor || a.from || a.pt; const mp = a.moveEnd || 0.45; const q = eio(clamp(p / mp)); M.cursor = { x: lerp(prev.x, a.pt.x, q), y: lerp(prev.y, a.pt.y, q), click: a.click && p >= mp && p < mp + 0.18 ? (p - mp) / 0.18 : -1 }; if (p >= 1) M.cursor.click = -1; }
+  if (a.scrollTo != null && app === 'gpt') m.scroll = lerp(a.scrollFrom ?? m.scroll, a.scrollTo, eio(clamp(p / 0.3)));
+  const after = (x = 0.5) => p >= x;
+  switch (a.type) {
+    case 'open': if (app === 'sheet') { m.url = null; } break;
+    case 'urltype': M.url = A[0].slice(0, Math.round(A[0].length * clamp(p / 0.7))); if (p >= 1) M.url = null; break;
+    case 'click': {
+      const k = A[0];
+      if (!after(a.moveEnd + 0.05 || 0.5)) break;
+      if (app === 'gpt') { if (k === 'profile') m.menu = true; else if (k === 'settings') { m.menu = false; m.modal = true; m.tab = 'general'; m.scroll = 0; } else if (k === 'tab_personalization') { m.tab = 'personalization'; } else if (k === 'save') { m.modal = false; m.focus = null; m.mark = null; m.toast = a.scene; } else if (k === 'newchat') { m.chat = []; m.comp = ''; m.modal = false; m.menu = false; } }
+      if (app === 'claude') { if (k === 'profile') m.menu = true; else if (k === 'settings') { m.menu = false; m.settings = true; } else if (k === 'save') { m.focus = null; m.toast = a.scene; } }
+      if (app === 'gemini') { if (k === 'settings') m.menu = true; else if (k === 'savedinfo') { m.menu = false; m.page = true; } else if (k === 'add') { m.editor = true; } }
+      break; }
+    case 'close': if (app === 'gpt') { m.modal = false; m.menu = false; m.focus = null; } break;
+    case 'clear': if (app === 'gpt') { m.chat = []; m.comp = ''; m.modal = false; m.menu = false; } break;
+    case 'newchat': if (after()) { m.chat = []; m.comp = ''; m.modal = false; m.menu = false; } break;
+    case 'hl': M.hl = { key: A[0], app, scene: a.scene, rect: a.rect }; break;
+    case 'hlline': M.hl = null; m.mark = { k: A[0], i: A[1], scene: a.scene }; break;
+    case 'zoom': { const z0 = a.camFrom || M.cam; const q = eio(clamp(p)); M.cam = { x: lerp(z0.x, a.camTo.x, q), y: lerp(z0.y, a.camTo.y, q), z: lerp(z0.z, a.camTo.z, q) }; break; }
+    case 'unzoom': { const z0 = a.camFrom || M.cam; const q = eio(clamp(p)); M.cam = { x: lerp(z0.x, 960, q), y: lerp(z0.y, 540, q), z: lerp(z0.z, 1, q) }; break; }
+    case 'type': { const k = A[0], txt = A[1]; const q = clamp((p - 0.22) / 0.74);
+      const part = txt.slice(0, Math.round(txt.length * q));
+      if (app === 'gpt') { m.f[k] = part; m.focus = p < 1 ? k : null; }
+      if (app === 'claude') { m.prefs = part; m.focus = p < 1 ? 'prefs' : null; }
+      if (app === 'gemini') { m.saved = part; m.focus = p < 1 ? 'saved' : null; }
+      break; }
+    case 'typeonly': m.comp = A[0].slice(0, Math.round(A[0].length * clamp(p / 0.9))); break;
+    case 'ask': if (p < 0.62) m.comp = A[0].slice(0, Math.round(A[0].length * clamp(p / 0.55))); else { m.comp = ''; if (!m.chat.length || m.chat[m.chat.length - 1].t !== A[0]) m.chat.push({ r: 'u', t: A[0] }); } break;
+    case 'reply': { const w = A[0].split(/(\s+)/); const n = Math.round(w.length * clamp(p / 0.92)); const t = w.slice(0, n).join('');
+      const last = m.chat[m.chat.length - 1]; if (last && last.r === 'a' && last.id === a.id) last.t = t; else m.chat.push({ r: 'a', t, id: a.id }); break; }
+    /* sheet */
+    case 'cell': case 'cells': { const list = a.type === 'cell' ? [[A[0], A[1]]] : A[0]; const n = list.length;
+      for (let i = 0; i < n; i++) { const p0 = i / n, p1 = (i + 1) / n; if (p < p0) break; const [ref, txt] = list[i]; const q = clamp((p - p0) / (p1 - p0));
+        m.sel = ref; m.selEnd = null; m.colSel = null; m.rowSel = null;
+        if (q < 0.3) { m.edit = null; } else if (q < 0.92) { m.edit = { ref, t: txt.slice(0, Math.max(1, Math.round(txt.length * clamp((q - 0.3) / 0.55)))) }; } else { m.edit = null; m.cells[ref] = txt; } }
+      if (p >= 1) { m.edit = null; list.forEach(([r, t]) => m.cells[r] = t); }
+      break; }
+    case 'sel': m.sel = A[0]; m.selEnd = null; m.colSel = null; m.rowSel = null; break;
+    case 'selcol': if (after(0.5)) { m.colSel = A[0]; m.rowSel = null; } break;
+    case 'selcols': if (after(0.5)) { m.colSel = A[0]; m.rowSel = null; } break;
+    case 'selrow': if (after(0.5)) { m.rowSel = A[0]; m.colSel = null; } break;
+    case 'bold': if (after(0.5)) m.bold[A[0]] = true; break;
+    case 'menu': m.menu = after(0.5) ? A[0] : null; m.sub = null; break;
+    case 'item': { if (m.tabMenu) { if (after(0.55)) { m.tabMenu = false; if (A[0] === 'Duplicate') { m.tabs.push('Copy of ' + m.tabs[m.tab]); m.tab = m.tabs.length - 1; } } else m.hover = A[0]; break; }
+      m.hover = A[0]; if (after(0.55)) { m.menu = null; m.hover = null; if (A[0] === 'Conditional formatting') { m.panel = true; } } break; }
+    case 'cf': if (p > 0.15) m.cfc = A[0]; if (p > 0.5) m.cfv = A[1].slice(0, Math.round(A[1].length * clamp((p - 0.5) / 0.3))); break;
+    case 'cfred': if (after(0.5)) { m.cfred = true; m.cf = { lt: 0 }; } break;
+    case 'cfdone': if (after(0.5)) { m.panel = false; m.colSel = null; m.sel = 'D4'; } break;
+    case 'fill': { const [a1, a2] = A; const r1 = +a1.slice(1), r2 = +a2.slice(1), c = a1[0]; m.sel = a1;
+      if (p > 0.45) m.selEnd = c + Math.round(lerp(r1, r2, eio(clamp((p - 0.45) / 0.4))));
+      if (p >= 0.88) { for (let r = r1 + 1; r <= r2; r++) m.cells[c + r] = shiftF(m.cells[a1], r - r1); m.selEnd = a2; } break; }
+    case 'freeze': { if (p < 0.3) { m.menu = after(0.15) ? 'View' : null; } else if (p < 0.55) { m.menu = 'View'; m.hover = 'Freeze'; m.sub = 'freeze'; } else if (p < 0.75) { m.sub = 'freeze'; m.subHover = '1 row'; } else { m.menu = null; m.sub = null; m.hover = null; m.subHover = null; m.frozen = true; } break; }
+    case 'currency': { if (p < 0.3) { m.menu = after(0.15) ? 'Format' : null; } else if (p < 0.55) { m.menu = 'Format'; m.hover = 'Number'; m.sub = 'number'; } else if (p < 0.78) { m.sub = 'number'; m.subHover = 'Currency'; } else { m.menu = null; m.sub = null; m.hover = null; m.subHover = null; ['B', 'C', 'D', 'G'].forEach(c => m.cur[c] = true); m.colSel = null; m.sel = 'B2'; } break; }
+    case 'renametab': case 'renametab2': { if (p > 0.35) { const t = A[0].slice(0, Math.round(A[0].length * clamp((p - 0.35) / 0.5))); m.tabs[m.tab] = t || m.tabs[m.tab]; if (a.type === 'renametab') m.name = 'Budget'; } break; }
+    case 'tabmenu': m.tabMenu = after(0.5); break;
+    case 'clearcol': if (after(0.5)) { for (let r = 2; r <= 20; r++) delete m.cells[A[0] + r]; m.cells.C21 = '=SUM(C2:C20)'; } break;
+    case 'share': { if (after(0.35)) m.share = true; if (p > 0.5) m.shin = 'partner@example.com'.slice(0, Math.round(19 * clamp((p - 0.5) / 0.4))); if (p >= 1) { m.share = false; m.shin = ''; } break; }
+  }
+}
+function modelAt(t) {
+  const M = initModel();
+  for (const a of ACTS) { if (a.t0 > t) break; apply(M, a, a.t1 <= t ? 1 : (t - a.t0) / (a.t1 - a.t0)); }
+  return M;
+}
+
+/* ---------------- render apps from model */
+function caretHTML(on) { return on ? '<span class="caret"></span>' : ''; }
+function fieldHTML(txt, focus, mark) {
+  if (mark != null) { const L = txt.split('\n'); return L.map((l, i) => i === mark ? '<span class="mk">' + esc(l) + '</span>' : esc(l)).join('\n'); }
+  return esc(txt) + caretHTML(focus);
+}
+function renderGPT(m, sceneIdx) {
+  const msgs = $('g_msgs'); msgs.innerHTML = m.chat.map((c, i) => c.r === 'u' ? '<div class="u">' + esc(c.t) + '</div>' : '<div class="a" ' + (i === m.chat.length - 1 ? 'id="g_lastreply"' : '') + '>' + esc(c.t) + '</div>').join('');
+  const over = msgs.scrollHeight - (888 - 56 - 160); msgs.style.transform = over > 0 ? `translateY(${-over}px)` : '';
+  $('g_greet').style.display = m.chat.length ? 'none' : 'block';
+  const comp = $('g_comp'); comp.className = 'comp' + (m.comp ? '' : ' ph'); comp.innerHTML = (m.comp ? esc(m.comp) + caretHTML(true) : 'Ask anything') + '<div class="send">&#8593;</div>'; comp.id = 'g_comp';
+  $('g_menu').style.display = m.menu ? 'block' : 'none';
+  $('g_ovl').style.display = $('g_modal').style.display = m.modal ? 'block' : 'none';
+  $('g_tab_general').className = m.tab === 'general' ? 'on' : ''; $('g_tab_personalization').className = m.tab === 'personalization' ? 'on' : '';
+  const mk = m.mark && m.mark.scene === sceneIdx ? m.mark : null;
+  const F = (k, ta) => `<div class="field${ta ? ' ta' : ''}${m.focus === k ? ' focus' : ''}" id="g_${k}">${fieldHTML(m.f[k], m.focus === k, mk && mk.k === k ? mk.i : null)}</div>`;
+  $('g_inner').innerHTML = m.tab === 'general'
+    ? '<div class="row">Theme<span class="dd">System &#9662;</span></div><div class="row">Accent color<span class="dd">Default &#9662;</span></div><div class="row">Language<span class="dd">Auto-detect &#9662;</span></div><div class="row">Spoken language<span class="dd">Auto-detect &#9662;</span></div><div class="row">Voice<span class="dd">Default &#9662;</span></div>'
+    : `<div class="row" id="g_personality">Personality<span class="dd">Default &#9662;</span></div>
+       <div id="g_ci"><div class="sec">Custom instructions</div><div class="row" id="g_enable" style="border:none;padding:8px 0">Enable for new chats<span class="tg"></span></div>
+       <div class="lab">What should ChatGPT call you?</div>${F('nick')}
+       <div class="lab">What do you do?</div>${F('job', 1)}
+       <div class="lab">What traits should ChatGPT have?</div>${F('traits', 1)}
+       <div class="lab">Anything else ChatGPT should know about you?</div>${F('more', 1)}</div>
+       <div id="g_memory"><div class="sec" style="margin-top:30px">Memory</div><div class="row">Reference saved memories<span class="tg"></span></div><div class="row">Reference chat history<span class="tg"></span></div><div class="row">Manage memories<span class="btn">Manage</span></div></div>`;
+  $('g_content').scrollTop = m.scroll;
+  $('g_toast').style.display = m.toast === sceneIdx ? 'block' : 'none';
+}
+function renderClaude(m, s) {
+  $('c_menu').style.display = m.menu ? 'block' : 'none';
+  $('c_settings').style.display = m.settings ? 'block' : 'none';
+  $('c_prefs').className = 'field ta' + (m.focus ? ' focus' : ''); $('c_prefs').innerHTML = fieldHTML(m.prefs, !!m.focus);
+  $('c_toast').style.display = m.toast === s ? 'block' : 'none';
+}
+function renderGemini(m) {
+  $('m_menu').style.display = m.menu ? 'block' : 'none';
+  $('m_page').style.display = m.page ? 'block' : 'none';
+  $('m_editor').style.display = m.editor ? 'block' : 'none';
+  $('m_saved').className = 'field ta' + (m.focus ? ' focus' : ''); $('m_saved').innerHTML = fieldHTML(m.saved, !!m.focus);
+}
+const MENUS = { Format: ['Theme', 'Number', 'Text', 'Alignment', 'Wrapping', 'Rotation', 'Font size', 'Conditional formatting', 'Alternating colors', 'Clear formatting'],
+  View: ['Show', 'Freeze', 'Group', 'Comments', 'Hidden sheets', 'Full screen'] };
+const SUBS = { freeze: ['No rows', '1 row', '2 rows', 'Up to row 1'], number: ['Automatic', 'Plain text', 'Number', 'Percent', 'Scientific', 'Accounting', 'Financial', 'Currency', 'Currency rounded'] };
+function menuPos(name) { const el = $('s_m_' + name); return { x: el.offsetLeft, y: 56 + 34 }; }
+function renderSheet(m) {
+  $('s_name').textContent = m.name;
+  const g = $('grid'); let h = '';
+  const sel = m.sel, selCol = m.colSel ? m.colSel.split(':') : null;
+  const inCols = c => selCol && (selCol.length === 1 ? c === selCol[0] : c >= selCol[0] && c <= selCol[1]);
+  COLS.forEach(c => { h += `<div class="ch${inCols(c) ? ' on' : ''}" style="left:${colX(c)}px;width:${CW[c]}px">${c}</div>`; });
+  for (let r = 1; r <= 22; r++) { const y = HH + (r - 1) * RH; h += `<div class="rh${m.rowSel == r ? ' on' : ''}" style="top:${y}px">${r}</div>`;
+    COLS.forEach(c => { const ref = c + r; let v, cls = 'cell';
+      if (m.edit && m.edit.ref === ref) { v = esc(m.edit.t) + '<span class="caret"></span>'; }
+      else { const raw = m.cells[ref]; const ev = raw == null ? null : evalCell(m.cells, ref); v = esc(fmt(ev, m.cur[c] && typeof ev === 'number')); if (typeof ev === 'number') cls += ' num'; if (m.cf && c === 'D' && r > 1 && typeof ev === 'number' && ev < m.cf.lt) cls += ' red'; }
+      if (m.bold[r]) cls += ' b'; if (inCols(c) || m.rowSel == r) cls += ' colsel';
+      h += `<div class="${cls}" style="left:${colX(c)}px;top:${y}px;width:${CW[c]}px">${v}</div>`; }); }
+  g.innerHTML = h + '<div id="selbox"><i></i></div>' + (m.frozen ? `<div id="frz" style="top:${HH + RH - 2}px"></div>` : '');
+  const sb = $('selbox');
+  if (selCol) { const r = anyRect(m.colSel); sb.style.cssText = `left:${r.x}px;top:${HH}px;width:${r.w}px;height:${20 * RH}px`; }
+  else if (m.rowSel) { sb.style.cssText = `left:${RW}px;top:${HH}px;width:1700px;height:${RH}px`; }
+  else { const r = m.selEnd ? rangeRect(sel, m.selEnd) : cellRect(sel); sb.style.cssText = `left:${r.x}px;top:${r.y - GT}px;width:${r.w}px;height:${r.h}px`; }
+  $('s_nm').textContent = m.colSel ? m.colSel.replace(/^([A-J])$/, '$1:$1') : m.rowSel ? m.rowSel + ':' + m.rowSel : (m.selEnd ? sel + ':' + m.selEnd : sel);
+  $('s_fv').innerHTML = m.edit ? esc(m.edit.t) : esc(m.cells[sel] ?? '');
+  const mn = $('s_menu'); if (m.menu) { const p = menuPos(m.menu); mn.style.cssText = `display:block;left:${p.x}px;top:${p.y}px;width:270px`; mn.innerHTML = MENUS[m.menu].map(x => `<div id="s_i_${x.replace(/\W/g, '')}" class="${m.hover === x ? 'on' : ''}">${x}${['Number', 'Freeze', 'Text', 'Show', 'Group'].includes(x) ? '<span style="float:right">&#9656;</span>' : ''}</div>`).join(''); } else mn.style.display = 'none';
+  const sbm = $('s_sub'); if (m.sub) { const p = menuPos(m.menu || 'Format'); const idx = MENUS[m.menu || 'Format'].indexOf(m.hover); sbm.style.cssText = `display:block;left:${p.x + 274}px;top:${p.y + 8 + idx * 40}px;width:230px`; sbm.innerHTML = SUBS[m.sub].map(x => `<div id="s_j_${x.replace(/\W/g, '')}" class="${m.subHover === x ? 'on' : ''}">${x}</div>`).join(''); } else sbm.style.display = 'none';
+  $('cfp').style.display = m.panel ? 'block' : 'none'; $('s_cfc').textContent = m.cfc; $('s_cfv').textContent = m.cfv || 'Value or formula'; $('s_cfv').style.color = m.cfv ? '#1f1f1f' : '#999'; $('s_red').className = m.cfred ? 'on' : '';
+  $('s_tabs').innerHTML = m.tabs.map((t, i) => `<div class="tab${i === m.tab ? ' on' : ''}" id="s_tab${i}">${esc(t)} &#9662;</div>`).join('');
+  if (m.tabMenu) { const tb = $('s_tab' + m.tab); mn.style.cssText = `display:block;left:${tb.offsetLeft + 90}px;top:${888 - 40 - 6 * 40 - 16}px;width:230px`; mn.innerHTML = ['Delete', 'Duplicate', 'Copy to', 'Rename', 'Change color', 'Protect sheet'].map(x => `<div id="s_i_${x.replace(/\W/g, '')}" class="${m.hover === x ? 'on' : ''}">${x}</div>`).join(''); }
+  $('s_ovl').style.display = $('s_sharedlg').style.display = m.share ? 'block' : 'none'; $('s_shh').textContent = '“Share ' + m.name + '”'.replace('“Share', 'Share “'); $('s_shin').innerHTML = m.shin ? esc(m.shin) + '<span class="caret"></span>' : '<span style="color:#999">Add people, groups and calendar events</span>';
+}
+function showApp(app) { ['gpt', 'claude', 'gemini', 'sheet'].forEach(a => $(a).style.display = a === app ? 'block' : 'none'); }
+function renderApp(app, M, sceneIdx) {
+  showApp(app);
+  $('urlt').textContent = M.url != null ? M.url : URLS[app];
+  if (app === 'gpt') renderGPT(M.gpt, sceneIdx); else if (app === 'claude') renderClaude(M.claude, sceneIdx); else if (app === 'gemini') renderGemini(M.gemini); else renderSheet(M.sheet);
+}
+
+/* ---------------- targets (measured in a pre-pass) */
+function elFor(app, key) {
+  if (app === 'gpt') return $('g_' + key) || (key === 'lastreply' ? $('g_lastreply') : null);
+  if (app === 'claude') return $({ profile: 'c_profile', settings: 'c_settings_item', prefs: 'c_prefs', save: 'c_save' }[key]);
+  if (app === 'gemini') return $({ settings: 'm_settings', savedinfo: 'm_savedinfo', add: 'm_add', saved: 'm_saved' }[key]);
+  return null;
+}
+function relRect(el) { const w = $('win').getBoundingClientRect(), r = el.getBoundingClientRect(); return { x: r.left - w.left, y: r.top - w.top, w: r.width, h: r.height }; }
+function sheetTarget(a, M) {
+  const A = a.args, sm = M.sheet;
+  const ctr = r => ({ x: r.x + r.w / 2, y: 52 + r.y + r.h / 2 });
+  const elc = id => { const e = $(id); return e ? (() => { const r = relRect(e); return { x: r.x + r.w / 2, y: r.y + r.h / 2 }; })() : null; };
+  switch (a.type) {
+    case 'cell': return ctr(cellRect(A[0]));
+    case 'sel': return ctr(cellRect(A[0]));
+    case 'selcol': { const r = anyRect(A[0]); return { x: r.x + r.w / 2, y: 52 + GT + 13 }; }
+    case 'selcols': { const [x] = A[0].split(':'); const r = anyRect(x); return { x: r.x + r.w / 2, y: 52 + GT + 13 }; }
+    case 'selrow': return { x: 23, y: 52 + GT + HH + 15 };
+    case 'bold': return { x: 1010, y: 52 + 56 + 34 + 20 };
+    case 'menu': return elc('s_m_' + A[0]);
+    case 'item': return elc('s_i_' + A[0].replace(/\W/g, ''));
+    case 'cf': return elc('s_cfc');
+    case 'cfred': return elc('s_red');
+    case 'cfdone': return elc('s_done');
+    case 'fill': { const r = cellRect(A[0]); return { x: r.x + r.w, y: 52 + r.y + r.h }; }
+    case 'freeze': return elc('s_m_View');
+    case 'currency': return elc('s_m_Format');
+    case 'renametab': case 'renametab2': case 'tabmenu': return elc('s_tab' + sm.tab);
+    case 'clearcol': { const r = anyRect(A[0]); return { x: r.x + r.w / 2, y: 52 + GT + 13 }; }
+    case 'share': return elc('s_share');
+  }
+  return null;
+}
+const MOVE = { click: 1, hl: 1, type: 1, menu: 1, item: 1, cf: 1, cfred: 1, cfdone: 1, fill: 1, freeze: 1, currency: 1, selcol: 1, selcols: 1, selrow: 1, bold: 1, renametab: 1, renametab2: 1, tabmenu: 1, clearcol: 1, share: 1, cell: 1, sel: 1, newchat: 1 };
+const CLICK = { click: 1, menu: 1, item: 1, cfred: 1, cfdone: 1, selcol: 1, selcols: 1, selrow: 1, bold: 1, renametab: 1, renametab2: 1, tabmenu: 1, clearcol: 1, share: 1, sel: 1, newchat: 1, freeze: 1, currency: 1, cf: 1, cell: 1 };
+function prepass() {
+  $('cam').style.transform = 'none';
+  let id = 0;
+  for (let i = 0; i < ACTS.length; i++) {
+    const a = ACTS[i]; a.id = id++;
+    const M = modelAt(a.t0 - 1e-6);
+    // scroll target for fields inside the GPT settings modal
+    if (a.app === 'gpt' && M.gpt.modal && ['type', 'hl', 'hlline', 'zoom'].includes(a.type)) {
+      renderApp('gpt', M, a.scene); const el = $('g_' + a.args[0]);
+      if (el && $('g_inner').contains(el)) { let top = 0, e = el; while (e && e !== $('g_inner')) { top += e.offsetTop; e = e.offsetParent; } const maxS = $('g_inner').scrollHeight - $('g_content').clientHeight; a.scrollFrom = M.gpt.scroll; a.scrollTo = clamp(top - 60, 0, Math.max(0, maxS)); M.gpt.scroll = a.scrollTo; }
+    }
+    if (a.type === 'click' && a.app === 'gpt' && a.args[0] === 'settings') { /* menu item visible */ }
+    renderApp(a.app, M, a.scene);
+    let pt = null, rect = null;
+    if (a.app === 'sheet') { pt = sheetTarget(a, M);
+      if (['zoom', 'hl'].includes(a.type)) { const r = anyRect(a.args[0]); rect = { x: r.x, y: 52 + r.y, w: r.w, h: r.h }; pt = { x: r.x + Math.min(r.w, 300) / 2, y: 52 + r.y + Math.min(r.h, 200) / 2 }; }
+      if (a.type === 'cells') { a.pts = a.args[0].map(([ref]) => { const r = cellRect(ref); return { x: r.x + r.w / 2, y: 52 + r.y + r.h / 2 }; }); }
+    } else {
+      const key = a.type === 'newchat' ? 'newchat' : a.args[0];
+      const el = ['click', 'hl', 'type', 'hlline', 'zoom', 'newchat'].includes(a.type) ? elFor(a.app, key) : null;
+      if (el) { rect = relRect(el); pt = { x: rect.x + Math.min(rect.w, 260) / 2, y: rect.y + Math.min(rect.h, 60) / 2 }; if (a.type === 'click') pt = { x: rect.x + rect.w / 2, y: rect.y + rect.h / 2 }; }
+      if (['ask', 'typeonly'].includes(a.type)) { const r = relRect($('g_comp')); pt = { x: r.x + 120, y: r.y + r.h / 2 }; }
+    }
+    a.rect = rect;
+    if (a.type === 'zoom' && rect) { const z = a.args[1] || 1.6; const cx = WX + rect.x + rect.w / 2, cy = WY + rect.y + rect.h / 2; a.camTo = { x: cx, y: cy, z }; a.camFrom = { ...M.cam }; }
+    if (a.type === 'unzoom') a.camFrom = { ...M.cam };
+    if (pt && (MOVE[a.type] || ['ask', 'typeonly'].includes(a.type))) { a.pt = pt; a.click = !!CLICK[a.type]; a.moveEnd = a.type === 'type' ? 0.2 : 0.45; a.from = M.cursor ? { x: M.cursor.x, y: M.cursor.y } : { x: pt.x + 200, y: pt.y + 160 }; }
+    if (a.type === 'cells') { a.pt = null; }
+    if (a.type === 'hl' && rect) { a.pt = pt; a.moveEnd = 0.5; a.click = false; }
+  }
+}
+function weight(a) {
+  const A = a.args, L = s => (s || '').length;
+  switch (a.type) {
+    case 'type': return Math.max(1.4, L(A[1]) / 20); case 'typeonly': return Math.max(1.2, L(A[0]) / 22);
+    case 'ask': return Math.max(1.4, L(A[0]) / 22) + 0.5; case 'reply': return Math.max(1.6, L(A[0]) / 38);
+    case 'cells': return A[0].length * 1.0; case 'cell': return Math.max(1, L(A[1]) / 8);
+    case 'fill': return 1.6; case 'freeze': case 'currency': return 2; case 'cf': return 1.6; case 'share': return 2; case 'renametab': case 'renametab2': return 1.5;
+    case 'zoom': return 0.7; case 'unzoom': return 0.4; case 'hl': return 0.9; case 'hlline': return 0.8;
+    case 'clear': case 'open': return 0.3; default: return 1;
+  }
+}
+
+/* ---------------- overlays */
+const ICONS = { ok: '<div class="mk" style="background:#22c55e">&#10003;</div>', bad: '<div class="mk" style="background:#ef4444">&#10005;</div>' };
+function cardHTML(v) {
+  switch (v.type) {
+    case 'big': return `<div class="big">${esc(v.big)}</div>${v.sub ? `<div class="sub">${esc(v.sub)}</div>` : ''}`;
+    case 'list': return `<div class="card">${v.title ? `<div class="ct">${esc(v.title)}</div>` : ''}${v.items.map((x, i) => `<div class="li st" data-i="${i}">${v.bad || /^✗/.test(x) ? ICONS.bad : ICONS.ok}<span>${esc(x.replace(/^[✓✗]\s*/, ''))}</span></div>`).join('')}</div>`;
+    case 'steps': return v.items.map((x, i) => `<div class="step st" data-i="${i}"><div class="num">${i + 1}</div><span>${esc(x)}</span></div>`).join('');
+    case 'quote': return `<div class="q">&ldquo;${esc(v.text)}&rdquo;</div>`;
+    case 'math': return v.lines.map((x, i) => `<div class="ml st" data-i="${i}" style="${i === v.lines.length - 1 ? 'color:var(--acc)' : ''}">${esc(x)}</div>`).join('');
+    case 'check': return `<div class="chk"><svg width="110" height="110" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="big" style="font-size:100px">${esc(v.big)}</div><div class="sub">${esc(v.sub || '')}</div>`;
+    case 'path': return `<div class="chips">${v.steps.map((x, i) => `${i ? '<span class="arr st" data-i="' + i + '">&#8594;</span>' : ''}<span class="chip st${i === v.steps.length - 1 ? ' last' : ''}" data-i="${i}">${esc(x)}</span>`).join('')}</div>`;
+  }
+  return '';
+}
+function buildCaps(words) {
+  const caps = []; let cur = [];
+  words.forEach((w, i) => { cur.push(w); const end = /[.!?,;:]$/.test(w.word.trim()); if (cur.length >= 9 || (end && cur.length >= 4) || i === words.length - 1) { caps.push(cur); cur = []; } });
+  return caps.map(ws => ({ t0: ws[0].start, t1: ws[ws.length - 1].end + 0.25, ws }));
+}
+
+/* ---------------- setup + draw */
+function anchorWords(a) {
+  const k = a.args[0];
+  const T = { click: { profile: ['name', 'profile', 'initials'], settings: ['settings'], tab_personalization: ['personalization'], save: ['save'], newchat: ['new'], savedinfo: ['saved'], add: ['add'] },
+    menu: { Format: ['format'], View: ['view'] }, item: { 'Conditional formatting': ['conditional'], Duplicate: ['duplicate'] },
+    selcol: ['letter', 'select'], cfdone: ['done'], cfred: ['red', 'pick'], freeze: ['view'], currency: ['format'], tabmenu: ['right'], share: ['share'], fill: ['grab', 'square', 'drag'], renametab: ['doubleclick', 'double'], selcols: ['select'], cf: ['less'], bold: ['bold'] };
+  const e = T[a.type]; if (!e) return null; if (Array.isArray(e)) return e; return e[k] || null;
+}
+function setup(spec) {
+  SP = spec; CH = spec.video.channel; DUR = spec.dur; BDIR = spec.brollDir;
+  $('stage').className = CH; document.documentElement.style.setProperty('--acc', CH === 'ai' ? '#ffcf33' : '#22e06b');
+  SC = spec.scenes;
+  let chap = null, lastApp = CH === 'ai' ? 'gpt' : 'sheet';
+  SC.forEach((s, i) => {
+    if (s.shot.k === 'chapter') chap = s.shot; s.chap = chap;
+    if (s.shot.k === 'app') { lastApp = s.shot.app; const acts = ['zoom', 'unzoom'].includes(s.shot.acts[0][0]) ? s.shot.acts : [['unzoom']].concat(s.shot.acts); const ws = acts.map(x => weight({ type: x[0], args: x.slice(1) })); const tot = ws.reduce((a, b) => a + b, 0);
+      const d = s.t1 - s.t0, pad0 = Math.min(0.35, d * 0.06), pad1 = Math.min(0.5, d * 0.1); let t = s.t0 + pad0; const span = Math.max(0.2, d - pad0 - pad1);
+      const list = acts.map((x, j) => ({ app: s.shot.app, type: x[0], args: x.slice(1), dt: span * ws[j] / tot, scene: i }));
+      // anchor clicks to the moment the narration says the button's name
+      const sw = spec.words.filter(w => w.start >= s.t0 - 0.05 && w.start < s.t1);
+      let c = s.t0 + pad0, used = -1;
+      list.forEach(a => { const kw = anchorWords(a); let dt = a.dt; if (kw) dt = Math.min(dt, 2.2); if (['unzoom', 'clear', 'open'].includes(a.type)) dt = Math.min(dt, 0.6); if (a.type === 'zoom') dt = Math.min(dt, 1.2); if (a.type === 'hl') dt = Math.min(dt, 2.5);
+        let t0 = c; if (kw) { const k = sw.findIndex((w, wi) => wi > used && w.start >= c - 0.3 && kw.some(x => w.word.toLowerCase().replace(/[^a-z]/g, '').startsWith(x))); if (k >= 0) { used = k; t0 = Math.max(c, sw[k].start - 0.45 * dt); } }
+        a.t0 = t0; a.t1 = t0 + dt; c = a.t1; });
+      const end = s.t1 - pad1; if (c > end) { const f = (end - (s.t0 + pad0)) / (c - (s.t0 + pad0)); list.forEach(a => { a.t0 = s.t0 + pad0 + (a.t0 - s.t0 - pad0) * f; a.t1 = s.t0 + pad0 + (a.t1 - s.t0 - pad0) * f; }); }
+      list.forEach(a => { delete a.dt; ACTS.push(a); }); }
+    s.bgApp = lastApp;
+  });
+  // background app for scenes before the first app scene
+  const first = SC.find(s => s.shot.k === 'app'); SC.forEach(s => { if (!SC.slice(0, SC.indexOf(s) + 1).some(x => x.shot.k === 'app')) s.bgApp = first ? first.shot.app : s.bgApp; });
+  CAPS = buildCaps(spec.words);
+  prepass();
+}
+function sceneAt(t) { let i = SC.findIndex(s => t >= s.t0 && t < s.t1); return i < 0 ? SC.length - 1 : i; }
+async function draw(t) {
+  const i = sceneAt(t), s = SC[i], lt = t - s.t0, d = s.t1 - s.t0, k = s.shot.k;
+  const M = modelAt(t);
+  const app = k === 'app' ? s.shot.app : s.bgApp;
+  renderApp(app, M, i);
+  // camera
+  const cam = k === 'app' ? M.cam : { x: 960, y: 540, z: 1 };
+  const z = cam.z, push = 1 + 0.015 * Math.sin(t * 0.15);
+  $('cam').style.transform = `translate(${960 - z * push * cam.x}px,${540 - z * push * cam.y}px) scale(${z * push})`;
+  // cursor + ripple + highlight
+  const cur = $('cur'), rip = $('rip'), hl = $('hl');
+  if (k === 'app' && M.cursor) { cur.style.display = 'block'; cur.style.left = (M.cursor.x - 6) + 'px'; cur.style.top = (M.cursor.y - 3) + 'px';
+    if (M.cursor.click >= 0) { rip.style.display = 'block'; const q = M.cursor.click; rip.style.left = M.cursor.x + 'px'; rip.style.top = M.cursor.y + 'px'; rip.style.transform = `scale(${0.4 + q * 1.2})`; rip.style.opacity = 1 - q; } else rip.style.display = 'none';
+  } else { cur.style.display = 'none'; rip.style.display = 'none'; }
+  if (k === 'app' && M.hl && M.hl.scene === i && M.hl.app === app && M.hl.rect) { const r = M.hl.rect; hl.style.display = 'block'; hl.style.left = (r.x - 8) + 'px'; hl.style.top = (r.y - 8) + 'px'; hl.style.width = (r.w + 16) + 'px'; hl.style.height = (r.h + 16) + 'px'; hl.style.opacity = 0.6 + 0.4 * Math.abs(Math.sin(t * 3)); } else hl.style.display = 'none';
+  // overlay layers
+  const ov = $('ov'), win = $('cam');
+  const fin = eo(clamp(lt / 0.35));
+  win.style.filter = ''; ov.style.display = 'none'; ov.style.background = '';
+  if (['card', 'chapter', 'cta'].includes(k)) {
+    win.style.filter = `blur(${10 * fin}px) brightness(${1 - 0.55 * fin})`;
+    ov.style.display = 'flex'; ov.style.opacity = fin;
+    if (ov.dataset.scene != i) { ov.dataset.scene = i;
+      if (k === 'card') ov.innerHTML = cardHTML(s.shot);
+      else if (k === 'chapter') ov.innerHTML = `<div class="chn">CHAPTER ${s.shot.n}</div><div class="cht">${esc(s.shot.t)}</div>`;
+      else ov.innerHTML = `<div class="chav">${CH === 'ai' ? 'AI?' : '$'}</div><div class="big" style="font-size:80px;margin-top:24px">${esc(CHANNEL[CH])}</div><div class="sb"><div class="sbb" id="sbb">SUBSCRIBE</div><div style="font-size:90px" id="like">&#128077;</div></div>`; }
+    ov.querySelectorAll('.st').forEach(e => { const q = eob(clamp((lt - 0.25 - 0.35 * (+e.dataset.i)) / 0.4)); e.style.opacity = clamp(q * 1.5); e.style.transform = `translateY(${(1 - q) * 30}px)`; });
+    if (k === 'cta') { const b = $('sbb'); const done = lt > d * 0.45; b.className = 'sbb' + (done ? ' done' : ''); b.textContent = done ? 'SUBSCRIBED  🔔' : 'SUBSCRIBE'; b.style.transform = `scale(${lt > d * 0.38 && lt < d * 0.48 ? 0.92 : 1})`; const lk = $('like'); const q = eob(clamp((lt - d * 0.55) / 0.4)); lk.style.transform = `scale(${0.3 + 0.7 * q}) rotate(${(1 - q) * -30}deg)`; lk.style.opacity = q; }
+    const inner = ov.firstElementChild; if (inner && k !== 'card') {}
+    ov.style.transform = `scale(${0.96 + 0.04 * fin})`;
+  }
+  // b-roll
+  const br = $('broll'), low = $('lower');
+  if (k === 'broll') { br.style.display = 'block'; br.style.opacity = fin;
+    const fi = Math.min(s.nframes, Math.floor(lt * 30) + 1); const img = $('bimg'); const src = `file://${BDIR}/s${i}_${String(fi).padStart(5, '0')}.jpg`;
+    img.style.transform = `scale(${1.02 + 0.05 * (lt / d)})`;
+    if (img.dataset.src !== src) { img.dataset.src = src; img.src = src; try { await img.decode(); } catch (e) { } }
+    if (s.shot.cap) { low.style.display = 'block'; const q = eob(clamp((lt - 0.4) / 0.45)); low.style.opacity = clamp(q * 1.4); low.style.transform = `translateX(${(1 - q) * -60}px)`; $('lowt').textContent = s.shot.cap; } else low.style.display = 'none';
+  } else { br.style.display = 'none'; low.style.display = 'none'; }
+  // chapter chip
+  const chip = $('chip'); if (s.chap && k !== 'chapter') { chip.style.display = 'block'; chip.innerHTML = `<b>CH ${s.chap.n}</b>${esc(s.chap.t)}`; } else chip.style.display = 'none';
+  // captions
+  const c = CAPS.find(c => t >= c.t0 && t < c.t1), cap = $('cap');
+  if (c && k !== 'chapter') { cap.style.display = 'block'; cap.innerHTML = c.ws.map(w => `<span class="${t >= w.start - 0.03 && t < (w.end + 0.08) ? 'on' : ''}">${esc(w.word.trim())}</span>`).join(' '); } else cap.style.display = 'none';
+  $('pbar').style.width = (100 * t / DUR) + '%';
+}
+</script></body></html>
