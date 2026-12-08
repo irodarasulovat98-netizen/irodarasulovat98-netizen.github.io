@@ -63,6 +63,75 @@ Yuqoridagi 8 ta Shorts kunlari band, shuning uchun bular bo'sh kunlarga va 21.12
 | AI Nobody Told You | Ya 14.12 | [⬇ MP4](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/long/ai_6_settings_to_turn_off.mp4) | [⬇ PNG](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/thumbnails/long_ai_6_settings.png) | 6 AI Settings You Should Turn Off Today |
 | Money Leaks | Sh 13.12 | [⬇ MP4](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/long/ml_money_leaks_draining_your_paycheck.mp4) | [⬇ PNG](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/thumbnails/long_ml_7_leaks.png) | 7 Money Leaks Draining Your Paycheck (2-Minute Fix for Each) |
 
+## Darsliklar (16:9, 14+ daqiqa) — haftalik
+
+| Kanal | Sana (06:00 Toshkent) | Video | Thumbnail | Sarlavha |
+|---|---|---|---|---|
+| Money Leaks | 10.12 | chatga yuborildi (137 MB) | [⬇ PNG](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/thumbnails/tut_ml01_zero_based_budget.png) | Build a Zero-Based Budget in Google Sheets: Full Step-by-Step Tutorial (Free) |
+| AI Nobody Told You | 11.12 | chatga yuborildi (112 MB) | [⬇ PNG](https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/thumbnails/tut_ai01_custom_instructions.png) | Make ChatGPT Know You: Custom Instructions Full Tutorial (Claude & Gemini Too) |
+
+Studio'da: **Visibility → Schedule**, sana va 06:00 (Toshkent), "Altered or synthetic content" → **Yes** (ovoz AI), Audience → Not made for kids, Category → Education.
+
+### tut_ml01_zero_based_budget — tavsif
+
+```
+Give every dollar a job. In this step-by-step tutorial you'll build a zero-based budget in Google Sheets from a blank file — the categories, the "Left to assign" cell that has to hit $0, live tracking, red highlights for leaks, and how to fix a line that goes over. Free, no templates, no apps.
+
+⏱ Chapters
+00:00 Intro
+00:46 The method
+01:47 Set up the sheet
+02:54 Every category
+04:36 Plan each line
+05:31 The magic cell
+06:10 Getting to zero
+07:19 Track it
+08:50 Make leaks turn red
+09:29 Totals
+10:11 Fixing a red line
+10:59 Irregular income & next month
+11:35 Bonus tips
+12:49 Mistakes to avoid
+
+Formulas used:
+Left to assign: =G1-SUM(B2:B20)
+Difference: =B2-C2
+Totals: =SUM(B2:B20)
+
+Example numbers are for illustration only. This is general education, not personal financial advice.
+
+#budgeting #zerobasedbudget #googlesheets #personalfinance #moneytips
+```
+
+Teglar: `zero based budget, zero-based budget google sheets, budget spreadsheet, google sheets budget tutorial, how to budget, budgeting for beginners, monthly budget, personal finance, give every dollar a job, money leaks`
+
+### tut_ai01_custom_instructions — tavsif
+
+```
+Stop getting generic answers. This full tutorial shows exactly how to set up ChatGPT Custom Instructions so it knows who you are and how you want answers — the four boxes, what to write in each, the one line that makes it ask you questions first, what you should never put in there, and how to test it. Then the same setup in Claude and Gemini.
+
+⏱ Chapters
+00:00 Intro
+00:58 Why the answers feel generic
+01:44 Where to find it
+02:33 The four boxes
+03:16 Step 1 · Who you are
+04:34 Step 2 · How to answer
+06:14 Step 3 · The 3-questions line
+07:34 Style and memory
+08:20 What never to add
+08:56 Save and test
+10:33 Claude
+11:07 Gemini
+11:44 Pro tips and mistakes
+
+Menu names can change between app versions — look for Settings → Personalization in ChatGPT, Settings → Profile in Claude, and Saved info in Gemini.
+
+#chatgpt #customInstructions #claude #gemini #aitips
+```
+
+Teglar: `chatgpt custom instructions, custom instructions tutorial, chatgpt personalization, how to use chatgpt better, chatgpt tips, claude preferences, gemini saved info, ai tutorial, chatgpt settings, prompt tips`
+
 ## Hozirgi 5 ta video uchun yangi thumbnail'lar (Money Leaks)
 
 | Video | Thumbnail |
