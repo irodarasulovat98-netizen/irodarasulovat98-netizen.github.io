@@ -30,3 +30,16 @@ The files directly in `studio/videos/shorts/` and `studio/videos/long/` are the 
 
 To add a video: add an entry to `videos.json` (each scene = one spoken sentence + one visual), then run `build_all.sh`. Long videos are listed in `longs.json`.
 Blender scene for the 3D subscription short: `blender/leak_scene.py`.
+
+## Shorts script rule: "teaser" format (from 11 Dec 2026, new Shorts only)
+
+Every NEW Short in `videos.json` follows this structure (already-made Shorts stay as they are). Source: `youtube/SIRLI_ARXIV_TAHLIL.md` in the studio repo, the mechanics only, never another channel's stories.
+
+1. **0–3 s hook:** one specific, surprising, checked fact (a number, a setting, a date). No generic opener.
+2. **Middle:** half the answer plus one vivid detail.
+3. **Cliffhanger:** "How to turn it off, plus N more, is in the full video on my channel. Tap my name." The full answer MUST really be in an existing long video or tutorial: no fake teasers.
+4. **CTA:** one comment question ("Which one surprised you? Tell me in the comments.") + Subscribe.
+5. **Last 1–2 s:** end card with the channel name and "FULL VIDEO ↑".
+6. Description: first line = the hook, then `Full video: <link to that long video>`, then sources.
+
+Facts stay true and sourced (AI: official docs/help pages; Money Leaks: plain-spoken but correct). Split a topic into a numbered series (Part 1/2/3) when it is too big for one Short.
