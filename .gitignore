@@ -3,3 +3,5 @@ studio/videos/.pending.json
 # OAuth secrets never go in git
 client_secret*.json
 .yt_token*.json
+__pycache__/
+*.pyc
