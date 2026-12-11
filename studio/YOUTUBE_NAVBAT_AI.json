@@ -1,0 +1,308 @@
+{
+ "rule": "AI Nobody Told You channel. Windsor.ai free plan: 1 YouTube upload per day for the whole team (resets midnight Pacific = 08:00 UTC). Upload via Windsor youtube upload_video, account 137083, private + publish_at (06:00 Tashkent), category 28, made_for_kids false. Each daily run uploads the next todo item in publish_at order.",
+ "windsor_account": "137083",
+ "queue": [
+  {
+   "channel": "ai",
+   "kind": "long",
+   "title": "6 AI Settings You Should Turn Off Today",
+   "publish_at": "2026-12-14T06:00:00+05:00",
+   "status": "scheduled",
+   "youtube_id": "WgcpC9yng2Y",
+   "source": "factory ai_6_settings_to_turn_off"
+  },
+  {
+   "channel": "ai",
+   "title": "I Turned Off This ChatGPT Setting (You Should Too) #Shorts",
+   "description": "I Turned Off This ChatGPT Setting (You Should Too)\n\nChatGPT is learning from everything you type. Unless you flip this one switch. Tap your name, then Settings, then Data controls. Find: Improve the model for everyone. It's on. Turn it off. Now your new chats aren't used to train the model. Need one private question? Start a Temporary Chat. It isn't saved to your history or memory. Follow. Tomorrow I'll show you what ChatGPT already remembers about you.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai01_chatgpt_training_off.mp4",
+   "source": "factory ai01_chatgpt_training_off",
+   "publish_at": "2026-12-13T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "ChatGPT Keeps a File on You. Here's How to Read It #Shorts",
+   "description": "ChatGPT Keeps a File on You. Here's How to Read It\n\nChatGPT keeps a list of facts about you. Want to see it? Open Settings, Personalization, Memory, then Manage memories. This is everything it saved. Your job. Your kids. Your plans. Delete one line, or clear them all. Don't want it saving anything new? Turn memory off right there. Check yours, and tell me in the comments what surprised you.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai02_chatgpt_memory.mp4",
+   "source": "factory ai02_chatgpt_memory",
+   "publish_at": "2026-12-14T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Real People Can Read Your Gemini Chats (Google Says So) #Shorts",
+   "description": "Real People Can Read Your Gemini Chats (Google Says So)\n\nGoogle's own privacy page says human reviewers may read some of your Gemini chats. Here's how to stop it. Go to my activity dot google dot com, then Gemini Apps Activity. On newer accounts it's called Keep Activity. Turn it off, and delete your old activity. Even when it's off, Google keeps chats for a short time to run the service. So never type passwords, card numbers, or medical details into any chatbot. Save this, and send it to the friend who tells Gemini everything.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai03_gemini_humans_read.mp4",
+   "source": "factory ai03_gemini_humans_read",
+   "publish_at": "2026-12-15T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "LinkedIn Uses Your Posts to Train AI — 1 Switch to Stop It #Shorts",
+   "description": "LinkedIn Uses Your Posts to Train AI — 1 Switch to Stop It\n\nYour LinkedIn posts might be training AI right now. Tap Me, then Settings and Privacy, then Data privacy. Find Data for Generative AI Improvement. If it says on, switch it off. It stops future use. It doesn't pull back what was already used. Share this with your team. Most people have never opened this menu.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai04_linkedin_trains_ai.mp4",
+   "source": "factory ai04_linkedin_trains_ai",
+   "publish_at": "2026-12-16T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "kind": "tutorial",
+   "title": "Make ChatGPT Know You: Custom Instructions Full Tutorial (Claude & Gemini Too)",
+   "description": "Stop getting generic answers. This full tutorial shows exactly how to set up ChatGPT Custom Instructions so it knows who you are and how you want answers — the four boxes, what to write in each, the one line that makes it ask you questions first, what you should never put in there, and how to test it. Then the same setup in Claude and Gemini.\n\n⏱ Chapters\n00:00 Intro\n00:58 Why the answers feel generic\n01:44 Where to find it\n02:33 The four boxes\n03:16 Step 1 · Who you are\n04:34 Step 2 · How to answer\n06:14 Step 3 · The 3-questions line\n07:34 Style and memory\n08:20 What never to add\n08:56 Save and test\n10:33 Claude\n11:07 Gemini\n11:44 Pro tips and mistakes\n\nMenu names can change between app versions — look for Settings → Personalization in ChatGPT, Settings → Profile in Claude, and Saved info in Gemini.\n\n#chatgpt #customInstructions #claude #gemini #aitips",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/tutorials/tut_ai01_custom_instructions.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/thumbnails/tut_ai01_custom_instructions.png",
+   "tags": [
+    "chatgpt custom instructions",
+    "custom instructions tutorial",
+    "chatgpt personalization",
+    "how to use chatgpt better",
+    "chatgpt tips",
+    "claude preferences",
+    "gemini saved info",
+    "ai tutorial",
+    "chatgpt settings",
+    "prompt tips"
+   ],
+   "source": "tutorial tut_ai01",
+   "status": "todo",
+   "publish_at": "2026-12-17T06:00:00+05:00"
+  },
+  {
+   "channel": "ai",
+   "title": "X Is Feeding Your Posts to Grok — Here's the Opt-Out #Shorts",
+   "description": "X Is Feeding Your Posts to Grok — Here's the Opt-Out\n\nEvery post you write on X can be used to train Grok. Open Settings and privacy, then Privacy and safety, then Grok and Third-party Collaborators. Untick the box that lets your posts and Grok chats be used for training. Can't find it on your phone? Open x dot com in a browser. Follow for one hidden setting every day.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai05_x_grok_optout.mp4",
+   "source": "factory ai05_x_grok_optout",
+   "publish_at": "2026-12-18T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "That ChatGPT Link You Shared? Anyone Can Open It #Shorts",
+   "description": "That ChatGPT Link You Shared? Anyone Can Open It\n\nShared a ChatGPT chat once? Anyone with that link can still read it. Go to Settings, Data controls, Shared links, then Manage. Here's every chat you ever shared. Delete the ones you don't need. Thirty seconds, and your old chats are private again. Follow for the next one.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai06_chatgpt_shared_links.mp4",
+   "source": "factory ai06_chatgpt_shared_links",
+   "publish_at": "2026-12-19T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "The AI Privacy Switch Hidden in Claude and Copilot #Shorts",
+   "description": "The AI Privacy Switch Hidden in Claude and Copilot\n\nUse Claude or Microsoft Copilot? There's a training switch for you too. In Claude: Settings, Privacy, then Help improve Claude. Turn it off. In Copilot: your profile, Privacy, then Model training on text, and on voice. Turn both off. Now you've done ChatGPT, Gemini, LinkedIn, X, Claude and Copilot. You're ahead of ninety nine percent of people.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai07_claude_copilot_switch.mp4",
+   "source": "factory ai07_claude_copilot_switch",
+   "publish_at": "2026-12-20T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Add This Line and ChatGPT Gets 10x Better #Shorts",
+   "description": "Add This Line and ChatGPT Gets 10x Better\n\nOne sentence makes every AI answer better. Add this to the end of your request: Before you answer, ask me three questions you need to do this well. Plan my week, gives you something generic. Add the line, and it asks about your job, your kids, your gym days. Now the plan actually fits. Works in ChatGPT, Gemini, Claude. All of them. Save this.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai08_ask_me_3_questions.mp4",
+   "source": "factory ai08_ask_me_3_questions",
+   "publish_at": "2026-12-21T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Claude Can Keep Your Chats for 5 Years. Check This Switch #Shorts",
+   "description": "If you allowed Claude to use your chats for training, new and resumed chats can be kept for up to five years; otherwise the normal period is 30 days. Check Settings → Privacy → model improvement.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-28_ai_short_claude-can-keep-your-chats-for-5-years.mp4",
+   "source": "archive 2026-11-28_ai_short_claude-can-keep-your-chats-for-5-years.mp4",
+   "publish_at": "2026-12-22T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Deleting a ChatGPT Chat Doesn't Delete Its Memory #Shorts",
+   "description": "OpenAI says ChatGPT's saved memories are stored separately from your chat history, so deleting a chat doesn't delete what was remembered from it. Remove it in Settings → Personalization → Memory, and delete the chat too.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-28_ai_short_deleting-a-chatgpt-chat-doesn-t-delete-its.mp4",
+   "source": "archive 2026-11-28_ai_short_deleting-a-chatgpt-chat-doesn-t-delete-its.mp4",
+   "publish_at": "2026-12-23T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Gemini History OFF Still Keeps Your Chats for 2 Months #Shorts",
+   "description": "Google split Gemini's activity setting into two switches, History and AI training. With History off, future chats are still kept for around two months (it used to be 72 hours). Where to check: profile → Gemini Apps Activity → both switches.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-28_ai_short_gemini-history-off-still-keeps-your-chats.mp4",
+   "source": "archive 2026-11-28_ai_short_gemini-history-off-still-keeps-your-chats.mp4",
+   "publish_at": "2026-12-24T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "ChatGPT Has 8 Personalities. Here's Where to Change It #Shorts",
+   "description": "ChatGPT has 8 base styles: profile → Personalization → Base style and tone. OpenAI says the personality changes only the style, not what ChatGPT can do. Characteristics let you set headers & lists and emoji to less.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-29_ai_short_chatgpt-has-8-personalities-here-s-where-to.mp4",
+   "source": "archive 2026-11-29_ai_short_chatgpt-has-8-personalities-here-s-where-to.mp4",
+   "publish_at": "2026-12-25T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Google Search Without the AI Answer: The Filter Nobody Uses #Shorts",
+   "description": "Google has a filter that hides the AI answer: after you search, tap Web (sometimes under More). Google says AI Overviews don't appear with it. You have to pick it on every search.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-29_ai_short_google-search-without-the-ai-answer-the.mp4",
+   "source": "archive 2026-11-29_ai_short_google-search-without-the-ai-answer-the.mp4",
+   "publish_at": "2026-12-26T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Make Claude Write Like You (Hidden Styles Setting) #Shorts",
+   "description": "Claude Styles: Normal, Concise, Formal, Explanatory, or create your own from samples of your writing or a plain description. Normal and Concise always stay in the menu.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-29_ai_short_make-claude-write-like-you-hidden-styles.mp4",
+   "source": "archive 2026-11-29_ai_short_make-claude-write-like-you-hidden-styles.mp4",
+   "publish_at": "2026-12-27T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Google AI Studio Is Free. But Read This First #Shorts",
+   "description": "Google AI Studio is free to use in all available countries, but Google says free-tier content is used to improve its products (the paid tier isn't). Test and learn, never paste private info.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-30_ai_short_google-ai-studio-is-free-but-read-this-first.mp4",
+   "source": "archive 2026-11-30_ai_short_google-ai-studio-is-free-but-read-this-first.mp4",
+   "publish_at": "2026-12-28T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Run AI on Your Laptop With No Internet (Free) #Shorts",
+   "description": "Run AI with no internet: open models like Google's Gemma can run on a laptop, and LM Studio (free for home and work since July 2025) lets you chat with downloaded models offline.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-30_ai_short_run-ai-on-your-laptop-with-no-internet-free.mp4",
+   "source": "archive 2026-11-30_ai_short_run-ai-on-your-laptop-with-no-internet-free.mp4",
+   "publish_at": "2026-12-29T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Turn Your Notes Into a Podcast With This Free Google Tool #Shorts",
+   "description": "NotebookLM: upload your own sources, tap Audio Overview, and two AI hosts discuss them. Google said in April 2025 Audio Overviews work in 50+ languages (Output Language setting).\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4",
+   "source": "archive 2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4",
+   "publish_at": "2026-12-30T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "AI reviewers can read your chats for up to 3 years #Shorts",
+   "description": "Human reviewers can see flagged AI conversations, and some are retained for up to three years. What that means for what you type.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_ai-reviewers-can-read-your-chats-for-up-to.mp4",
+   "source": "archive 2026-12-01_ai_short_ai-reviewers-can-read-your-chats-for-up-to.mp4",
+   "publish_at": "2026-12-31T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "ChatGPT Can Message You First (Scheduled Tasks) #Shorts",
+   "description": "ChatGPT scheduled tasks: ask it to do something at a set time, once or repeating. OpenAI's help center lists 3 active tasks on Free/Go, 5 on Plus, 15 on Pro; max once per hour.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4",
+   "source": "archive 2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4",
+   "publish_at": "2027-01-01T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "ChatGPT Can Split a Chat in Two (Branch in New Chat) #Shorts",
+   "description": "ChatGPT's Branch in new chat: open the ⋯ menu on any message to copy the conversation up to that point into a new chat. The original chat stays as it was.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4",
+   "source": "archive 2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4",
+   "publish_at": "2027-01-02T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "'Temporary' AI chats are still stored for 30 days #Shorts",
+   "description": "Temporary chat is not instant deletion — providers keep it for about 30 days for safety checks.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
+   "source": "archive 2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
+   "publish_at": "2027-01-03T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "The Copilot setting that changes what it keeps #Shorts",
+   "description": "One switch most people never open decides how much of your data the assistant stores.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_the-copilot-setting-that-changes-what-it-keeps.mp4",
+   "source": "archive 2026-12-01_ai_short_the-copilot-setting-that-changes-what-it-keeps.mp4",
+   "publish_at": "2027-01-04T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Use a separate account for work AI #Shorts",
+   "description": "A one-minute habit that keeps your work prompts out of your personal AI history.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
+   "source": "archive 2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
+   "publish_at": "2027-01-05T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "What a thumbs-up on an AI reply really does #Shorts",
+   "description": "Your feedback can send the whole conversation to be reviewed and used for training.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
+   "source": "archive 2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
+   "publish_at": "2027-01-06T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "What does the AI actually remember about you? #Shorts",
+   "description": "The memory feature quietly builds a profile — here's where to read and clear it.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_what-does-the-ai-actually-remember-about-you.mp4",
+   "source": "archive 2026-12-01_ai_short_what-does-the-ai-actually-remember-about-you.mp4",
+   "publish_at": "2027-01-07T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Your ChatGPT chats may train the model by default #Shorts",
+   "description": "Unless you switch it off, your conversations can be used to improve the model. Where to find the setting.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_your-chatgpt-chats-may-train-the-model-by-default.mp4",
+   "source": "archive 2026-12-01_ai_short_your-chatgpt-chats-may-train-the-model-by-default.mp4",
+   "publish_at": "2027-01-08T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  },
+  {
+   "channel": "ai",
+   "title": "Your Old ChatGPT Shared Links May Still Work. Delete Them Like This #Shorts",
+   "description": "Old ChatGPT shared links keep working until you delete them: Settings → Data controls → Shared links → Manage. Copies someone already saved to their account may remain.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_your-old-chatgpt-shared-links-may-still.mp4",
+   "source": "archive 2026-12-01_ai_short_your-old-chatgpt-shared-links-may-still.mp4",
+   "publish_at": "2027-01-09T06:00:00+05:00",
+   "status": "todo",
+   "kind": "short"
+  }
+ ]
+}
