@@ -177,6 +177,29 @@
    "description": "Your credit card statement has a box most people never read. Since two thousand nine, U.S. statements must show a minimum payment warning. It tells you how long it takes to pay off with only minimums, and how much it costs in total. Next to it, you'll often see a monthly amount that clears it in about three years. Open your statement tonight and find that box. Thirty seconds.\n\nMoney, explained simply — no finance degree needed.\nFull video: https://youtu.be/HsrGeA9YDxw\n📊 FREE Budget & Leak Tracker: https://docs.google.com/spreadsheets/d/1Twcq74D2BUoxtGAB_l5rDr2VbTaElUUGNRpBI39ICsE/copy\n\nSource: Credit CARD Act of 2009 — minimum payment warning\nEducation only — not personal financial advice. Voice: AI. Footage: Pixabay. Music: \"Dreamer\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\nIf you can't save yet, subscribe — the advice you need is still ahead. 👍\n\n#shorts #moneytips #personalfinance #savemoney",
    "source": "archive 2026-12-01_ml_short_the-box-on-your-credit-card-statement-nobody-reads.mp4",
    "status": "todo"
+  },
+  {
+   "publish_at": "2026-12-16T06:00:00+05:00",
+   "channel": "money_leaks",
+   "kind": "tutorial",
+   "title": "Build a Zero-Based Budget in Google Sheets: Full Step-by-Step Tutorial (Free)",
+   "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/tutorials/tut_ml01_zero_based_budget.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/thumbnails/tut_ml01_zero_based_budget.png",
+   "description": "Give every dollar a job. In this step-by-step tutorial you'll build a zero-based budget in Google Sheets from a blank file — the categories, the \"Left to assign\" cell that has to hit $0, live tracking, red highlights for leaks, and how to fix a line that goes over. Free, no templates, no apps.\n\n⏱ Chapters\n00:00 Intro\n00:46 The method\n01:47 Set up the sheet\n02:54 Every category\n04:36 Plan each line\n05:31 The magic cell\n06:10 Getting to zero\n07:19 Track it\n08:50 Make leaks turn red\n09:29 Totals\n10:11 Fixing a red line\n10:59 Irregular income & next month\n11:35 Bonus tips\n12:49 Mistakes to avoid\n\nFormulas used:\nLeft to assign: =G1-SUM(B2:B20)\nDifference: =B2-C2\nTotals: =SUM(B2:B20)\n\nExample numbers are for illustration only. This is general education, not personal financial advice.\n\n#budgeting #zerobasedbudget #googlesheets #personalfinance #moneytips",
+   "tags": [
+    "zero based budget",
+    "zero-based budget google sheets",
+    "budget spreadsheet",
+    "google sheets budget tutorial",
+    "how to budget",
+    "budgeting for beginners",
+    "monthly budget",
+    "personal finance",
+    "give every dollar a job",
+    "money leaks"
+   ],
+   "source": "tutorial tut_ml01",
+   "status": "todo"
   }
  ]
 }
