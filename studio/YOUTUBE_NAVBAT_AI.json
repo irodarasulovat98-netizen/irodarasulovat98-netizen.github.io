@@ -56,8 +56,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai02_chatgpt_memory.mp4",
       "source": "factory ai02_chatgpt_memory",
       "publish_at": "2026-12-14T06:00:00+05:00",
-      "status": "todo",
-      "kind": "short"
+      "status": "scheduled",
+      "kind": "short",
+      "youtube_id": "zFaBRjeaC3g",
+      "uploaded_via": "yt_api",
+      "uploaded_at": "2026-12-12"
     },
     {
       "channel": "ai",
@@ -66,8 +69,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai03_gemini_humans_read.mp4",
       "source": "factory ai03_gemini_humans_read",
       "publish_at": "2026-12-15T06:00:00+05:00",
-      "status": "todo",
-      "kind": "short"
+      "status": "scheduled",
+      "kind": "short",
+      "youtube_id": "1NefeIIxJMk",
+      "uploaded_via": "yt_api",
+      "uploaded_at": "2026-12-12"
     },
     {
       "channel": "ai",
@@ -76,8 +82,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai04_linkedin_trains_ai.mp4",
       "source": "factory ai04_linkedin_trains_ai",
       "publish_at": "2026-12-16T06:00:00+05:00",
-      "status": "todo",
-      "kind": "short"
+      "status": "scheduled",
+      "kind": "short",
+      "youtube_id": "oO7qUPjj_9s",
+      "uploaded_via": "yt_api",
+      "uploaded_at": "2026-12-12"
     },
     {
       "channel": "ai",
@@ -86,8 +95,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai05_x_grok_optout.mp4",
       "source": "factory ai05_x_grok_optout",
       "publish_at": "2026-12-17T06:00:00+05:00",
-      "status": "todo",
-      "kind": "short"
+      "status": "scheduled",
+      "kind": "short",
+      "youtube_id": "zA9rDmn1lI8",
+      "uploaded_via": "yt_api",
+      "uploaded_at": "2026-12-12"
     },
     {
       "channel": "ai",
@@ -96,8 +108,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai06_chatgpt_shared_links.mp4",
       "source": "factory ai06_chatgpt_shared_links",
       "publish_at": "2026-12-18T06:00:00+05:00",
-      "status": "todo",
-      "kind": "short"
+      "status": "scheduled",
+      "kind": "short",
+      "youtube_id": "4H2K09zapMc",
+      "uploaded_via": "yt_api",
+      "uploaded_at": "2026-12-12"
     },
     {
       "channel": "ai",
@@ -107,7 +122,8 @@
       "source": "factory ai07_claude_copilot_switch",
       "publish_at": "2026-12-19T06:00:00+05:00",
       "status": "todo",
-      "kind": "short"
+      "kind": "short",
+      "last_error": "init error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}"
     },
     {
       "channel": "ai",
