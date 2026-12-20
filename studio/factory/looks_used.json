@@ -1,0 +1,192 @@
+[
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai01_chatgpt_training_off",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai02_chatgpt_memory",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai03_gemini_humans_read",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai04_linkedin_trains_ai",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai05_x_grok_optout",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai06_chatgpt_shared_links",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai07_claude_copilot_switch",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ai08_ask_me_3_questions",
+  "channel": "ai"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml02_48_hour_rule",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml03_pay_yourself_first",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml04_sinking_funds",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml06_retention_call",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml07_snowball_vs_avalanche",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml08_unit_price",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml09_pay_in_4_trap",
+  "channel": "ml"
+ },
+ {
+  "palette": "navy",
+  "font": "black",
+  "bgp": "grid",
+  "cap": "outline",
+  "anim": "pop",
+  "lay": "A",
+  "video": "ml10_starter_emergency_fund",
+  "channel": "ml"
+ },
+ {
+  "palette": "ember",
+  "font": "black",
+  "bgp": "scan",
+  "cap": "box",
+  "anim": "stamp",
+  "lay": "B",
+  "video": "ai09_dont_paste_this",
+  "channel": "ai"
+ },
+ {
+  "palette": "ivory",
+  "font": "serif",
+  "bgp": "lines",
+  "cap": "marker",
+  "anim": "rise",
+  "lay": "C",
+  "video": "ai10_small_print_warning",
+  "channel": "ai"
+ },
+ {
+  "palette": "matrix",
+  "font": "mono",
+  "bgp": "scan",
+  "cap": "lower",
+  "anim": "fade",
+  "lay": "A",
+  "video": "ai11_fake_cases_fine",
+  "channel": "ai"
+ }
+]
