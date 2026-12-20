@@ -9,3 +9,8 @@
   does NOT apply. The owner confirmed: "avtomatik yuklanaversin" (keep uploading automatically).
   The daily upload tasks for both channels keep running from the queues
   (`studio/YOUTUBE_NAVBAT.json`, `studio/YOUTUBE_NAVBAT_AI.json`).
+
+- **20 Dec 2026, what works (owner's channel stats):** videos framed as a *secret / hidden thing nobody told you*
+  brought noticeably more views and subscribers. Every new AI-channel idea, title and hook starts from that angle
+  (a hidden setting, a hidden cost, what the company doesn't say), kept factual and checkable as the playbook requires.
+  This sits on top of the teaser-format Shorts rule in `studio/factory/README.md` and `youtube/SIRLI_ARXIV_TAHLIL.md`.
