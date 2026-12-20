@@ -1013,7 +1013,8 @@
      "sub": "what AI companies don't tell you"
     }
    }
-  ]
+  ],
+  "look": "dossier"
  },
  {
   "id": "ai10_small_print_warning",
@@ -1074,7 +1075,8 @@
      "sub": "more things nobody told you"
     }
    }
-  ]
+  ],
+  "look": "paper"
  },
  {
   "id": "ai11_fake_cases_fine",
@@ -1137,6 +1139,7 @@
      "sub": "more things nobody told you"
     }
    }
-  ]
+  ],
+  "look": "terminal"
  }
 ]

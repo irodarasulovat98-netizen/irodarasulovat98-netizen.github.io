@@ -43,3 +43,19 @@ Every NEW Short in `videos.json` follows this structure (already-made Shorts sta
 6. Description: first line = the hook, then `Full video: <link to that long video>`, then sources.
 
 Facts stay true and sourced (AI: official docs/help pages; Money Leaks: plain-spoken but correct). Split a topic into a numbered series (Part 1/2/3) when it is too big for one Short.
+
+## Every video looks different (from 20 Dec 2026)
+
+YouTube's "inauthentic / mass-produced content" policy can remove monetization from channels whose videos
+are all the same template. So:
+
+- **Look:** each entry in `videos.json` sets `"look"`: `blueprint` (original blue grid), `dossier` (case-file, red,
+  mono type, stamp animation), `paper` (light editorial, serif, highlighter captions), `terminal` (green console,
+  mono, lowercase captions), `neon` (purple glass, italic, pill captions). Looks change background, fonts, colours,
+  caption style and position, header and progress-bar position, entrance animation and caption chunk size.
+  Never give two videos in a row the same look on one channel.
+- **Structure:** don't repeat the same scene sequence (hook → quote → list → steps → cta) in every Short. Vary the
+  order, the scene types and the length.
+- **Substance matters most:** every script is its own researched idea with a checkable source. Visual variety alone
+  does not satisfy the policy.
+- Whisper can mishear words (e.g. "PINs" → "pens"): compare `*.words.json` with the script before rendering.

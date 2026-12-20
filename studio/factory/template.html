@@ -48,9 +48,75 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000}
 #cap{position:absolute;left:5%;right:5%;text-align:center;font-family:IB;font-size:var(--fs-cap);line-height:1.15;text-transform:uppercase;letter-spacing:-1px;-webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 6px 0 rgba(0,0,0,.6)}
 #cap span{margin:0 .12em}
 #cap .on{color:var(--acc)}
+
+@font-face{font-family:MONO;src:url(file:///usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-ExtraBold.ttf)}
+@font-face{font-family:SERIF;src:url(file:///usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf)}
+/* ---- looks: every video can wear a different design (set "look" in videos.json) ---- */
+#stage:not(.look-blueprint) .coinp{display:none}
+.ml:not(.look-blueprint) #grid{display:block}
+/* dossier: case-file / classified */
+.look-dossier #bg{background:radial-gradient(circle at 50% 35%,#2a2420 0,#15110e 60%,#080605 100%)}
+.look-dossier #grid{opacity:.07;background-image:repeating-linear-gradient(0deg,#fff 0 2px,transparent 2px 9px);background-size:auto}
+.look-dossier #head{font-family:MONO;letter-spacing:4px;color:#ff3b30}
+.look-dossier #head span{border:4px solid #ff3b30;padding:8px 20px}
+.look-dossier .hookline,.look-dossier .bigt{letter-spacing:-2px}
+.look-dossier .card,.look-dossier .bubble{background:#e8dcc2;border-radius:6px;font-family:MONO}
+.look-dossier .card .ct{color:#8a1c1c;text-transform:uppercase;letter-spacing:3px}
+.look-dossier .li{border-bottom-color:#c9b993}
+.look-dossier .bubble:after{border-top-color:#e8dcc2;border-left-color:#e8dcc2}
+.look-dossier .chip{border-radius:4px;font-family:MONO}
+.look-dossier .sub,.look-dossier .step{font-family:MONO;color:#d9cfbd}
+.look-dossier .num{border-radius:4px;color:#fff}
+.look-dossier #cap{font-family:MONO;-webkit-text-stroke:0;text-shadow:none;letter-spacing:0}
+.look-dossier #cap span{background:#000;padding:2px 12px}
+.look-dossier #cap .on{color:#fff;background:#ff3b30}
+/* paper: light editorial */
+#stage.look-paper{color:#141414}
+.look-paper #bg{background:#f1ece2}
+.look-paper #grid{opacity:.55;background-image:linear-gradient(#ddd5c4 2px,transparent 2px);background-size:100% 64px}
+.look-paper .hookline,.look-paper .bigt,.look-paper .mline{font-family:SERIF;letter-spacing:-2px;text-shadow:none}
+.look-paper .sub{color:#555}
+.look-paper #head{color:#141414}
+.look-paper .card,.look-paper .bubble{box-shadow:0 18px 40px rgba(0,0,0,.15);background:#fff;border:4px solid #141414;border-radius:14px}
+.look-paper .bubble:after{border-top-color:#141414;border-left-color:#141414}
+.look-paper .chip{background:#fff;border-color:#141414;color:#141414}
+.look-paper .chip.last{color:#fff}
+.look-paper .arrow{color:#141414}
+.look-paper .num{color:#fff}
+.look-paper #cap{-webkit-text-stroke:0;text-shadow:none;text-transform:none;font-family:IX;color:#141414;letter-spacing:0}
+.look-paper #cap .on{background:#ffe14d;color:#141414;border-radius:8px}
+/* terminal: hacker console */
+.look-terminal #bg{background:radial-gradient(circle at 50% 40%,#08160f 0,#030807 70%)}
+.look-terminal #grid{opacity:.14;background-image:repeating-linear-gradient(0deg,#39ff88 0 1px,transparent 1px 7px);background-size:auto}
+.look-terminal .hookline,.look-terminal .bigt,.look-terminal .mline{font-family:MONO;letter-spacing:-5px;text-shadow:0 0 34px rgba(57,255,136,.35)}
+.look-terminal .sub,.look-terminal #head{font-family:MONO;color:#8fd9ae;letter-spacing:2px}
+.look-terminal .card,.look-terminal .bubble{background:#0b1611;color:#d8ffe8;border:3px solid #39ff88;border-radius:10px;font-family:MONO;box-shadow:0 0 60px rgba(57,255,136,.15)}
+.look-terminal .bubble:after{display:none}
+.look-terminal .li{border-bottom-color:#1f3a2b}
+.look-terminal .card .ct{color:#39ff88}
+.look-terminal .chip,.look-terminal .step{font-family:MONO}
+.look-terminal .chip{border-radius:8px;border-color:#39ff88}
+.look-terminal #cap{font-family:MONO;text-transform:lowercase;-webkit-text-stroke:0;text-shadow:none;color:#d8ffe8;letter-spacing:0}
+/* neon: purple glass */
+.look-neon #bg{background:linear-gradient(160deg,#1a0533 0,#3b0f6b 45%,#0b0220 100%)}
+.look-neon #grid{opacity:.10;background-image:repeating-linear-gradient(45deg,#ff4fd8 0 3px,transparent 3px 40px);background-size:auto}
+.look-neon .hookline,.look-neon .bigt{font-style:italic;text-shadow:0 0 44px rgba(0,229,255,.45)}
+.look-neon .card,.look-neon .bubble{background:rgba(255,255,255,.1);color:#fff;border:3px solid rgba(255,255,255,.3)}
+.look-neon .bubble:after{display:none}
+.look-neon .card .ct{color:#ff9ef0}
+.look-neon .li{border-bottom-color:rgba(255,255,255,.15)}
+.look-neon #cap{text-transform:none;-webkit-text-stroke:0;font-family:IX;text-shadow:none;letter-spacing:0}
+.look-neon #cap span{background:rgba(0,0,0,.55);padding:4px 16px;border-radius:16px;margin:0 4px}
 </style></head><body><div id="stage"><div id="bg"></div><div id="grid"></div><div id="coins"></div><div id="bar"></div><div id="head"></div><div id="scenes"></div><div id="cap"></div></div>
 <script>
-let S, W, H, V, SC = [], CAPS = [], DUR;
+let S, W, H, V, SC = [], CAPS = [], DUR, LK;
+const LOOKS = {
+  blueprint: { acc: null, cap: .72, top: .17, bot: .66, head: 'top', bar: 'top', anim: 'pop', chunk: 3 },
+  dossier: { acc: '#ff3b30', cap: .78, top: .15, bot: .70, head: 'top', bar: 'bottom', anim: 'stamp', chunk: 2 },
+  paper: { acc: '#d62828', cap: .80, top: .12, bot: .72, head: 'bottom', bar: 'none', anim: 'rise', chunk: 4 },
+  terminal: { acc: '#39ff88', cap: .74, top: .18, bot: .68, head: 'top', bar: 'top', anim: 'fade', chunk: 3 },
+  neon: { acc: '#00e5ff', cap: .69, top: .20, bot: .63, head: 'bottom', bar: 'bottom', anim: 'rise', chunk: 4 },
+};
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const eob = p => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2); };
 const eo = p => 1 - Math.pow(1 - p, 3);
@@ -60,16 +126,18 @@ function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 function setup(spec) {
   S = spec; W = spec.w; H = spec.h; V = spec.video; DUR = spec.dur;
   const st = document.getElementById('stage');
-  st.className = V.channel + (H > W ? '' : ' hz'); st.style.width = W + 'px'; st.style.height = H + 'px';
+  const lname = LOOKS[V.look] ? V.look : 'blueprint'; LK = LOOKS[lname];
+  st.className = V.channel + (H > W ? '' : ' hz') + ' look-' + lname; st.style.width = W + 'px'; st.style.height = H + 'px';
   const vert = H > W, k = vert ? 1 : 0.78;
   const r = document.documentElement.style;
-  r.setProperty('--acc', V.channel === 'ai' ? '#f5c400' : '#ffd400');
+  r.setProperty('--acc', LK.acc || (V.channel === 'ai' ? '#f5c400' : '#ffd400'));
   r.setProperty('--fs-hook', (vert ? 170 : 175) + 'px'); r.setProperty('--fs-big', (vert ? 150 : 165) + 'px');
   r.setProperty('--fs-sub', (vert ? 52 : 54) + 'px'); r.setProperty('--fs-chip', (vert ? 64 : 62) + 'px');
   r.setProperty('--fs-math', (vert ? 110 : 130) + 'px'); r.setProperty('--fs-cap', (vert ? 74 : 66) + 'px');
   r.setProperty('--card-w', (vert ? 960 : 1200) + 'px');
   const head = document.getElementById('head');
-  head.style.top = (vert ? 120 : 40) + 'px';
+  head.style.top = (vert ? (LK.head === 'bottom' ? H - 190 : 120) : (LK.head === 'bottom' ? H - 110 : 40)) + 'px';
+  const bar = document.getElementById('bar'); if (LK.bar === 'bottom') { bar.style.top = 'auto'; bar.style.bottom = '0'; } if (LK.bar === 'none') bar.style.display = 'none';
   head.innerHTML = V.channel === 'ai' ? '<img src="file:///home/user/irodarasulovat98-netizen.github.io/assets/logo.png"><span>AI NOBODY TOLD YOU</span>' : '<span>MONEY LEAKS</span>';
   // coin particles
   const cw = document.getElementById('coins'); let seed = 7;
@@ -78,15 +146,15 @@ function setup(spec) {
     d.style.width = d.style.height = s + 'px'; d.dataset.x = rnd() * W; d.dataset.y = rnd() * H; d.dataset.sp = 30 + rnd() * 70; cw.appendChild(d); }
   // scenes
   const box = document.getElementById('scenes');
-  const top = vert ? 0.17 * H : 0.13 * H, bot = vert ? 0.66 * H : 0.78 * H;
+  const top = vert ? LK.top * H : 0.13 * H, bot = vert ? LK.bot * H : 0.78 * H;
   spec.scenes.forEach((sc, i) => {
     const el = document.createElement('div'); el.className = 'scene'; el.style.top = top + 'px'; el.style.height = (bot - top) + 'px';
     el.innerHTML = build(sc.v); box.appendChild(el); SC.push({ el, t0: sc.t0, t1: sc.t1, v: sc.v });
   });
-  document.getElementById('cap').style.top = (vert ? 0.72 * H : 0.83 * H) + 'px';
+  document.getElementById('cap').style.top = (vert ? LK.cap * H : 0.83 * H) + 'px';
   // caption chunks
   let cur = [];
-  spec.words.forEach((w, i) => { cur.push(w); const end = /[.,?!:]$/.test(w.word) || cur.length >= 3;
+  spec.words.forEach((w, i) => { cur.push(w); const end = /[.,?!:]$/.test(w.word) || cur.length >= LK.chunk;
     if (end || i === spec.words.length - 1) { CAPS.push(cur); cur = []; } });
 }
 
@@ -116,7 +184,12 @@ function build(v) {
 }
 
 function kids(el) { return Array.from(el.children); }
-function pop(e, p, from = 0.4) { const s = from + (1 - from) * eob(clamp(p)); e.style.transform = `scale(${p <= 0 ? 0 : s})`; e.style.opacity = clamp(p * 3); }
+function pop(e, p, from = 0.4) {
+  const q = clamp(p), a = LK.anim;
+  if (a === 'rise') { e.style.transform = `translateY(${(1 - eo(q)) * 90}px)`; e.style.opacity = q; return; }
+  if (a === 'fade') { e.style.transform = `translateX(${(1 - eo(q)) * -40}px)`; e.style.opacity = q; return; }
+  if (a === 'stamp') { e.style.transform = `scale(${p <= 0 ? 0 : 1 + 0.6 * (1 - eo(q))}) rotate(${(1 - q) * -5}deg)`; e.style.opacity = clamp(p * 2); return; }
+  const s = from + (1 - from) * eob(q); e.style.transform = `scale(${p <= 0 ? 0 : s})`; e.style.opacity = clamp(p * 3); }
 
 function draw(t) {
   document.getElementById('bar').style.width = (100 * clamp(t / DUR)) + '%';
