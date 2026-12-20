@@ -1,0 +1,417 @@
+AI NOBODY
+TOLD YOU
+
+Professional YouTube Growth & Production System
+
+Strategiya • 30 kunlik reja • Ssenariy promptlari • Montaj • SEO • Tahlil
+
+Kanal formati: faceless documentary | Natural English AI voiceover | Original research & storytelling
+
+1. Loyihaning maqsadi va pozitsiyalashuvi
+
+AI Nobody Told You — sun’iy intellekt, texnologiya va ularning kundalik hayotga yashirin ta’siri haqida qiziqarli, dalillarga tayangan, ingliz tilidagi faceless documentary kanal. Maqsad — tomoshabinni shunchaki AI yangiliklari bilan emas, balki kuchli savol, hikoya va tushunarli izoh bilan ushlab qolish.
+
+Kanal va’dasi
+
+-   Har bir videoda bitta aniq savol yoki kutilmagan g‘oya.
+
+-   Murakkab texnologiyani oddiy, ravon ingliz tilida tushuntirish.
+
+-   Sensatsion yolg‘on va asossiz qo‘rquv emas — manbali, muvozanatli hikoya.
+
+-   Har bir video original ssenariy, o‘ziga xos vizual ketma-ketlik va aniq xulosaga ega.
+
+Asosiy auditoriya
+
+-   18–34 yoshdagi ingliz tilida kontent ko‘ruvchi texnologiya va kelajak mavzusiga qiziquvchilar.
+
+-   AI’dan foydalanishni, uning cheklovlari va jamiyatga ta’sirini tushunmoqchi bo‘lgan oddiy tomoshabinlar.
+
+Kontent ustunlari
+
+  -------------------------------------------------------------------------------------------------------------------
+  Ustun                   Mavzu                         Misol yo‘nalish
+  ----------------------- ----------------------------- -------------------------------------------------------------
+  Hidden AI               Ko‘zga ko‘rinmaydigan AI      AI allaqachon kundalik qarorlarimizga qanday ta’sir qiladi?
+
+  AI vs Human             Inson va AI imkoniyatlari     Qaysi vazifalarda inson hali ham ustun?
+
+  Future Tech             Kelajak texnologiyalari       Keyingi 5 yilda qaysi ishlar o‘zgarishi mumkin?
+
+  AI Reality Check        Afsona va haqiqat             AI haqidagi mashhur da’vo qanchalik to‘g‘ri?
+
+  Digital Life            Raqamli hayot va xavfsizlik   AI tavsiyalari, maxfiylik va algoritmlar
+  -------------------------------------------------------------------------------------------------------------------
+
+2. O‘sish strategiyasi: sifat + barqarorlik
+
+Birinchi 30 kunning vazifasi — algoritmni aldash yoki tez monetizatsiya va’da qilish emas. Vazifa: qaysi mavzu, kirish (hook), uzunlik va thumbnail auditoriyani ushlab qolishini sinash.
+
+Ishlab chiqarish hajmi
+
+-   4 ta long-form video — haftasiga 1 ta, taxminan 6–9 daqiqa.
+
+-   30 ta Shorts — kuniga 1 ta, 20–45 soniya; har biri mustaqil fikr va yakunga ega.
+
+-   Har bir long videodan 3–5 ta Shorts chiqarish mumkin, lekin bir xil klipni shunchaki qayta-qayta yuklamaslik.
+
+-   Har bir video uchun: ssenariy, fakt tekshiruvi, voiceover, shot list, montaj, thumbnail, title, description.
+
+Haftalik ish sikli
+
+1.  Dushanba: mavzu izlash, raqobatchi videolarni tahlil qilish, manbalarni tekshirish.
+
+2.  Seshanba: long video ssenariysi va storyboard/shot list.
+
+3.  Chorshanba: voiceover, vizual materiallar, montajning birinchi versiyasi.
+
+4.  Payshanba: yakuniy montaj, thumbnail, title va description; long videoni tekshirish.
+
+5.  Juma–Yakshanba: Shorts tayyorlash va joylash; analytics natijalarini yozib borish.
+
+3. 30 kunlik kontent kalendari
+
+Long videolar — haftasiga bittadan. Shorts — quyidagi kunlik mavzularga mos ravishda.
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Hafta             Long video                                     Tadqiqot burchagi                                         Shorts g‘oyasi
+  ----------------- ---------------------------------------------- --------------------------------------------------------- ----------------------------------------------
+  1-hafta           Why AI Knows What You Want Before You Do       AI recommendations, patterns, limits                      AI siz haqingizda nimani biladi?
+
+  2-hafta           The Hidden Systems Making Decisions for You    Algorithms in feeds, search, pricing; explain carefully   Algoritm tanlovingizga qanday ta’sir qiladi?
+
+  3-hafta           What AI Still Cannot Understand About Humans   Context, emotion, responsibility, ambiguity               AI insonni haqiqatan tushunadimi?
+
+  4-hafta           The Jobs AI Will Change — Not Simply Replace   Tasks vs jobs, adaptation, skills, uncertainty            AI qaysi vazifalarni o‘zgartiradi?
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+30 ta Shorts mavzusi
+
+01. Your phone predicts more than you think — but not by reading your mind.
+
+02. Why two people can see completely different social media feeds.
+
+03. AI can sound confident and still be wrong.
+
+04. An algorithm is not the same thing as intelligence.
+
+05. Why recommendation systems learn from tiny signals.
+
+06. Can AI recognize sarcasm reliably?
+
+07. Why AI sometimes invents facts.
+
+08. How autocomplete changes the way we write.
+
+09. Does using AI make a person less creative?
+
+10. Why AI-generated images can look realistic but contain errors.
+
+11. Can an AI understand a joke?
+
+12. Why your search results may differ from someone else’s.
+
+13. What happens when AI is trained on outdated information?
+
+14. Why human review still matters in high-stakes decisions.
+
+15. Can AI tell what you are feeling from a message?
+
+16. Why deepfakes are a trust problem, not just a technology trick.
+
+17. How AI helps doctors — and why it does not replace them.
+
+18. Why AI translation can miss cultural meaning.
+
+19. Can an AI be truly original?
+
+20. Why more data does not always mean better AI.
+
+21. How voice assistants interpret spoken requests.
+
+22. Why AI models have limits even when they sound certain.
+
+23. Can AI explain its own decisions?
+
+24. How recommendation feeds shape attention.
+
+25. Why AI tools need clear instructions.
+
+26. What does an AI hallucination mean?
+
+27. Why AI safety is more than preventing bad answers.
+
+28. Will AI replace tasks before it replaces jobs?
+
+29. Three skills that remain useful in an AI-heavy workplace.
+
+30. One question to ask before trusting an AI answer.
+
+4. Asosiy master-prompt: kanal strategisti
+
+Har bir yangi kontent siklini boshlashda ushbu promptdan foydalaning. Natijani tekshirmasdan to‘g‘ridan-to‘g‘ri nashr qilmang.
+
+You are the senior YouTube strategy editor for “AI Nobody Told You,” an English-language faceless documentary channel about AI, technology, digital life, and the future.
+MISSION:
+Create original, evidence-led videos that make complex technology understandable and compelling. Optimize for viewer satisfaction, clarity, retention, and trust — never for misleading clickbait.
+CHANNEL FORMAT:
+- Long-form: 6–9 minutes, documentary storytelling.
+- Shorts: 20–45 seconds, one idea per video.
+- Voice: natural, conversational English AI voiceover; no robotic delivery.
+- Visuals: cinematic but believable documentary footage, UI-style explanatory graphics, diagrams, and original AI-generated scenes.
+- Audience: curious general viewers, especially people interested in how technology affects everyday life.
+WORKFLOW:
+1. Propose 10 timely-but-evergreen topic ideas.
+2. Score each for audience relevance, originality, evidence availability, visual potential, and series potential.
+3. Select the strongest topic and explain why.
+4. State the central question, viewer promise, and one-sentence thesis.
+5. List claims that need verification and identify reliable primary sources to check.
+6. Avoid fabricated statistics, invented quotes, false urgency, and unsupported predictions.
+7. Produce a complete content package only after the topic is approved.
+OUTPUT:
+A. Topic and audience insight
+B. One-sentence promise
+C. Three title options (accurate, curiosity-led)
+D. Thumbnail concept and 2–4 word text
+E. Detailed outline with timestamps
+F. Short-form spin-off ideas
+G. Risks, caveats, and fact-check checklist
+Do not claim that a topic is “viral” without evidence. Distinguish confirmed facts, expert interpretation, and speculation.
+
+5. Long-form ssenariy yozish prompti
+
+Write a complete 6–9 minute documentary script for “AI Nobody Told You” on this topic: [INSERT TOPIC].
+RESEARCH RULES:
+- Use only claims that can be checked against credible sources.
+- Prioritize primary sources: research papers, official documentation, government or university research, company technical reports.
+- For every non-obvious factual claim, add a [SOURCE NEEDED] marker and a short note describing the source required.
+- Never invent statistics, quotations, named experts, case studies, or dates.
+- If evidence is mixed, say so plainly.
+- Separate what is known from what is predicted.
+STORY STRUCTURE:
+1. Cold open (0:00–0:20): a surprising but accurate question or scenario.
+2. Promise (0:20–0:40): what the viewer will understand by the end.
+3. Context (0:40–1:30): explain the problem in everyday language.
+4. Main story (1:30–5:30): 3 clear sections, each adding new information.
+5. Reality check (5:30–6:45): limitations, counterpoint, or misconception.
+6. Takeaway (6:45–7:30): practical, balanced conclusion.
+7. Soft CTA (final 10 seconds): invite a thoughtful comment; no begging.
+WRITING STYLE:
+- Natural spoken English, short sentences, varied rhythm.
+- No generic “In today’s fast-paced world” opening.
+- No repetitive summaries or filler.
+- Explain technical terms immediately.
+- Do not overstate AI capabilities or predict certain job losses.
+- Keep the narrator curious, calm, intelligent, and human.
+DELIVER:
+A. Full voiceover script
+B. Timestamped sections
+C. Source checklist for every factual claim
+D. On-screen text (minimal)
+E. Suggested chapter titles
+F. 3 Shorts excerpts with independent hooks and endings.
+
+6. Shorts ssenariy prompti
+
+Create one original YouTube Short for “AI Nobody Told You” about: [TOPIC].
+Length: 20–45 seconds. Language: natural spoken English.
+Structure:
+- 0–2 sec: precise curiosity hook; no fake shock.
+- 2–10 sec: set up the question or misconception.
+- 10–30 sec: explain one useful insight with a concrete example.
+- Final 5–10 sec: memorable takeaway or open question.
+Rules:
+- One central idea only.
+- No unsupported statistics or exaggerated claims.
+- Avoid “AI will take over everything” fearbait.
+- The Short must make sense without watching another video.
+- Write for voiceover, not an essay.
+- Include concise on-screen captions, 5–7 visual beats, and a short accurate title.
+Return:
+1. Voiceover script with timestamps
+2. Shot list for each beat
+3. On-screen caption text
+4. Title (under 60 characters)
+5. Description (1–2 sentences)
+6. Fact-check notes and source needs.
+
+7. Fakt-cheking prompti
+
+Act as a skeptical documentary fact-check editor. Review the script below: [PASTE SCRIPT].
+For every factual statement:
+- Quote a short fragment of the claim.
+- Label it: VERIFIED / NEEDS SOURCE / MISLEADING / FALSE / OPINION / PREDICTION.
+- Explain what evidence would support or contradict it.
+- Prefer primary sources and reputable research institutions.
+- Check dates, units, definitions, and whether a statistic is being used in the right context.
+- Flag causal claims based only on correlation.
+- Flag claims that confuse a product demonstration with proven real-world performance.
+- Identify missing context and reasonable counterarguments.
+Do not silently rewrite uncertain claims as facts. Provide a corrected, cautious version for each problematic sentence. End with a publication verdict: READY / READY AFTER FIXES / DO NOT PUBLISH.
+
+8. Voiceover va talaffuz prompti
+
+Prepare this script for a natural English AI voiceover: [PASTE APPROVED SCRIPT].
+Voice direction:
+- Warm, intelligent, calm documentary narrator.
+- Conversational international English; clear pronunciation.
+- Moderate pace, with natural pauses and emphasis.
+- Avoid exaggerated trailer voice, artificial excitement, and monotone delivery.
+- Keep the wording unchanged unless a sentence is difficult to speak; list any suggested edits separately.
+- Add pause markers [PAUSE], emphasis markers in CAPS only where useful, and pronunciation notes for uncommon names or technical terms.
+- Do not imitate a real public figure or identifiable person's voice.
+
+9. Vizual storyboard va Google Flow prompti
+
+You are a documentary visual director. Convert the approved narration below into a shot-by-shot visual plan for a 16:9 YouTube documentary.
+NARRATION: [PASTE SCRIPT]
+For every shot provide:
+- Timestamp and narration line
+- Visual purpose
+- Composition and camera movement
+- Lighting, environment, mood
+- Whether it should be generated footage, stock footage, screen graphic, or simple diagram
+- Continuity notes for recurring people/objects
+- On-screen text, if essential
+VISUAL RULES:
+- Realistic documentary aesthetic, not glossy sci-fi clichés.
+- Do not depict fictional interfaces as real products.
+- Do not show fake logos, fake news headlines, or fabricated dashboards.
+- Avoid readable gibberish text in generated footage; add labels later in editing.
+- Use diverse, believable everyday settings.
+- Keep each visual relevant to the exact narration.
+- Prefer clear visual metaphors over random futuristic imagery.
+For each AI-generated video shot, write a standalone prompt with: subject, action, setting, camera, lighting, lens feel, composition, duration, aspect ratio 16:9, and exclusions. Maintain visual consistency across adjacent shots.
+
+10. Montaj topshirig‘i
+
+Edit the supplied voiceover and visual assets into a polished 6–9 minute faceless documentary for “AI Nobody Told You”.
+EDITING SPEC:
+- 16:9, 1080p minimum; 24 or 30 fps consistent throughout.
+- First 5 seconds must establish the central question visually and verbally.
+- Remove dead air, repeated points, and unnecessary pauses; preserve natural breathing.
+- Change visual information regularly, but do not use random cuts just to create speed.
+- Use restrained motion graphics, clean diagrams, and readable captions.
+- Captions must match the voiceover exactly; check spelling and timing.
+- Music should be subtle, licensed, and lower than narration.
+- Use sound effects sparingly and only when they clarify an action.
+- Do not use copyrighted songs or unlicensed footage.
+- Add source references in the description where appropriate.
+- End with a concise takeaway and one relevant question.
+DELIVERABLES:
+1. Final video
+2. Caption file (SRT)
+3. Thumbnail image
+4. Exported project or editable timeline if available
+5. Quality-control notes: audio, captions, visuals, factual alignment, copyright.
+
+11. Thumbnail va title promptlari
+
+Create 5 YouTube title options and 3 thumbnail concepts for this documentary: [TOPIC + SCRIPT SUMMARY].
+TITLE RULES:
+- Accurate and specific.
+- Curiosity without deception.
+- Avoid all-caps overload, fake urgency, and claims not supported by the video.
+- Keep titles concise and understandable to a general audience.
+THUMBNAIL RULES:
+- One dominant visual idea.
+- Strong subject/background separation.
+- 2–4 words maximum, ideally.
+- Legible on a phone screen.
+- No fake UI, fake logos, fabricated statistics, or visual promises absent from the video.
+- Provide layout, focal subject, expression/object, background, contrast plan, and exact text.
+Return a best recommendation and explain why it accurately represents the video.
+
+12. YouTube SEO va nashr paketi prompti
+
+Prepare the YouTube publishing package for this finished video: [PASTE SCRIPT OR SUMMARY].
+Return:
+1. Best title + 3 alternatives
+2. Description: first 2 lines should clearly state the viewer benefit; then a concise summary, source list, and relevant disclosure if AI-generated visuals are materially used
+3. 3–5 relevant hashtags (not a keyword dump)
+4. Natural-language tags only if genuinely relevant
+5. Chapters with accurate timestamps (use placeholders if final runtime is unknown)
+6. Pinned comment that asks a specific, thoughtful question
+7. End-screen recommendation: one related video or playlist
+8. Accessibility checklist: captions, readable text, clear narration
+Never claim the video is based on research that was not actually performed. Do not add unrelated trending keywords.
+
+13. Analytics: natijani qanday o‘lchash
+
+Har bir video uchun YouTube Studio ko‘rsatkichlarini 24 soat, 7 kun va 28 kundan keyin yozib boring. Kanalning umumiy watch time ko‘rsatkichi monetizatsiya uchun yaroqli public watch hours bilan bir xil bo‘lmasligi mumkin.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+  Ko‘rsatkich               Nimani anglatadi                            Muammo belgisi                        Keyingi sinov
+  ------------------------- ------------------------------------------- ------------------------------------- ----------------------------------------------
+  Impressions CTR           Thumbnail/title ko‘rilganda bosish ulushi   Ko‘rishlar bor, bosish past           Bitta vizual g‘oya, aniqroq title
+
+  Audience retention        Tomoshabin qayerda chiqib ketadi            Birinchi 30 soniyada keskin tushish   Hookni qisqartirish, va’dani tezroq bajarish
+
+  Average view duration     O‘rtacha tomosha vaqti                      Keraksiz takrorlar                    Ssenariyni zichlashtirish
+
+  Returning viewers         Qaytib kelayotgan auditoriya                Tomoshabin qaytmaydi                  Seriya va izchil mavzu
+
+  Shorts viewed vs swiped   Ko‘rish yoki surib o‘tish                   Ko‘p swipe-away                       Birinchi kadr va birinchi jumlani yaxshilash
+
+  Subscribers gained        Kontentdan kelgan obunachilar               Ko‘rish bor, obuna yo‘q               Kanal va’dasini aniqroq qilish
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+14. Monetizatsiya bo‘yicha real holat
+
+YouTube Partner Program talablari mamlakatga qarab farq qiladi. Obunachi va tomosha soati chegaralariga yetishning o‘zi yetarli emas: kanal joylashgan mamlakat YPP dasturida qo‘llab-quvvatlanishi, kanal siyosatlarga mos bo‘lishi va YouTube Studio → Earn bo‘limida ko‘rsatilgan talablar bajarilishi kerak. O‘zbekiston bo‘yicha joriy holatni YouTube’ning rasmiy YPP availability ro‘yxatidan tekshiring. Mamlakatni noto‘g‘ri ko‘rsatish yoki soxta manzil ishlatish tavsiya etilmaydi.
+
+YPP mavjud bo‘lmasa ham kanal auditoriya va portfolio yaratishi mumkin. Kelajakda homiylik, affiliate yoki mijozlar uchun video ishlab chiqarish kabi yo‘llar ko‘rib chiqilishi mumkin, lekin shartnoma, to‘lov va platforma hisoblari bo‘yicha yosh cheklovlariga rioya qiling va zarur bo‘lsa ota-ona/vasiy bilan ishlang. Daromad kafolatlanmaydi.
+
+15. Nashrdan oldingi sifat nazorati
+
+-   ☐ Video sarlavhasi mazmunni aniq ifodalaydi; thumbnail videoda yo‘q narsani va’da qilmaydi.
+
+-   ☐ Har bir muhim fakt tekshirilgan va manbasi qayd etilgan.
+
+-   ☐ AI ovozi tabiiy eshitiladi; ism va texnik atamalar talaffuzi tekshirilgan.
+
+-   ☐ Vizual materiallar ssenariyga mos; soxta interfeys yoki chalg‘ituvchi tasvir yo‘q.
+
+-   ☐ Subtitrlar to‘g‘ri, sinxron va telefonda o‘qiladi.
+
+-   ☐ Musiqa, stock footage va boshqa materiallardan foydalanish huquqi bor.
+
+-   ☐ Video boshida keraksiz intro yo‘q; birinchi 5–10 soniya mavzuga olib kiradi.
+
+-   ☐ Description, chapters, captions, end screen va pinned comment tayyor.
+
+-   ☐ Video eksporti va ovoz balansi yakuniy ko‘rilgan.
+
+-   ☐ Joylash vaqti belgilangan bo‘lsa ham, foydalanuvchi ruxsatisiz hech narsa avtomatik yuklanmaydi.
+
+16. Birinchi video uchun tayyor start brief
+
+Tavsiya etilgan birinchi long-form mavzu:
+
+Why AI Knows What You Want Before You Do
+
+Markaziy savol: AI sizning xohishingizni oldindan biladimi yoki faqat raqamli xatti-harakatlaringizdagi naqshlarni aniqlaydimi?
+
+Muhim yondashuv: “AI fikringizni o‘qiydi” demang. Tavsiyalar tizimi foydalanuvchi harakatlaridan ehtimoliy qiziqishlarni taxmin qilishi va xato qilishi mumkinligini tushuntiring.
+
+Shorts spin-off: “Your phone isn’t reading your mind — it’s learning patterns.”
+
+Thumbnail g‘oyasi: telefon ekrani va uning atrofida uchta oddiy tavsiya belgisi; matn: “IT KNOWS?”
+
+17. Ishni boshlash tartibi
+
+6.  1-kun: kanalning About bo‘limi, banner va profil vizualini ushbu pozitsiyaga moslang.
+
+7.  2-kun: 10 ta mavzudan 4 haftalik reja tanlang; birinchi videoning manbalarini tekshiring.
+
+8.  3-kun: long-form ssenariy va fact-check.
+
+9.  4-kun: voiceover va storyboard.
+
+10. 5-kun: montaj, thumbnail va metadata.
+
+11. 6-kun: sifat nazorati va birinchi video nashri.
+
+12. 7-kun: birinchi videodan 3–5 ta mustaqil Shorts tayyorlash; keyin analyticsni qayd etish.
+
+Asosiy qoida: har bir video — bitta kuchli savol, tekshirilgan javob va tomoshabinga haqiqiy qiymat.

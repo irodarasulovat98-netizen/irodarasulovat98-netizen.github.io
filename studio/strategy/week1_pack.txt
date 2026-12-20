@@ -1,0 +1,382 @@
+AI NOBODY
+TOLD YOU
+
+WEEK 01 — COMPLETE PRODUCTION PACK
+
+The Hidden Side of AI
+7 Shorts + 1 Long-form video
+Natural English AI voiceover • Faceless documentary style
+
+Production standard: 9:16 Shorts | 16:9 Long-form | Original demonstrations
+
+1. Project brief
+
+Channel positioning: an English-language AI education and technology channel for a global audience. The editorial promise is to test AI tools, explain useful capabilities, examine privacy and reliability, and show practical workflows in clear, accessible language.
+
+Week 1 theme: THE HIDDEN SIDE OF AI. The content should demonstrate real tools and real outputs. Do not invent test results, claim features that have not been checked, or use misleading hooks.
+
+Weekly publishing plan
+
+  -----------------------------------------------------------------------------------
+  Day                     Format                  Topic
+  ----------------------- ----------------------- -----------------------------------
+  1                       Short 01                3 AI Tools — One Test
+
+  2                       Short 02                What Does ChatGPT Remember?
+
+  3                       Short 03                Never Share This With AI
+
+  4                       Long video              ChatGPT vs Gemini vs Claude
+
+  5                       Short 04                AI Can Read Your PDF
+
+  6                       Short 05                The Biggest AI Mistake
+
+  7                       Shorts 06–07            AI Image Test + AI Hallucinations
+  -----------------------------------------------------------------------------------
+
+2. Shorts production scripts
+
+SHORT 01 — 3 AI TOOLS, ONE TEST
+
+Target length: 35–40 seconds | Format: 9:16
+
+Thumbnail: 3 AIs. ONE TEST.
+
+VOICEOVER — ENGLISH
+
+  I gave three of the world's most popular AI assistants exactly the same task. ChatGPT. Gemini. And Claude. I asked each one to explain a complicated topic to a complete beginner. The results were surprisingly different. One gave me a structured explanation. Another focused on simplicity. And the third took a more detailed approach. But here's what matters: there isn't one AI that's best at everything. The real question is — which one works best for your task? Follow AI Nobody Told You for more real AI experiments.
+
+EDITING INSTRUCTIONS
+
+-   0–3s: Show the three AI names/logos with a quick, clean transition.
+
+-   3–8s: Show the exact same prompt being entered into all three tools.
+
+-   8–20s: Show short, readable excerpts from the actual responses.
+
+-   20–30s: Put the responses side by side and highlight observable differences.
+
+-   30–40s: End with the question: “Which one would you choose?” and channel branding.
+
+YOUTUBE DESCRIPTION
+
+  Three AI assistants. One identical task. Three different approaches.
+  We tested ChatGPT, Gemini, and Claude to see how they explain complex topics.
+  Which AI assistant do you prefer?
+  #AI #ChatGPT #Gemini #Claude #ArtificialIntelligence #AINobodyToldYou
+
+SHORT 02 — WHAT DOES CHATGPT REMEMBER?
+
+Target length: 30–40 seconds | Format: 9:16
+
+Thumbnail: DOES AI REMEMBER YOU?
+
+VOICEOVER — ENGLISH
+
+  Have you ever wondered what ChatGPT remembers about you? Some AI assistants can use memory features to personalize future conversations. That might include your preferences, interests, or details you've shared. But memory is not the same as remembering every single conversation. You can review available memory settings and manage what is saved. Here's the question: have you ever checked your AI memory settings? Don't assume. Go and check.
+
+EDITING INSTRUCTIONS
+
+-   0–4s: Use a restrained digital-memory network animation.
+
+-   4–12s: Show the ChatGPT interface and introduce the memory concept.
+
+-   12–23s: Screen-record the current Memory settings; verify the current UI before recording.
+
+-   23–33s: Show where users can review or manage the setting.
+
+-   33–40s: End with “Have you checked yours?”
+
+YOUTUBE DESCRIPTION
+
+  AI personalization is useful, but do you know how memory works?
+  Explore your AI memory settings and understand what information may be used to personalize your experience.
+  #ChatGPT #AIMemory #AIPrivacy #ArtificialIntelligence
+
+SHORT 03 — NEVER SHARE THIS WITH AI
+
+Target length: 35–40 seconds | Format: 9:16
+
+Thumbnail: DON'T SHARE THIS!
+
+VOICEOVER — ENGLISH
+
+  AI tools can be incredibly useful. But there are three things you should never casually paste into an AI chatbot. First: passwords and login credentials. Second: banking PINs and private financial security information. Third: sensitive identity documents containing personal information. Even when a tool offers privacy protections, you should think carefully before sharing sensitive data. Remove private details before uploading documents. Convenience should never replace caution.
+
+EDITING INSTRUCTIONS
+
+-   0–3s: Strong STOP title card; avoid alarmist sound effects.
+
+-   3–10s: Show a password icon and label it “Passwords”.
+
+-   10–17s: Show a generic bank-security icon; do not show real account details.
+
+-   17–24s: Show a blurred sample identity document clearly marked “DEMO”.
+
+-   24–35s: Demonstrate redacting personal details before upload.
+
+-   35–40s: Close with “Protect your data”.
+
+YOUTUBE DESCRIPTION
+
+  AI privacy starts with what you choose to share.
+  Learn three categories of sensitive information you should protect when using AI tools.
+  #AIPrivacy #CyberSecurity #ChatGPT #DigitalSafety
+
+SHORT 04 — AI CAN READ YOUR PDF
+
+Target length: 30–40 seconds | Format: 9:16
+
+Thumbnail: PDF → AI ANSWERS
+
+VOICEOVER — ENGLISH
+
+  Imagine having a 100-page document and needing just five important answers. You don't always have to read every page manually. Use an AI tool that supports document uploads. Upload your PDF and ask: 'Summarize this document in five key points. Include the page or section supporting each point.' Now you have a starting point for understanding the document. But always verify important answers against the original source.
+
+EDITING INSTRUCTIONS
+
+-   0–4s: Show a long PDF document scrolling quickly.
+
+-   4–10s: Upload a non-sensitive sample PDF to a tool that supports document analysis.
+
+-   10–20s: Type the exact prompt on screen.
+
+-   20–30s: Show the answer and its cited page/section, if available.
+
+-   30–40s: Compare one answer against the original PDF.
+
+YOUTUBE DESCRIPTION
+
+  A simple AI workflow for understanding long PDF documents.
+  Upload, ask focused questions, and verify the answers against the original document.
+  #AITools #PDF #Productivity #AIWorkflow
+
+SHORT 05 — THE BIGGEST AI MISTAKE
+
+Target length: 30–40 seconds | Format: 9:16
+
+Thumbnail: AI IS NOT ALWAYS RIGHT
+
+VOICEOVER — ENGLISH
+
+  The biggest mistake people make with AI? Trusting every answer without checking it. AI can produce confident explanations that contain incorrect information. It can misunderstand a question, invent a source, or miss important context. So here's a better habit: ask for sources. Check the original information. And never use AI as your only source for important decisions. AI can help you think. But you still need to think for yourself.
+
+EDITING INSTRUCTIONS
+
+-   0–4s: Show a chatbot answer appearing confidently on screen.
+
+-   4–12s: Highlight a claim that needs verification; use a clearly labeled demo example.
+
+-   12–22s: Open the original source and compare the claim.
+
+-   22–32s: Show a simple “Ask → Check → Verify” sequence.
+
+-   32–40s: End with “AI can help you think. Verify the answer.”
+
+YOUTUBE DESCRIPTION
+
+  AI can sound confident and still be wrong.
+  Learn why verification matters when using artificial intelligence.
+  #AI #AIMistakes #FactChecking #ArtificialIntelligence
+
+SHORT 06 — CAN YOU SPOT AN AI IMAGE?
+
+Target length: 30–40 seconds | Format: 9:16
+
+Thumbnail: REAL OR AI?
+
+VOICEOVER — ENGLISH
+
+  Look at this picture carefully. Does it look real? Or was it generated by artificial intelligence? AI image generators are becoming increasingly capable of creating realistic scenes. But sometimes you can notice strange details. Look closely at reflections, small text, object consistency, and unusual visual patterns. Can you spot the difference? Comment with your guess before the reveal.
+
+EDITING INSTRUCTIONS
+
+-   0–3s: Show one original AI-generated image without revealing the answer.
+
+-   3–8s: Hold the image long enough for viewers to inspect it.
+
+-   8–22s: Zoom into three details; avoid claiming every irregularity proves an image is AI-generated.
+
+-   22–30s: Reveal that the image was AI-generated and briefly explain the visual clues.
+
+-   30–40s: Invite viewers to comment with their guess.
+
+YOUTUBE DESCRIPTION
+
+  Real or AI-generated?
+  Take a closer look and see if you can spot the details.
+  #AIImages #AIGenerated #AIChallenge #Technology
+
+SHORT 07 — AI HALLUCINATIONS
+
+Target length: 30–40 seconds | Format: 9:16
+
+Thumbnail: AI MADE THIS UP?
+
+VOICEOVER — ENGLISH
+
+  Why does AI sometimes make things up? It's called an AI hallucination. Language models generate responses based on patterns learned during training and the context they receive. Sometimes the result sounds convincing but isn't supported by facts. That's why a polished answer doesn't automatically mean an accurate answer. Ask for evidence. Verify important claims. And stay curious. Because knowing how AI fails is just as important as knowing how it works.
+
+EDITING INSTRUCTIONS
+
+-   0–4s: Show a generated answer with a highlighted claim.
+
+-   4–12s: Use a subtle glitch or text distortion to introduce the concept.
+
+-   12–22s: Show a clearly labeled example of an unsupported claim.
+
+-   22–32s: Demonstrate checking the claim against a reliable source.
+
+-   32–40s: End card: “VERIFY, DON'T JUST TRUST”.
+
+YOUTUBE DESCRIPTION
+
+  AI hallucinations explained in simple terms.
+  Learn why AI can generate convincing but inaccurate answers.
+  #AIHallucination #ArtificialIntelligence #AIExplained
+
+3. Long-form flagship video
+
+Title: I Tested ChatGPT, Gemini and Claude — Which AI Is Actually Better?
+
+Thumbnail text: THE AI SHOWDOWN
+
+Target duration: 8–10 minutes | Format: 16:9 | Style: faceless documentary
+
+Full voiceover script
+
+INTRO — 0:00–0:35
+
+Three of the most popular AI assistants. One identical set of challenges. And one question: which one actually gives the best results? Today, we're testing ChatGPT, Gemini, and Claude. Not based on advertisements. Not based on hype. We're giving them the same tasks and comparing their actual responses. Let's find out what each one does best.
+
+TEST 1 — EXPLAINING COMPLEX IDEAS — 0:35–2:30
+
+Our first challenge is simple. Explain a complicated technology concept to someone who has never studied technology. We're using the exact same prompt for all three assistants. The goal is to see which one is easiest to understand. [INSERT REAL SCREEN RECORDINGS OF ALL THREE RESPONSES]
+Let's compare the results. ChatGPT gives us this explanation. Gemini approaches the question differently. And Claude provides another perspective. Which explanation is easiest to understand? Let's evaluate clarity, structure, and whether the explanation actually answers the question. [INSERT YOUR REAL OBSERVATIONS]
+
+TEST 2 — WRITING AND CREATIVITY — 2:30–4:30
+
+Now let's test creativity. We're asking all three assistants to write a short introduction for a documentary about the future of artificial intelligence. Same prompt. Same instructions. [INSERT REAL RESPONSES]
+Notice the differences in tone, structure, and storytelling. A good response isn't just grammatically correct. It needs to sound natural and keep the audience interested. [INSERT YOUR REAL OBSERVATIONS]
+
+TEST 3 — SOLVING A REAL PROBLEM — 4:30–6:45
+
+For our final challenge, we're giving each assistant a practical problem. Create a realistic one-day productivity plan for someone who has several important tasks and limited time. Let's see how each AI handles priorities, scheduling, and practical recommendations. [INSERT REAL RESPONSES]
+Now let's compare the results. Which plan is the most realistic? Which one gives the clearest steps? And which one makes assumptions that need correcting? [INSERT YOUR REAL OBSERVATIONS]
+
+FINAL RESULTS — 6:45–8:30
+
+So, what did we learn? There isn't necessarily one AI assistant that's best at everything. One may work better for a particular writing task. Another may suit a research or productivity workflow. And your results may depend on the exact model, settings, and task. The most useful approach is to test AI tools against your own needs instead of choosing one simply because it's popular.
+
+OUTRO — 8:30–9:00
+
+Which AI assistant would you choose: ChatGPT, Gemini, or Claude? Tell us in the comments. And subscribe to AI Nobody Told You for honest AI experiments, practical tutorials, and the things nobody tells you about artificial intelligence.
+
+Long-form editing instructions
+
+-   0:00–0:35: Fast cinematic opening, three AI names/logos, concise title card.
+
+-   0:35–2:30: First experiment; show the exact prompt and authentic screen recordings.
+
+-   2:30–4:30: Writing test; compare the actual outputs with readable on-screen highlights.
+
+-   4:30–6:45: Practical task; show the plans and evaluate them using consistent criteria.
+
+-   6:45–8:30: Summarize observations in a simple comparison graphic. Do not invent scores.
+
+-   8:30–9:00: Ask viewers which assistant they prefer and invite them to subscribe.
+
+Long-form YouTube description
+
+Which AI assistant is actually better: ChatGPT, Gemini, or Claude?
+We tested three popular AI assistants using the same prompts and three different challenges:
+• Explaining complex ideas
+• Writing and creativity
+• Solving practical problems
+Instead of relying on hype, we compare real responses and examine what each assistant does well.
+The results may surprise you.
+Subscribe to AI Nobody Told You for practical AI experiments, useful tutorials, and honest explanations of artificial intelligence.
+#ChatGPT #Gemini #Claude #AIComparison #ArtificialIntelligence
+
+4. Visual identity and editing standards
+
+Shorts
+
+-   Canvas: 1080 × 1920, vertical 9:16.
+
+-   Target length: 30–45 seconds; keep each video focused on one idea.
+
+-   Voice: natural-sounding English AI voiceover; check pronunciation of product names.
+
+-   Captions: readable, high contrast, ideally no more than two lines at a time.
+
+-   Visual changes: approximately every 2–4 seconds when useful; avoid random transitions.
+
+-   Music: licensed track or YouTube Audio Library; keep it below the narration.
+
+-   Do not spend the first seconds on a logo animation. Start with the hook.
+
+Long-form
+
+-   Canvas: 1920 × 1080, horizontal 16:9.
+
+-   Target length: 8–10 minutes, only as long as the evidence and story justify.
+
+-   Use original screen recordings of the tools and prompts.
+
+-   Use B-roll and motion graphics to clarify ideas, not as filler.
+
+-   Include a simple comparison graphic based on observed results.
+
+-   Put relevant sources and tool links in the description where appropriate.
+
+-   Keep narration, captions, and background music balanced.
+
+5. Quality-control checklist
+
+-   ☐ The opening gives viewers a clear reason to keep watching.
+
+-   ☐ The English voiceover sounds natural and product names are pronounced correctly.
+
+-   ☐ Every feature shown has been checked in the current product interface.
+
+-   ☐ Any comparison is based on the same prompt and real outputs.
+
+-   ☐ No fabricated results, invented citations, or unsupported claims.
+
+-   ☐ Thumbnail accurately represents the video and uses a short readable phrase.
+
+-   ☐ Description and hashtags match the actual content.
+
+-   ☐ Music, footage, images, and sound effects are original, licensed, or otherwise permitted.
+
+-   ☐ The video adds original explanation, testing, or analysis rather than reusing other creators' work.
+
+6. Performance review after publishing
+
+Review results after each video has had enough time to reach viewers. Do not judge a video from views alone. Use the following metrics to decide what to improve:
+
+  ----------------------------------------------------------------------------------------
+  Metric                              What it helps diagnose
+  ----------------------------------- ----------------------------------------------------
+  Shorts: Viewed vs. swiped away      Whether the opening earns attention.
+
+  Shorts: Average percentage viewed   Whether viewers stay through the video.
+
+  Long-form: Impressions CTR          Whether title and thumbnail attract clicks.
+
+  Long-form: Average view duration    Whether the story sustains interest.
+
+  Audience retention graph            Where viewers leave or rewatch.
+
+  Subscribers gained per video        Which topics convert viewers into subscribers.
+
+  Returning viewers                   Whether the channel is building a repeat audience.
+  ----------------------------------------------------------------------------------------
+
+7. Production status and publishing boundary
+
+This document contains the first week's production scripts, editing briefs, thumbnail text, descriptions, and quality checks. It is a production plan, not a record of completed videos. No video has been rendered, uploaded, or scheduled by creating this document.
+
+Monthly target: 30 Shorts + 4 long-form videos. Week 1 target: 7 Shorts + 1 long-form video. After the first week, review channel analytics and adjust the next week's topics based on actual audience response.
