@@ -1141,5 +1141,871 @@
    }
   ],
   "look": "terminal"
+ },
+ {
+  "id": "tut_ai02_stop_ai_making_things_up",
+  "channel": "ai",
+  "format": "tutorial",
+  "title": "Why AI Makes Things Up (7 Fixes)",
+  "thumb": "tut_ai02_stop_ai_making_things_up",
+  "scenes": [
+   {
+    "say": "In twenty twenty-three, two lawyers in New York walked into federal court with a legal brief full of court cases.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "2 LAWYERS",
+      "1 CHATBOT",
+      "*6 FAKE CASES*"
+     ]
+    }
+   },
+   {
+    "say": "The cases had names. They had quotes. They had page numbers. And not one of them existed.",
+    "v": {
+     "type": "list",
+     "title": "What ChatGPT gave them",
+     "items": [
+      "Case names",
+      "Quotes",
+      "Page numbers"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "ChatGPT had invented them. The judge fined the lawyers and their firm five thousand dollars.",
+    "v": {
+     "type": "big",
+     "big": "$5,000 FINE",
+     "sub": "Mata v. Avianca, New York, June 2023",
+     "bad": true
+    }
+   },
+   {
+    "say": "Here's what nobody told you. This isn't a rare glitch. Every AI chatbot can do this, and the companies say so in small print under every chat box.",
+    "v": {
+     "type": "quote",
+     "text": "ChatGPT can make mistakes. Check important info."
+    }
+   },
+   {
+    "say": "So in this video, I'll show you seven tricks that make AI far less likely to make things up, and far easier to catch when it does.",
+    "v": {
+     "type": "big",
+     "big": "7 TRICKS",
+     "sub": "so AI stops making things up"
+    }
+   },
+   {
+    "say": "They work in ChatGPT, Gemini, Claude and Copilot. No paid plan needed.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "ChatGPT",
+      "Gemini",
+      "Claude & Copilot"
+     ]
+    }
+   },
+   {
+    "say": "And stay to the end, because trick number seven turns all of them into one prompt you can copy and paste. Most people never think to do it.",
+    "v": {
+     "type": "big",
+     "big": "TRICK #7",
+     "sub": "one copy-paste prompt. at the end."
+    }
+   },
+   {
+    "say": "But first, you need to see why AI makes things up. Once you see this, you'll never trust a chatbot the same way again.",
+    "v": {
+     "type": "chapter",
+     "n": 0,
+     "of": 7,
+     "title": "Why AI makes things up"
+    }
+   },
+   {
+    "say": "A chatbot doesn't look facts up in a big book of truth. It writes one small piece of text at a time.",
+    "v": {
+     "type": "big",
+     "big": "1 WORD AT A TIME",
+     "sub": "not a book of facts"
+    }
+   },
+   {
+    "say": "At every step, it asks itself one question: what word most likely comes next?",
+    "v": {
+     "type": "quote",
+     "text": "What word most likely comes next?"
+    }
+   },
+   {
+    "say": "Look at this. The sentence is: the capital of Australia is. The model scores every possible next word.",
+    "v": {
+     "type": "tokens",
+     "prompt": "The capital of Australia is",
+     "opts": [
+      [
+       "Canberra",
+       72
+      ],
+      [
+       "Sydney",
+       21
+      ],
+      [
+       "Melbourne",
+       7
+      ]
+     ]
+    }
+   },
+   {
+    "say": "These numbers are just an illustration, but the idea is real. Usually the right answer wins. But sometimes a wrong answer sounds just as likely.",
+    "v": {
+     "type": "big",
+     "big": "LIKELY ≠ TRUE",
+     "sub": "illustration, not real model numbers",
+     "bad": true
+    }
+   },
+   {
+    "say": "Quick question for you. Pause the video if you want.",
+    "v": {
+     "type": "big",
+     "big": "QUICK QUIZ",
+     "sub": "pause if you want"
+    }
+   },
+   {
+    "say": "When a chatbot invents a fake source, what is it actually doing? A, lying on purpose. B, searching the internet badly. Or C, writing what a source would look like.",
+    "v": {
+     "type": "quiz",
+     "q": "A chatbot invents a fake source. What is it doing?",
+     "opts": [
+      "Lying on purpose",
+      "Searching the internet badly",
+      "Writing what a source would look like"
+     ],
+     "answer": 2
+    }
+   },
+   {
+    "say": "The answer is C. It isn't lying. It has no idea it's wrong. It writes something that looks like a source, because that's what a good answer usually looks like.",
+    "v": {
+     "type": "check",
+     "big": "ANSWER: C",
+     "sub": "it writes what a source looks like"
+    }
+   },
+   {
+    "say": "That's called a hallucination. And it's most common in three places.",
+    "v": {
+     "type": "big",
+     "big": "HALLUCINATION",
+     "sub": "confident, fluent, and false"
+    }
+   },
+   {
+    "say": "Exact numbers and dates. Quotes and sources. And anything that happened after the model's training data ends.",
+    "v": {
+     "type": "list",
+     "title": "Where AI invents the most",
+     "items": [
+      "Exact numbers & dates",
+      "Quotes & sources",
+      "Recent events"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Every model has a knowledge cutoff. It simply hasn't seen what happened after it. Ask about last week, and without search turned on, it may guess.",
+    "v": {
+     "type": "big",
+     "big": "KNOWLEDGE CUTOFF",
+     "sub": "it may guess about recent events"
+    }
+   },
+   {
+    "say": "Now you know why. Let's fix it. Trick number one is the biggest one, and it's the one the lawyers didn't use.",
+    "v": {
+     "type": "big",
+     "big": "LET'S FIX IT",
+     "sub": "trick #1 is the biggest"
+    }
+   },
+   {
+    "say": "Trick one. Give it the source.",
+    "v": {
+     "type": "chapter",
+     "n": 1,
+     "of": 7,
+     "title": "Give it the source"
+    }
+   },
+   {
+    "say": "When you ask a question from memory, the AI answers from memory, and memory is where it invents.",
+    "v": {
+     "type": "big",
+     "big": "FROM MEMORY",
+     "sub": "is where it invents",
+     "bad": true
+    }
+   },
+   {
+    "say": "So don't make it remember. Paste the article, upload the PDF, or share the page. Then ask your question about that text.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Paste the text or upload the file",
+      "Ask about that text",
+      "Not about the whole world"
+     ]
+    }
+   },
+   {
+    "say": "Here's the difference.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "From memory",
+      "text": "What does my phone contract say about cancelling?"
+     },
+     "good": {
+      "label": "From the source",
+      "text": "Here is my contract. Using only this text, what does it say about cancelling?"
+     }
+    }
+   },
+   {
+    "say": "The first one, it has never seen your contract. It will describe a typical contract and make it sound like yours.",
+    "v": {
+     "type": "big",
+     "big": "A TYPICAL CONTRACT",
+     "sub": "not yours",
+     "bad": true
+    }
+   },
+   {
+    "say": "The second one, it reads your actual document. The answer is anchored to real text you can check.",
+    "v": {
+     "type": "check",
+     "big": "ANCHORED",
+     "sub": "to text you can check"
+    }
+   },
+   {
+    "say": "And the most important words in that prompt are: using only this text. Those four words tell it not to fill gaps from memory.",
+    "v": {
+     "type": "quote",
+     "text": "Using only this text, answer: ..."
+    }
+   },
+   {
+    "say": "One more example. Say you're comparing two phone plans. Paste both plan pages into the chat, then ask which one is cheaper for your usage, using only the text you pasted.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Paste plan A",
+      "Paste plan B",
+      "“Using only this text, which is cheaper for me?”"
+     ]
+    }
+   },
+   {
+    "say": "Without the pages, the AI would compare typical plans from its training data. Prices from a year or two ago, from a company that might not even be yours.",
+    "v": {
+     "type": "big",
+     "big": "OLD PRICES",
+     "sub": "from someone else's plan",
+     "bad": true
+    }
+   },
+   {
+    "say": "Trick two. Give it permission to say I don't know.",
+    "v": {
+     "type": "chapter",
+     "n": 2,
+     "of": 7,
+     "title": "Let it say “I don't know”"
+    }
+   },
+   {
+    "say": "Here's a secret about how these assistants are built. They are trained to be helpful. And to a model, an empty answer can feel like a failure.",
+    "v": {
+     "type": "big",
+     "big": "TRAINED TO HELP",
+     "sub": "so it hates empty answers"
+    }
+   },
+   {
+    "say": "So when it doesn't know, it often fills the gap instead of stopping. You have to tell it that stopping is allowed.",
+    "v": {
+     "type": "big",
+     "big": "FILLS THE GAP",
+     "bad": true
+    }
+   },
+   {
+    "say": "Add one line to your request: If you're not sure, say I don't know. Don't guess.",
+    "v": {
+     "type": "quote",
+     "text": "If you're not sure, say “I don't know.” Don't guess."
+    }
+   },
+   {
+    "say": "Watch what changes.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "Who won the 1987 regional chess cup in my town? If you're not sure, say I don't know."
+      },
+      {
+       "who": "ai",
+       "text": "I don't know. I don't have reliable records of local tournaments. Your town's chess club or local newspaper archive would."
+      }
+     ]
+    }
+   },
+   {
+    "say": "No invented winner. No fake name. Just an honest answer, and a real place to look.",
+    "v": {
+     "type": "check",
+     "big": "HONEST ANSWER",
+     "sub": "plus where to look"
+    }
+   },
+   {
+    "say": "This also works for questions about you. Ask a chatbot about a small business, a local event, or a person who isn't famous, and the risk of invention goes way up.",
+    "v": {
+     "type": "list",
+     "title": "High-risk questions",
+     "items": [
+      "Small local businesses",
+      "Local events",
+      "People who aren't famous"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Why? Because there's very little written about them online, so the model has very little to predict from. Less data, more guessing.",
+    "v": {
+     "type": "big",
+     "big": "LESS DATA",
+     "sub": "= more guessing",
+     "bad": true
+    }
+   },
+   {
+    "say": "Trick three. Make it show you the exact words.",
+    "v": {
+     "type": "chapter",
+     "n": 3,
+     "of": 7,
+     "title": "Ask for exact quotes"
+    }
+   },
+   {
+    "say": "When the AI answers from a document, ask it to quote the exact sentence it used. Word for word.",
+    "v": {
+     "type": "quote",
+     "text": "For each point, quote the exact sentence from the document that supports it."
+    }
+   },
+   {
+    "say": "Why does this work? Because a summary can drift away from the text. A quote either exists in your document, or it doesn't.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Summary",
+      "text": "The policy says refunds take about a week."
+     },
+     "good": {
+      "label": "Quote",
+      "text": "“Refunds are issued within 14 business days.” Section 4.2"
+     }
+    }
+   },
+   {
+    "say": "Notice what happened there. The summary said a week. The real text says fourteen business days. That's almost three weeks.",
+    "v": {
+     "type": "big",
+     "big": "1 WEEK ≠ 14 DAYS",
+     "sub": "the quote caught it",
+     "bad": true
+    }
+   },
+   {
+    "say": "Then do the ten second check. Press control F, or command F on a Mac, and search your document for that quote.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Copy the quote",
+      "Ctrl+F / Cmd+F in the document",
+      "Found it? Trust it. Not found? Don't."
+     ]
+    }
+   },
+   {
+    "say": "If the quote isn't there, the answer isn't either. You just caught a hallucination in ten seconds.",
+    "v": {
+     "type": "check",
+     "big": "CAUGHT IT",
+     "sub": "in 10 seconds"
+    }
+   },
+   {
+    "say": "Okay, we're almost halfway. Quick reminder: trick seven combines everything into one prompt, so stick around. But trick four is the one I use the most.",
+    "v": {
+     "type": "big",
+     "big": "HALFWAY",
+     "sub": "trick #4 is my favorite"
+    }
+   },
+   {
+    "say": "Trick four. Ask it what it's unsure about.",
+    "v": {
+     "type": "chapter",
+     "n": 4,
+     "of": 7,
+     "title": "Make it rate its confidence"
+    }
+   },
+   {
+    "say": "A chatbot writes everything in the same confident tone. The true parts and the invented parts sound exactly the same.",
+    "v": {
+     "type": "big",
+     "big": "SAME TONE",
+     "sub": "for true and invented parts",
+     "bad": true
+    }
+   },
+   {
+    "say": "So ask it to separate them. At the end of your request, add: then list which parts you are least sure about, and why.",
+    "v": {
+     "type": "quote",
+     "text": "Then list which parts you're least sure about, and why."
+    }
+   },
+   {
+    "say": "Here's how that looks.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "Explain how my country's tax brackets work. Then list which parts you're least sure about."
+      },
+      {
+       "who": "ai",
+       "text": "Least sure: the exact bracket amounts and this year's thresholds. They change often. Check your tax authority's official site."
+      }
+     ]
+    }
+   },
+   {
+    "say": "Now you know exactly which sentences to double-check, instead of re-checking everything, or worse, nothing.",
+    "v": {
+     "type": "check",
+     "big": "CHECK SMART",
+     "sub": "only the shaky parts"
+    }
+   },
+   {
+    "say": "This isn't perfect. A model can be wrong about its own confidence too. But it reliably points you to the parts that deserve a second look.",
+    "v": {
+     "type": "big",
+     "big": "NOT PERFECT",
+     "sub": "but it points you to the risky parts"
+    }
+   },
+   {
+    "say": "Trick five. Turn on search for anything recent.",
+    "v": {
+     "type": "chapter",
+     "n": 5,
+     "of": 7,
+     "title": "Use search for recent facts"
+    }
+   },
+   {
+    "say": "Remember the knowledge cutoff? For prices, news, laws, or anything that changes, the model's memory is out of date by design.",
+    "v": {
+     "type": "list",
+     "title": "Use search for",
+     "items": [
+      "Prices",
+      "News",
+      "Laws & rules",
+      "Anything that changes"
+     ]
+    }
+   },
+   {
+    "say": "Most assistants can now search the web. In ChatGPT, Gemini, Claude and Copilot there's a search or web option. Turn it on, or simply ask it to search.",
+    "v": {
+     "type": "quote",
+     "text": "Search the web for this, and link every source you use."
+    }
+   },
+   {
+    "say": "But here's the part nobody tells you. A link is not proof. The AI can still misread a real page.",
+    "v": {
+     "type": "big",
+     "big": "A LINK ≠ PROOF",
+     "sub": "it can misread a real page",
+     "bad": true
+    }
+   },
+   {
+    "say": "So open the link. Find the sentence. Make sure it says what the AI says it says. It takes thirty seconds and it's the habit that would have saved those lawyers.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Open the link",
+      "Find the sentence",
+      "Compare it to the answer"
+     ]
+    }
+   },
+   {
+    "say": "Another quick check for you.",
+    "v": {
+     "type": "big",
+     "big": "QUIZ #2",
+     "sub": "pause if you want"
+    }
+   },
+   {
+    "say": "You ask for this year's price of a train ticket, and search is off. What's the best move? A, trust it. B, ask it to be more confident. Or C, turn on search and open the source.",
+    "v": {
+     "type": "quiz",
+     "q": "This year's ticket price, search off. Best move?",
+     "opts": [
+      "Trust the answer",
+      "Ask it to be more confident",
+      "Turn on search and open the source"
+     ],
+     "answer": 2
+    }
+   },
+   {
+    "say": "C. Confidence doesn't make an answer true. A source you've opened does.",
+    "v": {
+     "type": "check",
+     "big": "ANSWER: C",
+     "sub": "open the source"
+    }
+   },
+   {
+    "say": "Trick six. Ask twice, in a fresh chat.",
+    "v": {
+     "type": "chapter",
+     "n": 6,
+     "of": 7,
+     "title": "Ask twice, compare"
+    }
+   },
+   {
+    "say": "Here's a strange fact about these models. Ask the same question twice and you can get two different answers. There's a bit of randomness built in.",
+    "v": {
+     "type": "big",
+     "big": "SAME QUESTION",
+     "sub": "different answers"
+    }
+   },
+   {
+    "say": "You can use that against hallucinations. Facts tend to stay the same between answers. Invented details tend to change.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Changes every time",
+      "text": "Founded in 1994… founded in 1997… founded in 1991"
+     },
+     "good": {
+      "label": "Stays the same",
+      "text": "Headquarters: Seattle. Seattle. Seattle."
+     }
+    }
+   },
+   {
+    "say": "So for anything important, open a new chat, ask the same question, and compare. If a number or a name keeps changing, don't use it.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Open a new chat",
+      "Ask the same question",
+      "Different answer? Don't use it"
+     ]
+    }
+   },
+   {
+    "say": "Even better, ask a second assistant. If ChatGPT and Gemini disagree on a fact, that's your signal to check the source.",
+    "v": {
+     "type": "big",
+     "big": "2 AIs DISAGREE?",
+     "sub": "check the source"
+    }
+   },
+   {
+    "say": "Here's a bonus version of this trick. After the AI answers, ask it to check its own work. Say: check each claim in your answer and tell me which ones you can't support.",
+    "v": {
+     "type": "quote",
+     "text": "Check each claim in your answer. Which ones can't you support?"
+    }
+   },
+   {
+    "say": "It sounds too simple to work. But a second pass, where the model reads its answer as a critic, often catches mistakes it made the first time.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "Check each claim in your answer. Which ones can't you support?"
+      },
+      {
+       "who": "ai",
+       "text": "I can't support the founding year I gave. I'm not certain of it. Please check the company's official About page."
+      }
+     ]
+    }
+   },
+   {
+    "say": "It won't catch everything, so it doesn't replace opening the source. But it's free, it takes five seconds, and it flags the weakest parts.",
+    "v": {
+     "type": "check",
+     "big": "5-SECOND CHECK",
+     "sub": "free, and it flags weak parts"
+    }
+   },
+   {
+    "say": "And now, trick seven. The one I promised you. Put everything into one prompt that you save once and use forever.",
+    "v": {
+     "type": "chapter",
+     "n": 7,
+     "of": 7,
+     "title": "The anti-hallucination prompt"
+    }
+   },
+   {
+    "say": "Here it is. Pause the video and copy it, or take a screenshot.",
+    "v": {
+     "type": "quote",
+     "text": "Answer only from the sources I give you or that you find with search. Quote the exact sentence for each key fact. If you're not sure, say “I don't know.” At the end, list what you're least sure about."
+    }
+   },
+   {
+    "say": "Let's break it down. Only from sources, that's trick one and five.",
+    "v": {
+     "type": "list",
+     "title": "Inside the prompt",
+     "items": [
+      "Only from sources: #1 + #5",
+      "Quote the sentence: #3",
+      "Say “I don't know”: #2",
+      "List what's unsure: #4"
+     ]
+    }
+   },
+   {
+    "say": "Quote the exact sentence, that's trick three. I don't know, that's trick two. And list what you're least sure about, that's trick four.",
+    "v": {
+     "type": "check",
+     "big": "4 TRICKS",
+     "sub": "in one prompt"
+    }
+   },
+   {
+    "say": "Now the secret part. You don't have to paste it every time. Put it in your custom instructions, and it applies to every chat automatically.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Settings",
+      "Personalization",
+      "Custom instructions"
+     ]
+    }
+   },
+   {
+    "say": "In ChatGPT it's in personalization and custom instructions. In Claude, it's your profile preferences. In Gemini, it's saved info. Menu names change, so look for those words.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "ChatGPT: Personalization",
+      "Claude: Profile preferences",
+      "Gemini: Saved info"
+     ]
+    }
+   },
+   {
+    "say": "I made a full tutorial on setting up custom instructions, step by step. It's linked in the description.",
+    "v": {
+     "type": "big",
+     "big": "FULL TUTORIAL",
+     "sub": "custom instructions, linked below"
+    }
+   },
+   {
+    "say": "Before the recap, one bonus. Three situations where you should never act on an AI answer until a human or an official source confirms it.",
+    "v": {
+     "type": "big",
+     "big": "BONUS",
+     "sub": "3 times to never trust AI alone"
+    }
+   },
+   {
+    "say": "Number one: health. Symptoms, doses, medicines. AI can help you write questions for your doctor, but the answer has to come from a doctor or pharmacist.",
+    "v": {
+     "type": "list",
+     "title": "Never act on AI alone",
+     "items": [
+      "Health & medicine"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Number two: legal and money decisions. Contracts, taxes, court deadlines. You saw what happened to those lawyers. Use AI to understand, then confirm with the official source or a professional.",
+    "v": {
+     "type": "list",
+     "title": "Never act on AI alone",
+     "items": [
+      "Health & medicine",
+      "Legal & money decisions"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Number three: anything about a real person. AI can mix up people with the same name, or invent details about someone. Never repeat an AI claim about a real person without a source.",
+    "v": {
+     "type": "list",
+     "title": "Never act on AI alone",
+     "items": [
+      "Health & medicine",
+      "Legal & money decisions",
+      "Claims about real people"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Quick last quiz before the recap. Which of these is the safest way to use AI for a medical question?",
+    "v": {
+     "type": "big",
+     "big": "LAST QUIZ",
+     "sub": "pause if you want"
+    }
+   },
+   {
+    "say": "A, follow its advice if it sounds confident. B, ask it twice and pick the better answer. Or C, use it to prepare questions, then ask your doctor.",
+    "v": {
+     "type": "quiz",
+     "q": "Safest way to use AI for a medical question?",
+     "opts": [
+      "Follow it if it sounds confident",
+      "Ask twice, pick the better answer",
+      "Use it to prepare questions for your doctor"
+     ],
+     "answer": 2
+    }
+   },
+   {
+    "say": "C. Let AI help you think and prepare. Let the professional make the call.",
+    "v": {
+     "type": "check",
+     "big": "ANSWER: C",
+     "sub": "AI prepares, the doctor decides"
+    }
+   },
+   {
+    "say": "Let's recap all seven, fast.",
+    "v": {
+     "type": "big",
+     "big": "RECAP",
+     "sub": "all 7 in 20 seconds"
+    }
+   },
+   {
+    "say": "One, give it the source. Two, let it say I don't know. Three, ask for exact quotes.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Give it the source",
+      "Let it say “I don't know”",
+      "Ask for exact quotes"
+     ]
+    }
+   },
+   {
+    "say": "Four, ask what it's unsure about. Five, use search for anything recent, and open the link. Six, ask twice and compare.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Ask what it's unsure about",
+      "Search + open the link",
+      "Ask twice, compare"
+     ]
+    }
+   },
+   {
+    "say": "And seven, save the anti-hallucination prompt in your custom instructions.",
+    "v": {
+     "type": "check",
+     "big": "#7 SAVE THE PROMPT",
+     "sub": "once, for every chat"
+    }
+   },
+   {
+    "say": "None of this makes AI perfect. But it turns a confident guesser into a tool that shows its work. And that's the difference between using AI, and getting fooled by it.",
+    "v": {
+     "type": "big",
+     "big": "SHOW YOUR WORK",
+     "sub": "use AI. don't get fooled by it."
+    }
+   },
+   {
+    "say": "Has an AI ever made something up for you? Tell me what it was in the comments. I read them, and the best ones might end up in a future video.",
+    "v": {
+     "type": "big",
+     "big": "YOUR STORY?",
+     "sub": "tell me in the comments"
+    }
+   },
+   {
+    "say": "And if you want more things nobody told you about AI, subscribe. See you in the next one.",
+    "v": {
+     "type": "cta",
+     "big": "SUBSCRIBE",
+     "sub": "more things nobody told you"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "bg": "linear-gradient(200deg,#1e293b 0,#0f172a 100%)",
+    "fg": "#f8fafc",
+    "sub": "#cbd5e1",
+    "acc": "#a3e635",
+    "card": "#f8fafc",
+    "cardfg": "#0f172a",
+    "line": "rgba(255,255,255,.2)",
+    "ct": "#4d7c0f",
+    "pat": "#94a3b8",
+    "patop": ".12",
+    "onacc": "#0f172a",
+    "name": "slate"
+   },
+   "font": "italic",
+   "bgp": "dots",
+   "cap": "box",
+   "anim": "pop",
+   "lay": "C"
+  }
  }
 ]

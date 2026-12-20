@@ -188,5 +188,16 @@
   "lay": "A",
   "video": "ai11_fake_cases_fine",
   "channel": "ai"
+ },
+ {
+  "palette": "slate",
+  "font": "italic",
+  "bgp": "dots",
+  "cap": "box",
+  "anim": "pop",
+  "lay": "C",
+  "video": "tut_ai02_stop_ai_making_things_up",
+  "channel": "ai",
+  "rerender": false
  }
 ]

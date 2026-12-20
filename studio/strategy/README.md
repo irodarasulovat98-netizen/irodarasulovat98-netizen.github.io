@@ -14,3 +14,9 @@
   brought noticeably more views and subscribers. Every new AI-channel idea, title and hook starts from that angle
   (a hidden setting, a hidden cost, what the company doesn't say), kept factual and checkable as the playbook requires.
   This sits on top of the teaser-format Shorts rule in `studio/factory/README.md` and `youtube/SIRLI_ARXIV_TAHLIL.md`.
+
+## Titles (owner decision, 20 Dec 2026)
+Short and punchy: ideally under 45 characters, one idea, no filler.
+
+## Pause rule (owner decision, 20 Dec 2026)
+When the weekly usage limit reaches 95%, stop automatic work and continue the next day.
