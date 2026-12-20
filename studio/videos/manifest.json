@@ -74,9 +74,84 @@
       "upload_date": "2026-12-20T13:17:06Z",
       "sha256": "d104de287bcec36982be4de23682def33a7ea46cc1fb46bd846d9c501e3611c1",
       "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine.mp4"
+    },
+    {
+      "id": "ai09_dont_paste_this",
+      "filename": "ai09_dont_paste_this_v2.mp4",
+      "path": "studio/videos/shorts/ai/ai09_dont_paste_this_v2.mp4",
+      "channel": "AI Nobody Told You",
+      "channel_key": "ai",
+      "kind": "short",
+      "title": "Google's Own Warning: Don't Type This Into Gemini",
+      "description": "Google's Own Warning: Don't Type This Into Gemini\n\nGoogle's own Gemini privacy page says it quietly: don't type anything you wouldn't want a reviewer to see. That's because some chats are read by trained human reviewers to improve the product. OpenAI gives the same advice: don't share sensitive information in your conversations. So three things never go in a chat box. Passwords. Bank PINs and card numbers. And ID documents with your details. Need help with a document? Black out the private parts first, then upload. Which one have you already pasted? Tell me in the comments, and follow for the next thing nobody told you.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+      "duration_seconds": 35.4,
+      "format": {
+        "container": "mp4",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 1678,
+        "size_bytes": 7425838
+      },
+      "upload_date": "2026-12-20T15:32:53Z",
+      "sha256": "95c9b197f6a6ec3bb1f6d02b755f1ac01ce55feaa55317b60ecd58050c24bf6f",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai09_dont_paste_this_v2.mp4"
+    },
+    {
+      "id": "ai10_small_print_warning",
+      "filename": "ai10_small_print_warning_v2.mp4",
+      "path": "studio/videos/shorts/ai/ai10_small_print_warning_v2.mp4",
+      "channel": "AI Nobody Told You",
+      "channel_key": "ai",
+      "kind": "short",
+      "title": "The Warning Under Every AI Chat Box Nobody Reads",
+      "description": "The Warning Under Every AI Chat Box Nobody Reads\n\nLook under the chat box in ChatGPT, Gemini and Claude. There's a line almost nobody reads. ChatGPT says: ChatGPT can make mistakes. Check important info. Gemini and Claude say almost the same thing. The companies admit it right there, in small print. The danger isn't a wrong answer. It's a wrong answer that sounds completely sure of itself. So build one habit. Ask for the source. Open it. Check the claim yourself. Did you ever notice that line? Tell me in the comments, and follow for more.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+      "duration_seconds": 32.4,
+      "format": {
+        "container": "mp4",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 931,
+        "size_bytes": 3772520
+      },
+      "upload_date": "2026-12-20T15:32:53Z",
+      "sha256": "cf89911fba4d5fe314dbe4f23bea4c648fe9c17f42aeabd1f7a96b322ff1f2d0",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai10_small_print_warning_v2.mp4"
+    },
+    {
+      "id": "ai11_fake_cases_fine",
+      "filename": "ai11_fake_cases_fine_v2.mp4",
+      "path": "studio/videos/shorts/ai/ai11_fake_cases_fine_v2.mp4",
+      "channel": "AI Nobody Told You",
+      "channel_key": "ai",
+      "kind": "short",
+      "title": "ChatGPT Invented Court Cases. Lawyers Paid $5,000",
+      "description": "ChatGPT Invented Court Cases. Lawyers Paid $5,000\n\nIn 2023, two New York lawyers were fined five thousand dollars because of ChatGPT. They used it to find earlier court cases. It gave them cases, with names, quotes and citations. The problem? Those cases did not exist. The AI made them up, and they looked completely real. This is called a hallucination. The AI predicts what a good answer looks like, not what is true. So when AI gives you a source, open it before you use it. Every time. Has AI ever invented something for you? Tell me in the comments, and follow for more.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
+      "duration_seconds": 34.7,
+      "format": {
+        "container": "mp4",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 2817,
+        "size_bytes": 12219689
+      },
+      "upload_date": "2026-12-20T15:32:53Z",
+      "sha256": "a3967154f1733bd0245f853597df33e967c95f09dbe0d48462b1af6c9925795b",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine_v2.mp4"
     }
   ],
   "repository": "irodarasulovat98-netizen/irodarasulovat98-netizen.github.io",
   "branch": "claude/studio-md-mo6ymr",
-  "updated": "2026-12-20T13:17:06Z"
+  "updated": "2026-12-20T15:32:53Z"
 }
