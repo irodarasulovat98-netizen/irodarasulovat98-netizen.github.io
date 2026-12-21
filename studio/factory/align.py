@@ -1,4 +1,4 @@
-"""Exact scene timings: align the script words (tutorials.json) to the Whisper words with difflib.
+"""Exact scene timings: align the script words (tutorials.json or videos.json) to the Whisper words with difflib.
 python3 align.py ID AUDIO_DIR  ->  AUDIO_DIR/ID.scenes.json  [t0 of every scene]"""
 import json, re, sys, os, difflib
 
@@ -26,7 +26,7 @@ def toks(s):
     return out
 
 
-v = next(x for x in json.load(open(os.path.join(HERE, "tutorials.json"))) if x["id"] == vid)
+v = next(x for f in ("tutorials.json", "videos.json") for x in json.load(open(os.path.join(HERE, f))) if x["id"] == vid)
 ws = json.load(open(os.path.join(adir, vid + ".words.json")))["words"]
 S, owner = [], []
 for i, sc in enumerate(v["scenes"]):

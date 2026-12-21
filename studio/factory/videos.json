@@ -3508,5 +3508,1587 @@
    "bfont": "Fredoka"
   },
   "title": "The Box Nobody Reads"
+ },
+ {
+  "id": "tut_ml02_debt_payoff",
+  "channel": "ml",
+  "format": "tutorial",
+  "title": "How to Pay Off Credit Card Debt Fast: Snowball vs Avalanche (Full Step-by-Step Plan)",
+  "scenes": [
+   {
+    "say": "Nine thousand five hundred dollars on three credit cards. If you only pay the minimums, you'll pay about seven thousand seven hundred dollars in interest.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "$9,500 DEBT",
+      "*$7,728*",
+      "IN INTEREST"
+     ],
+     "draw": [
+      "credit-card",
+      "flame"
+     ]
+    }
+   },
+   {
+    "say": "And it takes more than five years to get out.",
+    "v": {
+     "type": "big",
+     "big": "5+ YEARS",
+     "sub": "paying only the minimums",
+     "draw": [
+      "hourglass",
+      "calendar"
+     ]
+    }
+   },
+   {
+    "say": "Today I'll show you how to cut that to about two years, and save thousands, with a simple plan you can build in ten minutes.",
+    "v": {
+     "type": "big",
+     "big": "≈ 2 YEARS",
+     "sub": "same debt · a simple plan",
+     "draw": [
+      "rocket",
+      "piggy-bank"
+     ]
+    }
+   },
+   {
+    "say": "No new loans, no apps, no magic. Just a list, two methods, and a few tricks the card companies don't advertise.",
+    "v": {
+     "type": "list",
+     "title": "What you need",
+     "items": [
+      "A list of your debts",
+      "One of two methods",
+      "A few speed boosters"
+     ],
+     "draw": [
+      "clipboard-list",
+      "lightbulb"
+     ]
+    }
+   },
+   {
+    "say": "Here's what we'll cover.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "List every debt",
+      "Find your extra",
+      "Snowball",
+      "Avalanche",
+      "Pick yours",
+      "Safety cushion",
+      "Speed boosters",
+      "5 mistakes",
+      "Stay on track",
+      "Spreadsheet"
+     ],
+     "draw": [
+      "map",
+      "flag"
+     ]
+    }
+   },
+   {
+    "say": "Step one. Put every debt on one list.",
+    "v": {
+     "type": "chapter",
+     "n": 1,
+     "of": 11,
+     "title": "Put every debt on one list",
+     "draw": [
+      "list-checks"
+     ]
+    }
+   },
+   {
+    "say": "Most people know they owe money. But very few can say exactly how much, to whom, and at what rate.",
+    "v": {
+     "type": "quiz",
+     "q": "How much do you owe, at what rate?",
+     "opts": [
+      "I know exactly",
+      "Roughly",
+      "No idea"
+     ],
+     "answer": 0,
+     "draw": [
+      "search"
+     ]
+    }
+   },
+   {
+    "say": "That fog is expensive. You can't fix what you can't see.",
+    "v": {
+     "type": "big",
+     "big": "NO FOG",
+     "sub": "you can't fix what you can't see",
+     "draw": [
+      "eye-off",
+      "eye"
+     ]
+    }
+   },
+   {
+    "say": "So grab a piece of paper, or open a blank spreadsheet, and make four columns.",
+    "v": {
+     "type": "list",
+     "title": "Four columns",
+     "items": [
+      "Name",
+      "Balance",
+      "APR",
+      "Minimum payment"
+     ],
+     "draw": [
+      "pencil-line",
+      "sheet"
+     ]
+    }
+   },
+   {
+    "say": "Name of the debt. The balance you owe today. The interest rate, called the APR. And the minimum payment.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Name",
+      "Balance",
+      "APR %",
+      "Minimum"
+     ],
+     "draw": [
+      "table"
+     ]
+    }
+   },
+   {
+    "say": "You'll find all four on your latest statement, or in your card's app, usually on the main screen.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Card app",
+      "Statement",
+      "Balance · APR · Minimum"
+     ],
+     "draw": [
+      "smartphone",
+      "receipt"
+     ]
+    }
+   },
+   {
+    "say": "Let's use an example. Meet Sam. Sam has three cards.",
+    "v": {
+     "type": "big",
+     "big": "MEET SAM",
+     "sub": "three credit cards",
+     "draw": [
+      "user",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "A store card with eight hundred dollars at about twenty percent.",
+    "v": {
+     "type": "tag",
+     "price": "$800",
+     "unit": "Store card · 19.99% APR",
+     "draw": [
+      "store",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "A Visa with three thousand two hundred dollars at about twenty-five percent.",
+    "v": {
+     "type": "tag",
+     "price": "$3,200",
+     "unit": "Visa · 24.99% APR",
+     "draw": [
+      "credit-card",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "And a Mastercard with five thousand five hundred dollars at about twenty-nine percent.",
+    "v": {
+     "type": "tag",
+     "price": "$5,500",
+     "unit": "Mastercard · 28.99% APR",
+     "draw": [
+      "credit-card",
+      "flame"
+     ]
+    }
+   },
+   {
+    "say": "That's nine thousand five hundred dollars in total, and three hundred dollars a month in minimum payments.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$800 + $3,200 + $5,500",
+      "= $9,500",
+      "minimums: $300 / month"
+     ],
+     "draw": [
+      "calculator",
+      "coins"
+     ]
+    }
+   },
+   {
+    "say": "If those numbers look high, they're normal. According to the Federal Reserve, the average credit card rate is above twenty percent.",
+    "v": {
+     "type": "big",
+     "big": "20%+",
+     "sub": "average credit card APR · Federal Reserve",
+     "draw": [
+      "landmark",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "Write down every debt, even the small ones and the ones you'd rather forget. Car loan, student loan, buy now pay later, money owed to family.",
+    "v": {
+     "type": "list",
+     "title": "List them all",
+     "items": [
+      "Credit cards",
+      "Store cards",
+      "Buy now, pay later",
+      "Car & student loans",
+      "Family"
+     ],
+     "draw": [
+      "layers",
+      "car"
+     ]
+    }
+   },
+   {
+    "say": "For this plan we'll focus on credit cards, because that's where the interest hurts the most.",
+    "v": {
+     "type": "check",
+     "big": "START WITH CARDS",
+     "sub": "highest interest",
+     "draw": [
+      "target",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "Step two. Find your extra.",
+    "v": {
+     "type": "chapter",
+     "n": 2,
+     "of": 11,
+     "title": "Find your extra",
+     "draw": [
+      "coins"
+     ]
+    }
+   },
+   {
+    "say": "Here's the most important idea in this whole video. Minimums keep you in debt. The extra gets you out.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Minimums only",
+      "text": "Mostly interest. Years of payments."
+     },
+     "good": {
+      "label": "Minimums + extra",
+      "text": "Every extra dollar hits the balance."
+     },
+     "draw": [
+      "triangle-alert",
+      "trending-up"
+     ]
+    }
+   },
+   {
+    "say": "When you pay only the minimum, most of it goes to interest. Very little touches the actual debt.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$5,500 × 28.99% ÷ 12",
+      "≈ $133 interest",
+      "of a $170 minimum"
+     ],
+     "draw": [
+      "calculator",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "Look at Sam's Mastercard. Of a one hundred seventy dollar payment, about one hundred thirty-three dollars is interest in the first month.",
+    "v": {
+     "type": "big",
+     "big": "$133 of $170",
+     "sub": "goes to interest",
+     "draw": [
+      "flame",
+      "banknote"
+     ]
+    }
+   },
+   {
+    "say": "So the question is simple. How much can you pay each month in total, on all your debts together?",
+    "v": {
+     "type": "quiz",
+     "q": "Your total monthly debt payment?",
+     "opts": [
+      "Just the minimums",
+      "Minimums + a little",
+      "Minimums + a lot"
+     ],
+     "answer": 2,
+     "draw": [
+      "wallet",
+      "calculator"
+     ]
+    }
+   },
+   {
+    "say": "Sam looked at the budget and found two hundred extra dollars. That makes five hundred a month for debt, instead of three hundred.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$300 minimums",
+      "+ $200 extra",
+      "= $500 / month"
+     ],
+     "draw": [
+      "piggy-bank",
+      "coins"
+     ]
+    }
+   },
+   {
+    "say": "Where did Sam find it? A couple of subscriptions cancelled. Fewer takeout dinners. A cheaper phone plan.",
+    "v": {
+     "type": "list",
+     "title": "Sam's $200",
+     "items": [
+      "2 subscriptions: $28",
+      "Takeout: $120",
+      "Phone plan: $52"
+     ],
+     "draw": [
+      "scissors",
+      "utensils"
+     ]
+    }
+   },
+   {
+    "say": "If you don't know where your money goes, watch our zero-based budget tutorial. It finds this extra for you, in a spreadsheet, step by step.",
+    "v": {
+     "type": "check",
+     "big": "ZERO-BASED BUDGET",
+     "sub": "our tutorial · link in the description",
+     "draw": [
+      "book-open",
+      "sheet"
+     ]
+    }
+   },
+   {
+    "say": "One rule. This number must be a payment you can make every single month. Not a hope. A habit.",
+    "v": {
+     "type": "big",
+     "big": "A HABIT",
+     "sub": "not a hope",
+     "draw": [
+      "repeat",
+      "calendar"
+     ]
+    }
+   },
+   {
+    "say": "Set up automatic payments for all the minimums, so you never miss one and never pay a late fee.",
+    "v": {
+     "type": "toggle",
+     "label": "Autopay: minimum payment",
+     "draw": [
+      "alarm-clock",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Then the extra goes to one debt at a time. Which one? That's where the two methods come in.",
+    "v": {
+     "type": "big",
+     "big": "ONE TARGET",
+     "sub": "all the extra goes to one debt",
+     "draw": [
+      "target"
+     ]
+    }
+   },
+   {
+    "say": "Step three. The debt snowball.",
+    "v": {
+     "type": "chapter",
+     "n": 3,
+     "of": 11,
+     "title": "The debt snowball",
+     "draw": [
+      "snowflake"
+     ]
+    }
+   },
+   {
+    "say": "With the snowball, you sort your debts from the smallest balance to the biggest. The interest rate doesn't matter.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "$800 store card",
+      "$3,200 Visa",
+      "$5,500 Mastercard"
+     ],
+     "draw": [
+      "arrow-up-down",
+      "list-checks"
+     ]
+    }
+   },
+   {
+    "say": "You pay the minimum on everything, and put all the extra on the smallest debt.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "Store card: $30 + $200",
+      "Visa: $100",
+      "Mastercard: $170"
+     ],
+     "draw": [
+      "target",
+      "coins"
+     ]
+    }
+   },
+   {
+    "say": "Sam's store card gets two hundred thirty dollars a month. It's gone in just four months.",
+    "v": {
+     "type": "check",
+     "big": "PAID OFF",
+     "sub": "store card · month 4",
+     "draw": [
+      "party-popper",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Now the magic. That card's payment doesn't disappear. It rolls onto the next card.",
+    "v": {
+     "type": "big",
+     "big": "ROLL IT OVER",
+     "sub": "the freed-up payment moves on",
+     "draw": [
+      "repeat",
+      "arrow-right-left"
+     ]
+    }
+   },
+   {
+    "say": "The Visa now gets its own hundred dollars, plus the two hundred thirty that used to go to the store card.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$100 + $230",
+      "= $330 / month",
+      "on the Visa"
+     ],
+     "draw": [
+      "coins",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "Each time a debt dies, the payment gets bigger. Like a snowball rolling downhill.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "$230",
+      "$330",
+      "$500"
+     ],
+     "draw": [
+      "snowflake",
+      "mountain-snow"
+     ]
+    }
+   },
+   {
+    "say": "Sam's Visa is gone in month fifteen. The Mastercard in month twenty-six.",
+    "v": {
+     "type": "list",
+     "title": "Snowball timeline",
+     "items": [
+      "Store card: month 4",
+      "Visa: month 15",
+      "Mastercard: month 26"
+     ],
+     "draw": [
+      "calendar",
+      "list-checks"
+     ]
+    }
+   },
+   {
+    "say": "Total interest with the snowball: about three thousand one hundred eighty dollars.",
+    "v": {
+     "type": "big",
+     "big": "$3,183",
+     "sub": "interest · 26 months",
+     "draw": [
+      "calculator",
+      "badge-dollar-sign"
+     ]
+    }
+   },
+   {
+    "say": "Compare that to minimums only. Seven thousand seven hundred dollars and more than five years. That's four and a half thousand dollars saved.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Minimums only",
+      "text": "$7,728 interest · 64 months"
+     },
+     "good": {
+      "label": "Snowball",
+      "text": "$3,183 interest · 26 months"
+     },
+     "draw": [
+      "scale",
+      "trophy"
+     ]
+    }
+   },
+   {
+    "say": "The snowball's superpower is motivation. You get a win in the first few months, and wins keep you going.",
+    "v": {
+     "type": "check",
+     "big": "QUICK WINS",
+     "sub": "first card gone in 4 months",
+     "draw": [
+      "trophy",
+      "heart-handshake"
+     ]
+    }
+   },
+   {
+    "say": "Step four. The debt avalanche.",
+    "v": {
+     "type": "chapter",
+     "n": 4,
+     "of": 11,
+     "title": "The debt avalanche",
+     "draw": [
+      "mountain-snow"
+     ]
+    }
+   },
+   {
+    "say": "The avalanche sorts your debts a different way. From the highest interest rate to the lowest.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "28.99% Mastercard",
+      "24.99% Visa",
+      "19.99% store card"
+     ],
+     "draw": [
+      "arrow-up-down",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "All the extra goes to the most expensive debt first. For Sam, that's the Mastercard at twenty-nine percent.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "Mastercard: $170 + $200",
+      "= $370 / month"
+     ],
+     "draw": [
+      "target",
+      "flame"
+     ]
+    }
+   },
+   {
+    "say": "This is the mathematically cheapest way. Every extra dollar kills the most expensive interest first.",
+    "v": {
+     "type": "big",
+     "big": "CHEAPEST",
+     "sub": "highest rate first",
+     "draw": [
+      "calculator",
+      "brain"
+     ]
+    }
+   },
+   {
+    "say": "When the Mastercard is gone, its whole payment rolls to the Visa, then to the store card. Same snowball effect, different order.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Mastercard",
+      "Visa",
+      "Store card"
+     ],
+     "draw": [
+      "layers",
+      "repeat"
+     ]
+    }
+   },
+   {
+    "say": "Sam's result with the avalanche: debt free in twenty-five months, with about two thousand nine hundred twenty dollars in interest.",
+    "v": {
+     "type": "big",
+     "big": "$2,919",
+     "sub": "interest · 25 months",
+     "draw": [
+      "badge-dollar-sign",
+      "calendar"
+     ]
+    }
+   },
+   {
+    "say": "That's about two hundred sixty dollars less than the snowball, and one month faster.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Snowball",
+      "text": "$3,183 · 26 months"
+     },
+     "good": {
+      "label": "Avalanche",
+      "text": "$2,919 · 25 months"
+     },
+     "draw": [
+      "scale",
+      "medal"
+     ]
+    }
+   },
+   {
+    "say": "But there's a catch. Sam's first card doesn't disappear until month nineteen.",
+    "v": {
+     "type": "big",
+     "big": "MONTH 19",
+     "sub": "first win with the avalanche",
+     "draw": [
+      "hourglass",
+      "triangle-alert"
+     ]
+    }
+   },
+   {
+    "say": "Nineteen months is a long time to wait for your first win. And that's where many people give up.",
+    "v": {
+     "type": "quiz",
+     "q": "What makes people quit a debt plan?",
+     "opts": [
+      "Bad math",
+      "No visible progress",
+      "Too many cards"
+     ],
+     "answer": 1,
+     "draw": [
+      "footprints",
+      "x"
+     ]
+    }
+   },
+   {
+    "say": "Step five. Pick the method that fits you.",
+    "v": {
+     "type": "chapter",
+     "n": 5,
+     "of": 11,
+     "title": "Pick the method that fits you",
+     "draw": [
+      "scale"
+     ]
+    }
+   },
+   {
+    "say": "Here's the honest answer. The best method is the one you'll actually stick with.",
+    "v": {
+     "type": "quote",
+     "text": "The best plan is the one you actually finish.",
+     "draw": [
+      "flag",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Researchers at Northwestern University's Kellogg School of Management studied people paying off several debts.",
+    "v": {
+     "type": "big",
+     "big": "KELLOGG STUDY",
+     "sub": "Gal & McShane, 2012",
+     "draw": [
+      "graduation-cap",
+      "book-open"
+     ]
+    }
+   },
+   {
+    "say": "They found that people who closed out small accounts first were more likely to pay off their whole debt.",
+    "v": {
+     "type": "check",
+     "big": "SMALL WINS",
+     "sub": "more likely to finish",
+     "draw": [
+      "trophy",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "So, choose the snowball if you need quick wins to stay motivated, or if your balances have similar rates.",
+    "v": {
+     "type": "list",
+     "title": "Choose snowball if",
+     "items": [
+      "You need quick wins",
+      "You've quit plans before",
+      "Rates are similar"
+     ],
+     "draw": [
+      "snowflake",
+      "party-popper"
+     ]
+    }
+   },
+   {
+    "say": "Choose the avalanche if you're disciplined, you love numbers, or one debt has a much higher rate than the rest.",
+    "v": {
+     "type": "list",
+     "title": "Choose avalanche if",
+     "items": [
+      "You're disciplined",
+      "You love numbers",
+      "One rate is much higher"
+     ],
+     "draw": [
+      "mountain-snow",
+      "calculator"
+     ]
+    }
+   },
+   {
+    "say": "And there's a middle way. Knock out one tiny debt first for a quick win, then switch to the avalanche.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "1 tiny debt first",
+      "Then highest rate",
+      "Roll every payment"
+     ],
+     "draw": [
+      "footprints",
+      "target"
+     ]
+    }
+   },
+   {
+    "say": "Either way, you're miles ahead of minimum payments. The worst plan is no plan.",
+    "v": {
+     "type": "big",
+     "big": "NO PLAN",
+     "sub": "is the only bad plan",
+     "draw": [
+      "ban",
+      "map"
+     ]
+    }
+   },
+   {
+    "say": "Step six. Build a small safety cushion first.",
+    "v": {
+     "type": "chapter",
+     "n": 6,
+     "of": 11,
+     "title": "Build a small safety cushion",
+     "draw": [
+      "umbrella"
+     ]
+    }
+   },
+   {
+    "say": "Before you throw every extra dollar at debt, there's one thing to set up. A small emergency fund.",
+    "v": {
+     "type": "big",
+     "big": "SAFETY FIRST",
+     "sub": "a small emergency fund",
+     "draw": [
+      "shield-check",
+      "piggy-bank"
+     ]
+    }
+   },
+   {
+    "say": "Why? Because life happens. A flat tire, a doctor visit, a broken phone. Without a cushion, that goes right back on the card.",
+    "v": {
+     "type": "list",
+     "title": "Life happens",
+     "items": [
+      "Car repair",
+      "Doctor visit",
+      "Broken phone"
+     ],
+     "draw": [
+      "car",
+      "stethoscope"
+     ]
+    }
+   },
+   {
+    "say": "And then your plan feels broken, and you give up. A cushion protects the plan.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "No cushion",
+      "text": "Emergency → back on the card"
+     },
+     "good": {
+      "label": "Small cushion",
+      "text": "Emergency → paid in cash"
+     },
+     "draw": [
+      "credit-card",
+      "triangle-alert"
+     ]
+    }
+   },
+   {
+    "say": "The Federal Reserve asks Americans every year if they could cover a four hundred dollar emergency with cash. In recent surveys, more than a third said no.",
+    "v": {
+     "type": "big",
+     "big": "1 IN 3+",
+     "sub": "can't cover $400 in cash · Federal Reserve",
+     "draw": [
+      "landmark",
+      "wallet"
+     ]
+    }
+   },
+   {
+    "say": "So start with a starter fund. Many people aim for one thousand dollars, or one month of essential bills.",
+    "v": {
+     "type": "tag",
+     "price": "$1,000",
+     "unit": "starter emergency fund",
+     "draw": [
+      "piggy-bank",
+      "shield-check"
+     ]
+    }
+   },
+   {
+    "say": "Keep it in a separate savings account, so you don't spend it by accident.",
+    "v": {
+     "type": "toggle",
+     "label": "Separate savings account",
+     "draw": [
+      "lock",
+      "piggy-bank"
+     ]
+    }
+   },
+   {
+    "say": "No cushion yet? Split your extra for a few months. Half to savings, half to debt. Once the cushion is there, all of it goes to debt.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "First: ½ savings + ½ debt",
+      "Then: 100% → debt"
+     ],
+     "draw": [
+      "piggy-bank",
+      "target"
+     ]
+    }
+   },
+   {
+    "say": "It slows you down a little at the start. But it keeps you from sliding backwards.",
+    "v": {
+     "type": "check",
+     "big": "NO SLIDING BACK",
+     "sub": "the plan survives surprises",
+     "draw": [
+      "shield-check",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Step seven. Speed boosters.",
+    "v": {
+     "type": "chapter",
+     "n": 7,
+     "of": 11,
+     "title": "Speed boosters",
+     "draw": [
+      "rocket"
+     ]
+    }
+   },
+   {
+    "say": "Your plan works on its own. But these four moves can make it much faster.",
+    "v": {
+     "type": "list",
+     "title": "4 speed boosters",
+     "items": [
+      "Ask for a lower rate",
+      "0% balance transfer",
+      "Stop new charges",
+      "Throw windfalls at it"
+     ],
+     "draw": [
+      "phone-call",
+      "arrow-right-left"
+     ]
+    }
+   },
+   {
+    "say": "Booster one. Call your card company and ask for a lower interest rate.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "I've been a customer for years and I'm paying off my balance. Can you lower my APR?"
+      },
+      {
+       "who": "ai",
+       "text": "Let me check what we can do for you."
+      }
+     ],
+     "draw": [
+      "phone-call",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "It takes five minutes. Be polite, mention how long you've been a customer, and mention your on-time payments. They don't always say yes, but you lose nothing by asking.",
+    "v": {
+     "type": "check",
+     "big": "5-MINUTE CALL",
+     "sub": "you lose nothing by asking",
+     "draw": [
+      "timer",
+      "thumbs-up"
+     ]
+    }
+   },
+   {
+    "say": "Look how much it matters. If Sam's Mastercard dropped from twenty-nine to twenty-two percent, that's about thirty dollars less interest every month at the start.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$5,500 × 7% ÷ 12",
+      "≈ $32 / month",
+      "less interest"
+     ],
+     "draw": [
+      "calculator",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "Booster two. A zero percent balance transfer card.",
+    "v": {
+     "type": "big",
+     "big": "0% TRANSFER",
+     "sub": "move debt, pause the interest",
+     "draw": [
+      "arrow-right-left",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "Some cards let you move a balance and pay no interest for a promo period, often twelve to twenty-one months.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Move balance",
+      "0% for 12-21 months",
+      "Pay it down fast"
+     ],
+     "draw": [
+      "calendar",
+      "percent"
+     ]
+    }
+   },
+   {
+    "say": "But read the fine print. There's usually a transfer fee of three to five percent, and when the promo ends, the normal rate comes back.",
+    "v": {
+     "type": "list",
+     "title": "The fine print",
+     "items": [
+      "Fee: 3-5% of the balance",
+      "Promo ends → high rate",
+      "Needs good credit"
+     ],
+     "draw": [
+      "search",
+      "file-text"
+     ]
+    }
+   },
+   {
+    "say": "It only works if you divide the balance by the promo months and pay at least that much every month.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "$5,500 ÷ 18 months",
+      "≈ $306 / month",
+      "to finish at 0%"
+     ],
+     "draw": [
+      "calculator",
+      "calendar"
+     ]
+    }
+   },
+   {
+    "say": "Booster three. Stop adding new debt. You can't empty a bathtub with the tap still running.",
+    "v": {
+     "type": "big",
+     "big": "TAP OFF",
+     "sub": "no new charges while you pay",
+     "draw": [
+      "bath",
+      "droplet"
+     ]
+    }
+   },
+   {
+    "say": "Take the card out of your phone wallet and your online shops. Use debit or cash for daily spending.",
+    "v": {
+     "type": "toggle",
+     "label": "Saved card in online shops",
+     "draw": [
+      "smartphone",
+      "shopping-cart"
+     ]
+    }
+   },
+   {
+    "say": "Booster four. Throw windfalls at the debt. Tax refunds, bonuses, gifts, money from selling things you don't use.",
+    "v": {
+     "type": "list",
+     "title": "Windfalls",
+     "items": [
+      "Tax refund",
+      "Work bonus",
+      "Gifts",
+      "Things you sell"
+     ],
+     "draw": [
+      "gift",
+      "banknote"
+     ]
+    }
+   },
+   {
+    "say": "Even one extra hundred dollars a month changes a lot. With six hundred a month instead of five hundred, Sam's avalanche finishes in twenty months, and saves about six hundred forty more dollars in interest.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "$500 / month",
+      "text": "25 months · $2,919"
+     },
+     "good": {
+      "label": "$600 / month",
+      "text": "20 months · $2,278"
+     },
+     "draw": [
+      "coins",
+      "rocket"
+     ]
+    }
+   },
+   {
+    "say": "Step eight. Five mistakes that keep people in debt.",
+    "v": {
+     "type": "chapter",
+     "n": 8,
+     "of": 11,
+     "title": "5 mistakes that keep you in debt",
+     "draw": [
+      "triangle-alert"
+     ]
+    }
+   },
+   {
+    "say": "Mistake one. Paying a little extra on every card at once. It feels fair, but it spreads your power thin. One target at a time.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Spread out",
+      "text": "$50 extra on each card"
+     },
+     "good": {
+      "label": "Focused",
+      "text": "All extra on one card"
+     },
+     "draw": [
+      "coins",
+      "x"
+     ]
+    }
+   },
+   {
+    "say": "Mistake two. Spending the freed-up money. When a card is paid off, that payment must roll over, not turn into new shopping.",
+    "v": {
+     "type": "big",
+     "big": "ROLL, DON'T SPEND",
+     "sub": "freed-up payments keep working",
+     "draw": [
+      "shopping-cart",
+      "x"
+     ]
+    }
+   },
+   {
+    "say": "Mistake three. Missing payments. A late payment can bring a late fee, and on many cards a higher penalty rate. Autopay fixes this.",
+    "v": {
+     "type": "list",
+     "title": "One missed payment",
+     "items": [
+      "Late fee",
+      "Possible penalty APR",
+      "Credit score hit"
+     ],
+     "draw": [
+      "bell",
+      "alarm-clock"
+     ]
+    }
+   },
+   {
+    "say": "Mistake four. Ignoring buy now, pay later. Those small payments add up, and they belong on your list too.",
+    "v": {
+     "type": "big",
+     "big": "BNPL COUNTS",
+     "sub": "put it on the list",
+     "draw": [
+      "shopping-cart",
+      "layers"
+     ]
+    }
+   },
+   {
+    "say": "Mistake five. Waiting for the perfect moment. There isn't one. Sam's cards charge over two hundred dollars of interest every month he waits.",
+    "v": {
+     "type": "math",
+     "lines": [
+      "Sam's 3 cards",
+      "≈ $213 interest",
+      "every month you wait"
+     ],
+     "draw": [
+      "hourglass",
+      "flame"
+     ]
+    }
+   },
+   {
+    "say": "Step nine. Stay on track.",
+    "v": {
+     "type": "chapter",
+     "n": 9,
+     "of": 11,
+     "title": "Stay on track",
+     "draw": [
+      "calendar"
+     ]
+    }
+   },
+   {
+    "say": "Once a month, on the same day, update your list. New balances, and cross off anything that's paid.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Same day each month",
+      "Update balances",
+      "Cross off paid debts"
+     ],
+     "draw": [
+      "calendar",
+      "pencil-line"
+     ]
+    }
+   },
+   {
+    "say": "Watching the total go down is the best motivation there is. Some people color a chart, one square for every hundred dollars paid.",
+    "v": {
+     "type": "check",
+     "big": "COLOR IT IN",
+     "sub": "1 square = $100 paid",
+     "draw": [
+      "chart-column",
+      "trending-down"
+     ]
+    }
+   },
+   {
+    "say": "Here's a tip most people miss. Your credit card statement has a minimum payment warning box.",
+    "v": {
+     "type": "big",
+     "big": "THE BOX",
+     "sub": "minimum payment warning",
+     "draw": [
+      "search",
+      "file-text"
+     ]
+    }
+   },
+   {
+    "say": "In the U.S., since the CARD Act of two thousand nine, statements must show how long it takes to pay off your balance with only minimum payments, and what it costs in total.",
+    "v": {
+     "type": "list",
+     "title": "The warning box shows",
+     "items": [
+      "Years with minimums only",
+      "Total cost",
+      "A 3-year monthly amount"
+     ],
+     "draw": [
+      "landmark",
+      "file-text"
+     ]
+    }
+   },
+   {
+    "say": "Read it on your statement this month. It shows you exactly what the minimum trap costs you.",
+    "v": {
+     "type": "check",
+     "big": "READ IT",
+     "sub": "on your next statement",
+     "draw": [
+      "eye",
+      "file-text"
+     ]
+    }
+   },
+   {
+    "say": "And when you pay off a card, don't rush to close it. Keeping old accounts open can help your credit score. Just stop using it.",
+    "v": {
+     "type": "big",
+     "big": "DON'T RUSH",
+     "sub": "paid off ≠ close it",
+     "draw": [
+      "credit-card",
+      "lock"
+     ]
+    }
+   },
+   {
+    "say": "If your debts feel too big to handle, you're not alone, and you don't have to do it by yourself.",
+    "v": {
+     "type": "big",
+     "big": "NOT ALONE",
+     "sub": "help exists",
+     "draw": [
+      "heart-handshake"
+     ]
+    }
+   },
+   {
+    "say": "In the U.S., nonprofit credit counseling agencies, like members of the NFCC, can help you build a plan. Avoid any company that charges big upfront fees or promises to erase your debt.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Avoid",
+      "text": "Big upfront fees · 'we erase your debt'"
+     },
+     "good": {
+      "label": "Look for",
+      "text": "Nonprofit · NFCC member"
+     },
+     "draw": [
+      "heart-handshake",
+      "triangle-alert"
+     ]
+    }
+   },
+   {
+    "say": "Step ten. Do it in a spreadsheet in five minutes.",
+    "v": {
+     "type": "chapter",
+     "n": 10,
+     "of": 11,
+     "title": "Your debt tracker in a spreadsheet",
+     "draw": [
+      "sheet"
+     ]
+    }
+   },
+   {
+    "say": "You don't need special software. A free Google Sheet does it.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Google Sheets",
+      "Blank",
+      "Name it: Debt plan"
+     ],
+     "draw": [
+      "sheet",
+      "pencil-line"
+     ]
+    }
+   },
+   {
+    "say": "In row one, type your four headers. Name, Balance, APR, Minimum. Then add a fifth column, Monthly interest.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Name",
+      "Balance",
+      "APR",
+      "Minimum",
+      "Monthly interest"
+     ],
+     "draw": [
+      "table"
+     ]
+    }
+   },
+   {
+    "say": "Fill in one row for each debt. Type the APR as a percent, like twenty-eight point nine nine percent.",
+    "v": {
+     "type": "list",
+     "title": "Sam's sheet",
+     "items": [
+      "Store card · $800 · 19.99% · $30",
+      "Visa · $3,200 · 24.99% · $100",
+      "Mastercard · $5,500 · 28.99% · $170"
+     ],
+     "draw": [
+      "table",
+      "credit-card"
+     ]
+    }
+   },
+   {
+    "say": "In the monthly interest column, type equals balance times APR divided by twelve. This shows what each debt costs you every month.",
+    "v": {
+     "type": "quote",
+     "text": "= B2 * C2 / 12",
+     "draw": [
+      "calculator",
+      "sigma"
+     ]
+    }
+   },
+   {
+    "say": "Now sort. For the snowball, sort by balance, smallest first. For the avalanche, sort by APR, highest first.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Snowball",
+      "text": "Sort by Balance · A → Z"
+     },
+     "good": {
+      "label": "Avalanche",
+      "text": "Sort by APR · Z → A"
+     },
+     "draw": [
+      "arrow-up-down",
+      "sheet"
+     ]
+    }
+   },
+   {
+    "say": "The debt at the top is your target. That's where every extra dollar goes.",
+    "v": {
+     "type": "check",
+     "big": "TOP ROW",
+     "sub": "= your target",
+     "draw": [
+      "target",
+      "table"
+     ]
+    }
+   },
+   {
+    "say": "At the bottom, add a total with the sum formula. That's the number you'll watch shrink every month.",
+    "v": {
+     "type": "quote",
+     "text": "= SUM(B2:B4)",
+     "draw": [
+      "sigma",
+      "trending-down"
+     ]
+    }
+   },
+   {
+    "say": "Our free budget and leak tracker is linked in the description if you want a ready-made sheet.",
+    "v": {
+     "type": "check",
+     "big": "FREE TRACKER",
+     "sub": "link in the description",
+     "draw": [
+      "gift",
+      "sheet"
+     ]
+    }
+   },
+   {
+    "say": "Step eleven. Your plan in one minute.",
+    "v": {
+     "type": "chapter",
+     "n": 11,
+     "of": 11,
+     "title": "Your plan in one minute",
+     "draw": [
+      "flag"
+     ]
+    }
+   },
+   {
+    "say": "Let's recap.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "List every debt",
+      "Autopay the minimums",
+      "Find your extra",
+      "Pick snowball or avalanche",
+      "Roll every payment",
+      "Boost & track monthly"
+     ],
+     "draw": [
+      "list-checks",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Sam went from more than five years and seven thousand seven hundred dollars in interest, to about two years and under three thousand.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Before",
+      "text": "64 months · $7,728 interest"
+     },
+     "good": {
+      "label": "With a plan",
+      "text": "25 months · $2,919 interest"
+     },
+     "draw": [
+      "trending-down",
+      "trophy"
+     ]
+    }
+   },
+   {
+    "say": "Same income. Same debt. Just a plan.",
+    "v": {
+     "type": "big",
+     "big": "JUST A PLAN",
+     "sub": "same income · same debt",
+     "draw": [
+      "lightbulb",
+      "circle-check"
+     ]
+    }
+   },
+   {
+    "say": "Your homework for tonight. Make your list of debts. Four columns. Ten minutes.",
+    "v": {
+     "type": "check",
+     "big": "TONIGHT",
+     "sub": "make your list · 10 minutes",
+     "draw": [
+      "pencil-line",
+      "alarm-clock"
+     ]
+    }
+   },
+   {
+    "say": "Then tell me in the comments. Are you team snowball or team avalanche?",
+    "v": {
+     "type": "quiz",
+     "q": "Which method will you use?",
+     "opts": [
+      "Snowball",
+      "Avalanche",
+      "The middle way"
+     ],
+     "answer": 2,
+     "draw": [
+      "message-circle",
+      "snowflake"
+     ]
+    }
+   },
+   {
+    "say": "If this helped, subscribe to Money Leaks. Every week we find another place your money is leaking, and show you how to plug it.",
+    "v": {
+     "type": "cta",
+     "big": "SUBSCRIBE",
+     "sub": "plug a money leak every week",
+     "draw": [
+      "bell",
+      "thumbs-up"
+     ]
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#fdf6e3",
+    "cardfg": "#2b1a0b",
+    "board": "#c8a26b",
+    "fg": "#2b1a0b",
+    "ink": "#2b1a0b",
+    "acc": "#d62828",
+    "pat": "rgba(80,50,10,.18)",
+    "patop": "1",
+    "name": "kraft"
+   },
+   "font": "Fredoka",
+   "bgp": "fiber",
+   "cap": "label",
+   "anim": "fall",
+   "lay": "C",
+   "fam": "paper",
+   "bfont": "Fredoka"
+  }
  }
 ]

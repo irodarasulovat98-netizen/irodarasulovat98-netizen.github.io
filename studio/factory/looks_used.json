@@ -403,5 +403,17 @@
   "video": "arch_ml_statement_box",
   "channel": "ml",
   "rerender": false
+ },
+ {
+  "palette": "kraft",
+  "font": "Fredoka",
+  "bgp": "fiber",
+  "cap": "label",
+  "anim": "fall",
+  "lay": "C",
+  "fam": "paper",
+  "video": "tut_ml02_debt_payoff",
+  "channel": "ml",
+  "rerender": false
  }
 ]

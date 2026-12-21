@@ -31,6 +31,8 @@ const scenes = video.scenes.map((s, i) => {
   let j = wfrac.findIndex(f => f >= starts[i] - 0.004); if (j < 0) j = words.length - 1;
   return { v: s.v, t0: i === 0 ? 0 : Math.max(0, words[j].start - 0.05) };
 });
+const sj = path.join(audioDir, id + '.scenes.json');  // exact timings from align.py when available
+if (fs.existsSync(sj)) { const st = JSON.parse(fs.readFileSync(sj, 'utf8')); if (st.length === scenes.length) scenes.forEach((s, i) => { s.t0 = st[i]; }); }
 scenes.forEach((s, i) => { s.t1 = i < scenes.length - 1 ? scenes[i + 1].t0 : dur; });
 
 (async () => {
