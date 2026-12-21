@@ -178,7 +178,85 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000}
 .qo{font-family:IX;font-size:calc(var(--fs-chip)*.8);padding:20px 30px;border-radius:22px;margin:14px 0;border:4px solid rgba(127,127,127,.45)}
 .qo.right{border-color:#22c55e;background:rgba(34,197,94,.18)}
 .qt3{font-family:IB;font-size:calc(var(--fs-chip)*1.2);color:var(--acc);text-align:center;margin-top:16px}
-</style></head><body><div id="stage"><div id="bg"></div><div id="grid"></div><div id="coins"></div><div id="bar"></div><div id="head"></div><div id="scenes"></div><div id="cap"></div></div>
+
+/* ---- style families (owner choice 21 Dec 2026): fam-wb = whiteboard drawing (AI), fam-paper = paper cut-out (ML) ---- */
+@font-face{font-family:Caveat;src:url(fonts/Caveat.woff2)}
+@font-face{font-family:PermanentMarker;src:url(fonts/PermanentMarker.woff2)}
+@font-face{font-family:PatrickHand;src:url(fonts/PatrickHand.woff2)}
+@font-face{font-family:Kalam;src:url(fonts/Kalam.woff2)}
+@font-face{font-family:GochiHand;src:url(fonts/GochiHand.woff2)}
+@font-face{font-family:ShantellSans;src:url(fonts/ShantellSans.woff2)}
+@font-face{font-family:Fredoka;src:url(fonts/Fredoka.woff2)}
+@font-face{font-family:BowlbyOne;src:url(fonts/BowlbyOne.woff2)}
+@font-face{font-family:RubikMonoOne;src:url(fonts/RubikMonoOne.woff2)}
+.fam #stage,#stage.fam{color:var(--ink)}
+.fam .coinp,.fam #coins{display:none}
+.fam #bg{background:var(--board)}
+.fam #grid{display:block;inset:0;transform:none!important;opacity:var(--patop)}
+.fam .hookline,.fam .bigt,.fam .mline,.fam .chapn,.fam .chapt,.fam .quizq,.fam .qt3{font-family:var(--hf);letter-spacing:0;text-shadow:none;color:var(--ink)}
+.fam .acc,.fam .chapn,.fam .qt3{color:var(--acc)!important}.fam .bad{color:var(--bad)!important}.fam .good{color:var(--good)!important}
+.fam .sub,.fam .step,.fam .chip,.fam .arrow,.fam .tokp,.fam .tokr,.fam .qo,.fam .msg,.fam .cmpc,.fam .card,.fam .bubble,.fam #head{font-family:var(--bf);color:var(--ink)}
+.fam .sub{color:var(--sub)}
+.fam #head{letter-spacing:3px;font-family:var(--hf);font-size:40px}
+.fam .cmpc b,.fam .card .ct{font-family:var(--hf)}
+.fam #head img{display:none}
+.fam .num{background:transparent;border:5px solid var(--acc);color:var(--acc);font-family:var(--hf)}
+.fam .chip{background:transparent;border:5px solid var(--ink)}
+.fam .chip.last{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.fam .tokb{background:var(--acc)}
+.fam .dots i{background:var(--ink)}.fam .dots i.on{background:var(--acc)}
+.fam .mk{background:transparent!important;border:4px solid currentColor;color:var(--good)}
+.fam .bad .mk,.fam .card.badl .mk{color:var(--bad)}
+.fam .qo{border:4px solid var(--ink)}.fam .qo.right{border-color:var(--good);background:transparent;box-shadow:inset 0 0 0 4px var(--good)}
+.fam .check{background:transparent;border:9px solid var(--good);box-shadow:none}
+.fam .check path{stroke:var(--good)}
+.fam #bar{background:var(--acc);opacity:.85}
+#pen{position:absolute;width:46px;height:230px;display:none;transform-origin:50% 100%;z-index:5;pointer-events:none}
+.fam-wb #pen{display:block}
+/* whiteboard: ink lines, no fills, hand-drawn boxes */
+.fam-wb .card,.fam-wb .bubble,.fam-wb .cmpc,.fam-wb .msg,.fam-wb .tagc{background:transparent!important;color:var(--ink)!important;box-shadow:none!important;border:5px solid var(--ink)!important;border-radius:255px 18px 225px 18px/18px 225px 18px 255px!important}
+.fam-wb .bubble:after{display:none}
+.fam-wb .msg.you{border-color:var(--acc)!important}
+.fam-wb .cmpc.bad{border-color:var(--bad)!important}.fam-wb .cmpc.good{border-color:var(--good)!important}
+.fam-wb .card .ct,.fam-wb .cmpc b{color:var(--acc)!important}
+.fam-wb .li{border-bottom:3px dashed var(--line)}
+.fam-wb .hookline,.fam-wb .bigt{font-size:calc(var(--fs-big)*1.02)}
+.wbp-smudge #grid{background:radial-gradient(ellipse at 30% 40%,var(--pat) 0,transparent 45%),radial-gradient(ellipse at 75% 70%,var(--pat) 0,transparent 40%)}
+.wbp-grid #grid{background-image:linear-gradient(var(--pat) 2px,transparent 2px),linear-gradient(90deg,var(--pat) 2px,transparent 2px);background-size:80px 80px}
+.wbp-dots #grid{background-image:radial-gradient(var(--pat) 3px,transparent 4px);background-size:56px 56px}
+.wbp-lines #grid{background-image:linear-gradient(var(--pat) 2px,transparent 2px);background-size:100% 70px}
+.wbp-plain #grid{display:none}
+/* paper cut-out: textured paper pieces with hard drop shadows */
+.fam-paper .card,.fam-paper .bubble,.fam-paper .cmpc,.fam-paper .msg,.fam-paper .tagc,.fam-paper .chip,.fam-paper .step,.fam-paper .quiz,.fam-paper .tok{background-color:var(--card)!important;background-image:var(--tex);color:var(--cardfg)!important;border:none!important;border-radius:6px!important;box-shadow:10px 12px 0 rgba(0,0,0,.28)!important}
+.fam-paper .step,.fam-paper .quiz,.fam-paper .tok{padding:22px 30px}
+.fam-paper .step span,.fam-paper .quiz *,.fam-paper .tok *{color:var(--cardfg)}
+.fam-paper .chip.last{background-color:var(--acc)!important;color:var(--onacc)!important}
+.fam-paper .msg.you{background-color:var(--acc)!important;color:var(--onacc)!important}
+.fam-paper .bubble:after{border-top-color:var(--card);border-left-color:var(--card)}
+.fam-paper .hookline,.fam-paper .bigt,.fam-paper .chapn{color:var(--fg);-webkit-text-stroke:14px var(--card);paint-order:stroke fill;filter:drop-shadow(10px 12px 0 rgba(0,0,0,.28))}
+.fam-paper .chapt,.fam-paper .sub,.fam-paper #head{color:var(--fg)}
+.fam-paper .acc{color:var(--acc)!important}
+.fam-paper .card .ct,.fam-paper .cmpc b{color:var(--acc)!important}
+.fam-paper .num{border-color:var(--acc);background:var(--card);color:var(--acc)}
+.fam-paper .check{background:var(--card);border:none;box-shadow:10px 12px 0 rgba(0,0,0,.28)}
+.ptx-fiber #grid{background-image:repeating-linear-gradient(17deg,var(--pat) 0 1px,transparent 1px 7px),repeating-linear-gradient(-23deg,var(--pat) 0 1px,transparent 1px 11px)}
+.ptx-grain #grid{background-image:radial-gradient(var(--pat) 1.5px,transparent 2px),radial-gradient(var(--pat) 1px,transparent 1.5px);background-size:17px 17px,11px 11px;background-position:0 0,5px 7px}
+.ptx-corrugated #grid{background-image:repeating-linear-gradient(90deg,var(--pat) 0 10px,transparent 10px 26px)}
+.ptx-confetti #grid{background-image:radial-gradient(circle,var(--acc) 6px,transparent 7px),radial-gradient(circle,var(--pat) 5px,transparent 6px);background-size:190px 170px,130px 150px;background-position:20px 30px,90px 60px}
+.ptx-plain #grid{display:none}
+/* family captions */
+.fam #cap{-webkit-text-stroke:0;text-shadow:none;letter-spacing:0;text-transform:none;font-family:var(--hf);color:var(--ink)}
+.fam-paper #cap{color:var(--fg)}
+.fc-ink #cap .on{color:var(--acc)}
+.fc-under #cap .on{box-shadow:inset 0 -14px 0 var(--acc);color:var(--ink)}
+.fc-tape #cap span{background:var(--tape);color:var(--tapefg);padding:2px 14px;margin:0 4px;display:inline-block;transform:rotate(-1.5deg)}
+.fc-tape #cap .on{background:var(--acc);color:var(--onacc)}
+.fc-box #cap .on{outline:5px solid var(--acc);outline-offset:4px;border-radius:14px 4px 16px 5px}
+.fc-sticker #cap span{background:var(--card);color:var(--cardfg);padding:4px 16px;margin:0 5px;display:inline-block;box-shadow:6px 7px 0 rgba(0,0,0,.25);border-radius:4px}
+.fc-sticker #cap .on{background:var(--acc);color:var(--onacc)}
+.fc-label #cap span{color:var(--fg)}.fc-label #cap .on{background:var(--ink);color:var(--card);padding:0 12px;border-radius:30px}
+.fc-outline #cap{color:var(--fg);-webkit-text-stroke:10px var(--card);paint-order:stroke fill}.fc-outline #cap .on{color:var(--acc)}
+</style></head><body><div id="stage"><div id="bg"></div><div id="grid"></div><div id="coins"></div><div id="bar"></div><div id="head"></div><div id="scenes"></div><div id="cap"></div><svg id="pen" viewBox="0 0 46 230"><rect x="6" y="40" width="34" height="150" rx="8" fill="#333"/><rect x="6" y="40" width="34" height="40" rx="8" fill="var(--acc)"/><path d="M10 190 L36 190 L28 222 L18 222 Z" fill="#555"/><rect x="18" y="218" width="10" height="12" rx="3" fill="var(--ink)"/></svg></div>
 <script>
 let S, W, H, V, SC = [], CAPS = [], DUR, LK;
 const LOOKS = {
@@ -205,7 +283,13 @@ function setup(spec) {
   S = spec; W = spec.w; H = spec.h; V = spec.video; DUR = spec.dur;
   const st = document.getElementById('stage');
   let lname, mix = V.look && typeof V.look === 'object' ? V.look : null;
-  if (mix) {
+  if (mix && mix.fam && mix.fam !== 'mix') {
+    const P = mix.palette; LK = Object.assign({}, LAYOUTS[mix.lay], { anim: mix.anim, chunk: 3, acc: P.acc, fam: mix.fam });
+    const r0 = document.documentElement.style;
+    for (const k of Object.keys(P)) if (typeof P[k] === 'string') r0.setProperty('--' + k, P[k]);
+    r0.setProperty('--hf', mix.font); r0.setProperty('--bf', mix.bfont || mix.font);
+    st.className = V.channel + (H > W ? ' vert' : ' hz') + ` fam fam-${mix.fam} ${mix.fam === 'wb' ? 'wbp' : 'ptx'}-${mix.bgp} fc-${mix.cap}`;
+  } else if (mix) {
     const P = mix.palette; LK = Object.assign({}, LAYOUTS[mix.lay], { anim: mix.anim, chunk: CHUNK[mix.cap], acc: P.acc });
     const r0 = document.documentElement.style;
     for (const k of ['bg', 'fg', 'sub', 'card', 'cardfg', 'line', 'ct', 'pat', 'patop', 'onacc']) r0.setProperty('--' + k, P[k]);
@@ -275,14 +359,28 @@ function build(v) {
 }
 
 function kids(el) { return Array.from(el.children); }
+let PEN = null;
 function pop(e, p, from = 0.4) {
   const q = clamp(p), a = LK.anim;
+  if (a === 'draw' || a === 'drop') {  // whiteboard: the ink appears where the marker passes
+    p = p / 2.2; const q = clamp(p);
+    e.style.opacity = p > 0 ? 1 : 0; e.style.transform = 'none';
+    e.style.clipPath = q >= 1 ? 'none' : (a === 'draw' ? `inset(-30% ${(1 - q) * 100}% -30% -10%)` : `inset(-10% -10% ${(1 - q) * 100}% -10%)`);
+    if (p > 0 && q < 1) PEN = { e, q, a }; return; }
+  if (a === 'sketch') { p = p / 1.6; const k = Math.floor(clamp(p) * 5) / 5; e.style.opacity = p > 0 ? 0.25 + 0.75 * k : 0; e.style.transform = `scale(${1.05 - 0.05 * k}) rotate(${(1 - k) * 2}deg)`; return; }
+  if (a === 'slide' || a === 'fall' || a === 'flip') {  // paper: stop-motion, 8 steps
+    const k = Math.floor(q * 8) / 8; e.style.opacity = p > 0 ? 1 : 0;
+    if (a === 'slide') e.style.transform = `translateY(${(1 - k) * 160}px) rotate(${(1 - k) * 7}deg)`;
+    else if (a === 'fall') e.style.transform = `translateY(${-(1 - eob(k)) * 220}px) rotate(${(1 - k) * -6}deg)`;
+    else e.style.transform = `perspective(900px) rotateY(${(1 - k) * 88}deg)`;
+    return; }
   if (a === 'rise') { e.style.transform = `translateY(${(1 - eo(q)) * 90}px)`; e.style.opacity = q; return; }
   if (a === 'fade') { e.style.transform = `translateX(${(1 - eo(q)) * -40}px)`; e.style.opacity = q; return; }
   if (a === 'stamp') { e.style.transform = `scale(${p <= 0 ? 0 : 1 + 0.6 * (1 - eo(q))}) rotate(${(1 - q) * -5}deg)`; e.style.opacity = clamp(p * 2); return; }
   const s = from + (1 - from) * eob(q); e.style.transform = `scale(${p <= 0 ? 0 : s})`; e.style.opacity = clamp(p * 3); }
 
 function draw(t) {
+  PEN = null;
   document.getElementById('bar').style.width = (100 * clamp(t / DUR)) + '%';
   document.getElementById('grid').style.transform = `translate(${(t * 20) % 120}px,${(t * 30) % 120}px)`;
   document.querySelectorAll('.coinp').forEach(d => { const y = ((+d.dataset.y - t * d.dataset.sp) % H + H) % H;
@@ -335,6 +433,16 @@ function draw(t) {
       ring.style.opacity = p; ring.style.transform = `scale(${1.4 - 0.4 * eob(p)})`;
     }
   });
+  // whiteboard marker follows the line being drawn; paper pieces "boil" like stop-motion
+  const pen = document.getElementById('pen');
+  if (LK.fam === 'wb') {
+    if (PEN) { const r = PEN.e.getBoundingClientRect(), sr = document.getElementById('stage').getBoundingClientRect();
+      const x = PEN.a === 'draw' ? r.left + r.width * PEN.q : r.left + r.width * (0.5 + 0.4 * Math.sin(t * 9)), y = PEN.a === 'draw' ? r.top + r.height * (0.55 + 0.25 * Math.sin(t * 14)) : r.top + r.height * PEN.q;
+      pen.style.left = (x - sr.left - 23) + 'px'; pen.style.top = (y - sr.top - 228) + 'px'; pen.style.transform = 'rotate(24deg)'; pen.style.opacity = 1; }
+    else pen.style.opacity = 0;
+  }
+  if (LK.fam === 'paper') { const f = Math.floor(t * 6);
+    SC.forEach((s, j) => { if (s.el.style.opacity > 0) kids(s.el).forEach((e, i) => { e.style.transform += ` rotate(${Math.sin(f * 1.7 + i * 2.3 + j) * 0.6}deg)`; }); }); }
   // captions
   const cap = document.getElementById('cap'); let html = '';
   for (const ch of CAPS) { if (t >= ch[0].start - 0.05 && t < ch[ch.length - 1].end + 0.25) {

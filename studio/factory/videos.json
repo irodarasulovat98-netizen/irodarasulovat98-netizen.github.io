@@ -1014,7 +1014,32 @@
     }
    }
   ],
-  "look": "dossier"
+  "look": {
+   "palette": {
+    "good": "#7ee2a8",
+    "bad": "#ff8a80",
+    "line": "rgba(255,255,255,.3)",
+    "sub": "#d8d3c4",
+    "onacc": "#14231b",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#f4f1e8",
+    "cardfg": "#14231b",
+    "board": "radial-gradient(circle at 50% 40%,#2f4a3a 0,#1d3127 70%,#14231b 100%)",
+    "ink": "#f4f1e8",
+    "acc": "#ffd166",
+    "pat": "rgba(255,255,255,.05)",
+    "patop": "1",
+    "name": "chalk"
+   },
+   "font": "ShantellSans",
+   "bgp": "dots",
+   "cap": "box",
+   "anim": "draw",
+   "lay": "B",
+   "fam": "wb",
+   "bfont": "ShantellSans"
+  }
  },
  {
   "id": "ai10_small_print_warning",
@@ -1076,7 +1101,32 @@
     }
    }
   ],
-  "look": "paper"
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fafaf0",
+    "ink": "#2d2a1f",
+    "acc": "#ca8a04",
+    "pat": "rgba(60,60,0,.07)",
+    "patop": "1",
+    "name": "olive"
+   },
+   "font": "PermanentMarker",
+   "bgp": "lines",
+   "cap": "ink",
+   "anim": "drop",
+   "lay": "C",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
  },
  {
   "id": "ai11_fake_cases_fine",
@@ -1140,7 +1190,32 @@
     }
    }
   ],
-  "look": "terminal"
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fbf6ef",
+    "ink": "#4a2c17",
+    "acc": "#0f8b8d",
+    "pat": "rgba(74,44,23,.07)",
+    "patop": "1",
+    "name": "cocoa"
+   },
+   "font": "Caveat",
+   "bgp": "plain",
+   "cap": "box",
+   "anim": "sketch",
+   "lay": "A",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
  },
  {
   "id": "tut_ai02_stop_ai_making_things_up",
@@ -2270,24 +2345,29 @@
   ],
   "look": {
    "palette": {
-    "bg": "linear-gradient(200deg,#1e293b 0,#0f172a 100%)",
-    "fg": "#f8fafc",
-    "sub": "#cbd5e1",
-    "acc": "#a3e635",
-    "card": "#f8fafc",
-    "cardfg": "#0f172a",
-    "line": "rgba(255,255,255,.2)",
-    "ct": "#4d7c0f",
-    "pat": "#94a3b8",
-    "patop": ".12",
-    "onacc": "#0f172a",
-    "name": "slate"
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fff8ec",
+    "ink": "#1d2b53",
+    "acc": "#f26b1d",
+    "pat": "rgba(120,80,0,.07)",
+    "patop": "1",
+    "name": "warm"
    },
-   "font": "italic",
-   "bgp": "dots",
-   "cap": "box",
-   "anim": "pop",
-   "lay": "C"
+   "font": "Caveat",
+   "bgp": "plain",
+   "cap": "ink",
+   "anim": "sketch",
+   "lay": "A",
+   "fam": "wb",
+   "bfont": "PatrickHand"
   }
  }
 ]

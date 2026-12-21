@@ -199,5 +199,53 @@
   "video": "tut_ai02_stop_ai_making_things_up",
   "channel": "ai",
   "rerender": false
+ },
+ {
+  "palette": "warm",
+  "font": "Caveat",
+  "bgp": "plain",
+  "cap": "ink",
+  "anim": "sketch",
+  "lay": "A",
+  "fam": "wb",
+  "video": "tut_ai02_stop_ai_making_things_up",
+  "channel": "ai",
+  "rerender": true
+ },
+ {
+  "palette": "chalk",
+  "font": "ShantellSans",
+  "bgp": "dots",
+  "cap": "box",
+  "anim": "draw",
+  "lay": "B",
+  "fam": "wb",
+  "video": "ai09_dont_paste_this",
+  "channel": "ai",
+  "rerender": true
+ },
+ {
+  "palette": "olive",
+  "font": "PermanentMarker",
+  "bgp": "lines",
+  "cap": "ink",
+  "anim": "drop",
+  "lay": "C",
+  "fam": "wb",
+  "video": "ai10_small_print_warning",
+  "channel": "ai",
+  "rerender": true
+ },
+ {
+  "palette": "cocoa",
+  "font": "Caveat",
+  "bgp": "plain",
+  "cap": "box",
+  "anim": "sketch",
+  "lay": "A",
+  "fam": "wb",
+  "video": "ai11_fake_cases_fine",
+  "channel": "ai",
+  "rerender": true
  }
 ]

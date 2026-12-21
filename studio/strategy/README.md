@@ -23,6 +23,6 @@ When the weekly usage limit reaches 95%, stop automatic work and continue the ne
 
 ## Animation styles chosen by owner (21 Dec 2026)
 Liked: anime (clean modern), paper cut-out, whiteboard drawing.
-- AI Nobody Told You: whiteboard drawing (main look), anime for AI-generated hook clips.
+- AI Nobody Told You: every video (Shorts, long, tutorials) opens with a ~10-second modern-anime hook (AI-generated), the rest in whiteboard drawing.
 - Money Leaks: paper cut-out.
 - Generated clips need a paid source (plan: WaveSpeed pay-as-you-go, owner to top up).
