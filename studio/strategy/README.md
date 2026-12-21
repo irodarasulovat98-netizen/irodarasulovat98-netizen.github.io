@@ -20,3 +20,9 @@ Short and punchy: ideally under 45 characters, one idea, no filler.
 
 ## Pause rule (owner decision, 20 Dec 2026)
 When the weekly usage limit reaches 95%, stop automatic work and continue the next day.
+
+## Animation styles chosen by owner (21 Dec 2026)
+Liked: anime (clean modern), paper cut-out, whiteboard drawing.
+- AI Nobody Told You: whiteboard drawing (main look), anime for AI-generated hook clips.
+- Money Leaks: paper cut-out.
+- Generated clips need a paid source (plan: WaveSpeed pay-as-you-go, owner to top up).
