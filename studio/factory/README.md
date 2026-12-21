@@ -59,3 +59,9 @@ are all the same template. So:
 - **Substance matters most:** every script is its own researched idea with a checkable source. Visual variety alone
   does not satisfy the policy.
 - Whisper can mishear words (e.g. "PINs" → "pens"): compare `*.words.json` with the script before rendering.
+
+## Owner feedback: next tutorials (2026-12-21)
+tut_ml02 was published as-is, but the owner said it missed the brief. Every next long video must:
+- **Draw what is being said.** Each line gets its own illustration drawn on screen in sync with the words. Generic icons don't count. A scene shows the object or action the narrator names: a card being cut, a snowball growing, a bill shrinking.
+- **Be interesting and mysterious.** Open loops ("there's one trick card companies hate; we'll get to it"), reveals, suspense pacing, darker/teaser moments. No flat lecture rhythm.
+- **Use the fixed voices** in tts_kokoro.py: ML = af_heart, AI = am_adam with moods.
