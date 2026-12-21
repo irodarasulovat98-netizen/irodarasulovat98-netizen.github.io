@@ -276,10 +276,10 @@
       "channel": "ai",
       "title": "Turn Notes Into a Podcast, Free #Shorts",
       "description": "NotebookLM: upload your own sources, tap Audio Overview, and two AI hosts discuss them. Google said in April 2025 Audio Overviews work in 50+ languages (Output Language setting).\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_notebooklm_podcast.mp4",
       "source": "archive 2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4",
       "publish_at": "2027-01-01T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "last_error": "init error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}",
       "old_title": "Turn Your Notes Into a Podcast With This Free Google Tool #Shorts",
@@ -301,10 +301,10 @@
       "channel": "ai",
       "title": "ChatGPT Can Text You First #Shorts",
       "description": "ChatGPT scheduled tasks: ask it to do something at a set time, once or repeating. OpenAI's help center lists 3 active tasks on Free/Go, 5 on Plus, 15 on Pro; max once per hour.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_chatgpt_tasks.mp4",
       "source": "archive 2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4",
       "publish_at": "2027-01-02T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "ChatGPT Can Message You First (Scheduled Tasks) #Shorts",
       "rerender_id": "arch_chatgpt_tasks"
@@ -313,10 +313,10 @@
       "channel": "ai",
       "title": "ChatGPT's Hidden Save Point #Shorts",
       "description": "ChatGPT's Branch in new chat: open the ⋯ menu on any message to copy the conversation up to that point into a new chat. The original chat stays as it was.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_chatgpt_branch.mp4",
       "source": "archive 2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4",
       "publish_at": "2027-01-03T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "ChatGPT Can Split a Chat in Two (Branch in New Chat) #Shorts",
       "rerender_id": "arch_chatgpt_branch"
@@ -325,10 +325,10 @@
       "channel": "ai",
       "title": "Private Mode Has a Timer #Shorts",
       "description": "Temporary chat is not instant deletion — providers keep it for about 30 days for safety checks.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_temporary_chat.mp4",
       "source": "archive 2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
       "publish_at": "2027-01-04T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "'Temporary' AI chats are still stored for 30 days #Shorts",
       "rerender_id": "arch_temporary_chat"
@@ -349,10 +349,10 @@
       "channel": "ai",
       "title": "Work AI Plays by Other Rules #Shorts",
       "description": "A one-minute habit that keeps your work prompts out of your personal AI history.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_work_account.mp4",
       "source": "archive 2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
       "publish_at": "2027-01-05T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "Use a separate account for work AI #Shorts",
       "rerender_id": "arch_work_account"
@@ -361,10 +361,10 @@
       "channel": "ai",
       "title": "Don't Tap 👍 on Private Chats #Shorts",
       "description": "Your feedback can send the whole conversation to be reviewed and used for training.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/main/studio/videos/shorts/ai/2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_thumbs_up.mp4",
       "source": "archive 2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
       "publish_at": "2027-01-06T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "What a thumbs-up on an AI reply really does #Shorts",
       "rerender_id": "arch_thumbs_up"
@@ -417,11 +417,10 @@
         "human reviewers ai",
         "ai safety tips"
       ],
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai09_dont_paste_this_v2.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai09_dont_paste_this_v3.mp4",
       "source": "factory ai09_dont_paste_this",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-29T06:00:00+05:00",
-      "note": "Teaser/secret format (owner, 20 Dec): secret angle performs best.",
       "rerender_id": "ai09_dont_paste_this"
     },
     {
@@ -436,11 +435,10 @@
         "gemini",
         "claude"
       ],
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai10_small_print_warning_v2.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai10_small_print_warning_v3.mp4",
       "source": "factory ai10_small_print_warning",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-30T06:00:00+05:00",
-      "note": "Teaser/secret format (owner, 20 Dec): secret angle performs best.",
       "rerender_id": "ai10_small_print_warning"
     },
     {
@@ -455,11 +453,10 @@
         "ai mistakes",
         "verify ai answers"
       ],
-      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine_v2.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine_v3.mp4",
       "source": "factory ai11_fake_cases_fine",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-31T06:00:00+05:00",
-      "note": "Teaser/secret format (owner, 20 Dec): secret angle performs best.",
       "rerender_id": "ai11_fake_cases_fine"
     }
   ]

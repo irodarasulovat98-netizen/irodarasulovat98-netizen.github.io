@@ -2467,7 +2467,8 @@
    "lay": "D",
    "fam": "wb",
    "bfont": "ShantellSans"
-  }
+  },
+  "title": "Turn Notes Into a Podcast, Free"
  },
  {
   "id": "arch_ai_reviewers",
@@ -2544,7 +2545,8 @@
    "lay": "A",
    "fam": "wb",
    "bfont": "PatrickHand"
-  }
+  },
+  "title": "Humans Read Some AI Chats"
  },
  {
   "id": "arch_chatgpt_tasks",
@@ -2657,7 +2659,8 @@
    "lay": "B",
    "fam": "wb",
    "bfont": "ShantellSans"
-  }
+  },
+  "title": "ChatGPT Can Text You First"
  },
  {
   "id": "arch_chatgpt_branch",
@@ -2744,7 +2747,8 @@
    "lay": "A",
    "fam": "wb",
    "bfont": "PatrickHand"
-  }
+  },
+  "title": "ChatGPT's Hidden Save Point"
  },
  {
   "id": "arch_temporary_chat",
@@ -2828,7 +2832,8 @@
    "lay": "D",
    "fam": "wb",
    "bfont": "Kalam"
-  }
+  },
+  "title": "Private Mode Has a Timer"
  },
  {
   "id": "arch_copilot_switches",
@@ -2910,7 +2915,8 @@
    "lay": "C",
    "fam": "wb",
    "bfont": "PatrickHand"
-  }
+  },
+  "title": "Copilot's Forgotten Switch"
  },
  {
   "id": "arch_work_account",
@@ -2987,7 +2993,8 @@
    "lay": "B",
    "fam": "wb",
    "bfont": "ShantellSans"
-  }
+  },
+  "title": "Work AI Plays by Other Rules"
  },
  {
   "id": "arch_thumbs_up",
@@ -3064,7 +3071,8 @@
    "lay": "C",
    "fam": "wb",
    "bfont": "GochiHand"
-  }
+  },
+  "title": "Don't Tap 👍 on Private Chats"
  },
  {
   "id": "arch_chatgpt_memory",
@@ -3150,7 +3158,8 @@
    "lay": "A",
    "fam": "wb",
    "bfont": "PatrickHand"
-  }
+  },
+  "title": "Ask ChatGPT What It Knows"
  },
  {
   "id": "arch_chatgpt_training",
@@ -3234,7 +3243,8 @@
    "lay": "B",
    "fam": "wb",
    "bfont": "GochiHand"
-  }
+  },
+  "title": "Your Chats Train ChatGPT"
  },
  {
   "id": "arch_ml_minimum_payments",
@@ -3311,7 +3321,8 @@
    "lay": "C",
    "fam": "paper",
    "bfont": "Fredoka"
-  }
+  },
+  "title": "$5,000 on Minimums = 15 Years"
  },
  {
   "id": "arch_shared_links",
@@ -3405,7 +3416,8 @@
    "lay": "C",
    "fam": "wb",
    "bfont": "Kalam"
-  }
+  },
+  "title": "Your Old Shared Links Still Work"
  },
  {
   "id": "arch_ml_statement_box",
@@ -3494,6 +3506,7 @@
    "lay": "A",
    "fam": "paper",
    "bfont": "Fredoka"
-  }
+  },
+  "title": "The Box Nobody Reads"
  }
 ]
