@@ -149,9 +149,34 @@
       "upload_date": "2026-12-20T15:32:53Z",
       "sha256": "a3967154f1733bd0245f853597df33e967c95f09dbe0d48462b1af6c9925795b",
       "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine_v2.mp4"
+    },
+    {
+      "id": "tut_ai02_stop_ai_making_things_up",
+      "filename": "tut_ai02_stop_ai_making_things_up.mp4",
+      "path": "studio/videos/long/ai/tut_ai02_stop_ai_making_things_up.mp4",
+      "channel": "AI Nobody Told You",
+      "channel_key": "ai",
+      "kind": "long",
+      "title": "tut ai02 stop ai making things up",
+      "description": "",
+      "duration_seconds": 876.9,
+      "format": {
+        "container": "mp4",
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 758,
+        "size_bytes": 83139857
+      },
+      "upload_date": "2026-12-21T07:13:41Z",
+      "sha256": "114a2dcff58061cd9830e67fe1dd35fa52c945489a4b06b5090ebd6e4238682e",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/long/ai/tut_ai02_stop_ai_making_things_up.mp4"
     }
   ],
   "repository": "irodarasulovat98-netizen/irodarasulovat98-netizen.github.io",
   "branch": "claude/studio-md-mo6ymr",
-  "updated": "2026-12-20T15:32:53Z"
+  "updated": "2026-12-21T07:13:50Z"
 }
