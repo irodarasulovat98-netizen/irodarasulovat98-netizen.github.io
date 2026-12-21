@@ -21,10 +21,10 @@
         "fact check AI",
         "AI Nobody Told You"
       ],
-      "video_url": "/tmp/claude-0/-home-user-irodarasulovat98-netizen-github-io/c1a26dd0-1056-5a4e-b646-5a80a928494f/scratchpad/tut_ai02_stop_ai_making_things_up.mp4",
+      "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/long/ai/tut_ai02_stop_ai_making_things_up.mp4",
       "thumbnail_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/thumbnails/tut_ai02_stop_ai_making_things_up.png",
-      "source": "factory tut_ai02_stop_ai_making_things_up (151 MB master, local only: over GitHub's 100 MB limit)",
-      "status": "hold_rerender",
+      "source": "factory tut_ai02_stop_ai_making_things_up (whiteboard look + anime hook)",
+      "status": "todo",
       "publish_at": "2026-12-24T06:00:00+05:00",
       "category_id": "27",
       "rerender_id": "tut_ai02_stop_ai_making_things_up"

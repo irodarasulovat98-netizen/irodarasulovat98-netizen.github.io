@@ -345,7 +345,7 @@ function build(v) {
     const row = (l, n) => `<div class="trow"><span>${esc(l)}</span><div class="tog" data-n="${n}"><i></i></div></div>`;
     return `<div class="card" style="position:relative">${v.path ? `<div class="ct">${esc(v.path)}</div>` : '<div class="ct">Settings</div>'}${row(v.label, 0)}${v.label2 ? row(v.label2, 1) : ''}<div class="tap"></div></div>`;
   }
-  if (t === 'list') return `<div class="card${v.items.length > 4 ? ' many' : ''}"><div class="ct">${esc(v.title)}</div>${v.items.map(x => `<div class="li"><div class="mk" style="background:${v.bad ? '#ff3b30' : '#22c55e'}">${v.bad ? '✕' : '✓'}</div><span>${esc(x)}</span></div>`).join('')}</div>`;
+  if (t === 'list') return `<div class="card${v.items.length > 4 ? ' many' : ''}${v.bad ? ' badl' : ''}"><div class="ct">${esc(v.title)}</div>${v.items.map(x => `<div class="li"><div class="mk" style="background:${v.bad ? '#ff3b30' : '#22c55e'}">${v.bad ? '✕' : '✓'}</div><span>${esc(x)}</span></div>`).join('')}</div>`;
   if (t === 'steps') return v.items.map((x, i) => `<div class="step"><div class="num">${i + 1}</div><span>${esc(x)}</span></div>`).join('');
   if (t === 'quote') return `<div class="bubble"><span class="qt"></span></div>`;
   if (t === 'math') return v.lines.map((l, i) => `<div class="mline ${i === v.lines.length - 1 ? 'acc' : ''}">${esc(l)}</div>`).join('');
