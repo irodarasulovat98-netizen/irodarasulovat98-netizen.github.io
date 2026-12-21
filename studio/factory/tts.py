@@ -7,6 +7,7 @@ import json, sys, os, base64, subprocess, time, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[2] if sys.argv[1] == "--strip" else sys.argv[1]
 ONLY = set(sys.argv[2:]) if sys.argv[1] != "--strip" else set()
+# NOTE: fixed channel voices are Kokoro (ml=af_heart, ai=am_adam) via tts_kokoro.py; Gemini voices below are fallback only.
 VOICE = {"ai": "Charon", "ml": "Puck"}
 STYLE = {
     "ai": "Read this like a calm, confident tech YouTuber revealing a secret to a friend. Clear, natural, medium-fast pace:",
