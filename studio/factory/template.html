@@ -123,6 +123,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000}
 .mix .card .ct{color:var(--ct)}
 .mix .chip{color:var(--fg);border-color:var(--line);background:transparent}
 .mix .chip.last,.mix .num{color:var(--onacc)}
+.mix .chip.last{background:var(--acc);border-color:var(--acc)}
 .mix .arrow{color:var(--sub)}
 .mix.light .hookline,.mix.light .bigt{text-shadow:none}
 .mix.light .card,.mix.light .bubble{box-shadow:0 18px 40px rgba(0,0,0,.15);border:4px solid var(--cardfg)}
@@ -265,7 +266,7 @@ function build(v) {
   if (t === 'quote') return `<div class="bubble"><span class="qt"></span></div>`;
   if (t === 'math') return v.lines.map((l, i) => `<div class="mline ${i === v.lines.length - 1 ? 'acc' : ''}">${esc(l)}</div>`).join('');
   if (t === 'tag') return `<div class="tagc"><div class="p">${esc(v.price)}</div><div class="u">${esc(v.unit)}<div class="ring"></div></div></div>`;
-  if (t === 'chapter') return `<div class="chapn">${v.n}</div><div class="chapt">${esc(v.title)}</div><div class="dots">${Array.from({ length: v.of }, (_, i) => `<i class="${i < v.n ? 'on' : ''}"></i>`).join('')}</div>`;
+  if (t === 'chapter') return `<div class="chapn">${v.n || '★'}</div><div class="chapt">${esc(v.title)}</div><div class="dots">${Array.from({ length: v.of }, (_, i) => `<i class="${i < v.n ? 'on' : ''}"></i>`).join('')}</div>`;
   if (t === 'chat') return `<div class="chat">${v.msgs.map(m => `<div class="msg ${m.who}"><span class="who">${m.who === 'you' ? 'You' : 'AI'}</span><span class="mt" data-t="${esc(m.text).replace(/"/g, '&quot;')}"></span></div>`).join('')}</div>`;
   if (t === 'compare') return `<div class="cmp"><div class="cmpc bad"><b>✕ ${esc(v.bad.label)}</b>${esc(v.bad.text)}</div><div class="cmpc good"><b>✓ ${esc(v.good.label)}</b>${esc(v.good.text)}</div></div>`;
   if (t === 'tokens') return `<div class="tok"><div class="tokp">${esc(v.prompt)} <span class="acc">___</span></div>${v.opts.map(o => `<div class="tokr"><span>${esc(o[0])}</span><div class="tokb" data-p="${o[1]}"></div><div class="tokv">${o[1]}%</div></div>`).join('')}</div>`;

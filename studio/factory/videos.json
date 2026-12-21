@@ -1329,6 +1329,29 @@
     }
    },
    {
+    "say": "And here's the part that makes it dangerous. A made-up answer sounds exactly as confident as a true one. Same tone, same detail, same neat formatting.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Invented",
+      "text": "Confident, detailed, well formatted"
+     },
+     "good": {
+      "label": "True",
+      "text": "Confident, detailed, well formatted"
+     }
+    }
+   },
+   {
+    "say": "You can't hear the difference. There's no warning light. That's why the tricks in this video don't rely on how the answer sounds. They rely on checking it against something real.",
+    "v": {
+     "type": "big",
+     "big": "NO WARNING LIGHT",
+     "sub": "so check against something real",
+     "bad": true
+    }
+   },
+   {
     "say": "Now you know why. Let's fix it. Trick number one is the biggest one, and it's the one the lawyers didn't use.",
     "v": {
      "type": "big",
@@ -1625,6 +1648,26 @@
     }
    },
    {
+    "say": "Here's a tip that makes this trick even stronger. Ask it to rate each claim: sure, fairly sure, or guessing. Labels are easier to scan than a long paragraph, and the guesses jump right out.",
+    "v": {
+     "type": "list",
+     "title": "Rate each claim",
+     "items": [
+      "✓ Sure",
+      "~ Fairly sure",
+      "? Guessing"
+     ]
+    }
+   },
+   {
+    "say": "Then check the guesses first. Most of the time, that's exactly where the mistakes are hiding.",
+    "v": {
+     "type": "check",
+     "big": "CHECK GUESSES FIRST",
+     "sub": "that's where mistakes hide"
+    }
+   },
+   {
     "say": "Trick five. Turn on search for anything recent.",
     "v": {
      "type": "chapter",
@@ -1651,6 +1694,30 @@
     "v": {
      "type": "quote",
      "text": "Search the web for this, and link every source you use."
+    }
+   },
+   {
+    "say": "Here's a simple example. You ask about the current price of a streaming subscription. Without search, the model gives you the price from its training data, which might be a year old or more.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "How much is the basic plan right now?"
+      },
+      {
+       "who": "ai",
+       "text": "Based on my training data, the basic plan costs… (this may be outdated)."
+      }
+     ]
+    }
+   },
+   {
+    "say": "With search on, it looks at the company's page today and gives you a link. That's a big step up. But it's not the last step.",
+    "v": {
+     "type": "check",
+     "big": "SEARCH ON",
+     "sub": "today's page + a link"
     }
    },
    {
@@ -1742,6 +1809,20 @@
       "Ask the same question",
       "Different answer? Don't use it"
      ]
+    }
+   },
+   {
+    "say": "Pay special attention to the small details. Names, dates, numbers and quotes are where invented facts usually hide. The big idea is often right, while one detail inside it has changed.",
+    "v": {
+     "type": "list",
+     "title": "Where invented facts hide",
+     "items": [
+      "Names",
+      "Dates",
+      "Numbers",
+      "Quotes"
+     ],
+     "bad": true
     }
    },
    {
@@ -1848,6 +1929,207 @@
      "type": "big",
      "big": "FULL TUTORIAL",
      "sub": "custom instructions, linked below"
+    }
+   },
+   {
+    "say": "Okay. Now let's watch all seven tricks work together on one real task, start to finish. This is where it clicks.",
+    "v": {
+     "type": "big",
+     "big": "LIVE DEMO",
+     "sub": "all 7 tricks, one real task"
+    }
+   },
+   {
+    "say": "Here's the situation. Your landlord sends you a twelve page lease renewal. You want to know two things. How much notice do you have to give before you move out? And is there a fee if you leave early?",
+    "v": {
+     "type": "list",
+     "title": "The task",
+     "items": [
+      "12-page lease renewal",
+      "How much notice to move out?",
+      "Any fee for leaving early?"
+     ]
+    }
+   },
+   {
+    "say": "First, the way most people ask. No document, just the question.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "How much notice do I need to give to leave my apartment?"
+      },
+      {
+       "who": "ai",
+       "text": "Typically, tenants need to give 30 days' written notice before moving out."
+      }
+     ]
+    }
+   },
+   {
+    "say": "Sounds reasonable. Sounds confident. But notice the word typically. It's describing an average lease, not yours. It has never seen your lease.",
+    "v": {
+     "type": "big",
+     "big": "“TYPICALLY”",
+     "sub": "= not your lease",
+     "bad": true
+    }
+   },
+   {
+    "say": "Now let's do it properly. Step one, trick one. Paste the lease into the chat. Step two, your saved prompt from trick seven is already in custom instructions, so it's working in the background.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Paste the lease (trick 1)",
+      "Saved prompt is already on (trick 7)",
+      "Ask the same question"
+     ]
+    }
+   },
+   {
+    "say": "Same question. Watch how different the answer is.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "Using only this lease: how much notice do I need, and is there an early exit fee?"
+      },
+      {
+       "who": "ai",
+       "text": "Section 14.2: “Tenant shall provide no less than sixty (60) days written notice.” Section 15.1: an early termination fee equal to one month's rent. Least sure: the text you pasted ends at page 10, so pages 11 and 12 may change this."
+      }
+     ]
+    }
+   },
+   {
+    "say": "Look at what happened. Sixty days, not thirty. If you'd trusted the first answer, you'd have given notice a month late, and that can cost you a month of rent.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "From memory",
+      "text": "30 days (typical)"
+     },
+     "good": {
+      "label": "From your lease",
+      "text": "60 days, Section 14.2"
+     }
+    }
+   },
+   {
+    "say": "And notice the last line. It told you what it's unsure about. That's trick four doing its job. It noticed the document was cut off.",
+    "v": {
+     "type": "check",
+     "big": "TRICK 4 CAUGHT IT",
+     "sub": "pages 11–12 were missing"
+    }
+   },
+   {
+    "say": "This happens a lot. When you paste a long document, part of it can get cut off, or you copy only some pages. So paste the last two pages and ask again.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Paste pages 11–12",
+      "Ask: does anything here change the notice or the fee?"
+     ]
+    }
+   },
+   {
+    "say": "Now trick three. Take that quote, sixty days written notice, press control F in the lease, and search for sixty. There it is, section fourteen point two. Confirmed in ten seconds.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Ctrl+F / Cmd+F",
+      "Search “sixty”",
+      "Found: Section 14.2 ✓"
+     ]
+    }
+   },
+   {
+    "say": "Last step, trick six. Open a fresh chat, paste the lease again, ask again. Same sixty days, same section, same fee. When two answers match the document, you can act.",
+    "v": {
+     "type": "check",
+     "big": "SAME ANSWER TWICE",
+     "sub": "now you can act on it"
+    }
+   },
+   {
+    "say": "That whole check took about two minutes. Two minutes that could save you a month's rent. That's the real point of this video.",
+    "v": {
+     "type": "big",
+     "big": "2 MINUTES",
+     "sub": "vs one month's rent"
+    }
+   },
+   {
+    "say": "Now, three mistakes I see people make even after they learn these tricks. Avoid these and you're ahead of almost everyone.",
+    "v": {
+     "type": "big",
+     "big": "3 MISTAKES",
+     "sub": "even careful people make"
+    }
+   },
+   {
+    "say": "Mistake one: asking a leading question. If you ask why is this true, the AI tends to agree with you and explain why. Ask is this true, and what's the evidence against it?",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Leading",
+      "text": "Why is this diet the healthiest?"
+     },
+     "good": {
+      "label": "Neutral",
+      "text": "Is this diet healthy? What's the evidence for and against?"
+     }
+    }
+   },
+   {
+    "say": "Chatbots are trained to be agreeable. A leading question invites them to build a case for whatever you already believe, even when it's wrong.",
+    "v": {
+     "type": "big",
+     "big": "IT AGREES",
+     "sub": "with whatever you assume",
+     "bad": true
+    }
+   },
+   {
+    "say": "Mistake two: believing it when it says it checked. An AI can write I've verified this, or according to recent sources, without having searched anything at all.",
+    "v": {
+     "type": "quote",
+     "text": "“I've verified this.” → Where's the link?"
+    }
+   },
+   {
+    "say": "The rule is simple. No link, no check. If there's no source you can open, treat the sentence as a guess.",
+    "v": {
+     "type": "check",
+     "big": "NO LINK = NO CHECK",
+     "sub": "treat it as a guess"
+    }
+   },
+   {
+    "say": "Mistake three: trusting a summary of something huge. Ask for a summary of a long report and the AI may skip whole sections, and the summary won't tell you what it skipped.",
+    "v": {
+     "type": "list",
+     "title": "Long documents",
+     "items": [
+      "It may skip sections",
+      "The summary won't say so",
+      "Ask: which sections did you use?"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "So ask it which sections it used, or split the document into parts and ask about each part. Smaller pieces, fewer gaps.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Ask which sections it used",
+      "Or split into parts",
+      "Ask about each part"
+     ]
     }
    },
    {
