@@ -26,3 +26,6 @@ Liked: anime (clean modern), paper cut-out, whiteboard drawing.
 - AI Nobody Told You: every video (Shorts, long, tutorials) opens with a ~10-second modern-anime hook (AI-generated), the rest in whiteboard drawing.
 - Money Leaks: paper cut-out.
 - Generated clips need a paid source (plan: WaveSpeed pay-as-you-go, owner to top up).
+- Budget rule: $10 must cover at least 20 videos (max $0.50 per video on average).
+  Shorts hook = one 5 s clip ($0.21). Long video / tutorial hook = one 5 s clip ($0.21), 10 s ($0.42) only if needed.
+  Never order a clip twice without the owner's OK; check every clip (faces, hands, text) before use.
