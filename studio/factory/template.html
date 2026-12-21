@@ -256,7 +256,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:#000}
 .fc-sticker #cap .on{background:var(--acc);color:var(--onacc)}
 .fc-label #cap span{color:var(--fg)}.fc-label #cap .on{background:var(--ink);color:var(--card);padding:0 12px;border-radius:30px}
 .fc-outline #cap{color:var(--fg);-webkit-text-stroke:10px var(--card);paint-order:stroke fill}.fc-outline #cap .on{color:var(--acc)}
-</style></head><body><div id="stage"><div id="bg"></div><div id="grid"></div><div id="coins"></div><div id="bar"></div><div id="head"></div><div id="scenes"></div><div id="cap"></div><svg id="pen" viewBox="0 0 46 230"><rect x="6" y="40" width="34" height="150" rx="8" fill="#333"/><rect x="6" y="40" width="34" height="40" rx="8" fill="var(--acc)"/><path d="M10 190 L36 190 L28 222 L18 222 Z" fill="#555"/><rect x="18" y="218" width="10" height="12" rx="3" fill="var(--ink)"/></svg></div>
+.ill{display:flex;gap:46px;justify-content:center;align-items:center;margin-bottom:22px}
+.ill svg{width:var(--ill);height:var(--ill);fill:none;stroke:var(--ink);stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;filter:url(#rough);overflow:visible}
+.ill svg:nth-child(2){stroke:var(--acc)}
+.ill.sm svg{width:calc(var(--ill) * .58);height:calc(var(--ill) * .58)}
+#hand{position:absolute;left:0;top:0;font-family:'Noto Color Emoji';font-size:290px;line-height:1;z-index:6;opacity:0;pointer-events:none}
+.hand #pen{display:none!important}
+</style></head><body><div id="stage"><div id="bg"></div><div id="grid"></div><div id="coins"></div><div id="bar"></div><div id="head"></div><div id="scenes"></div><div id="cap"></div><div id="hand">✍🏻</div><svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="0.55"/></filter></svg><svg id="pen" viewBox="0 0 46 230"><rect x="6" y="40" width="34" height="150" rx="8" fill="#333"/><rect x="6" y="40" width="34" height="40" rx="8" fill="var(--acc)"/><path d="M10 190 L36 190 L28 222 L18 222 Z" fill="#555"/><rect x="18" y="218" width="10" height="12" rx="3" fill="var(--ink)"/></svg></div>
 <script>
 let S, W, H, V, SC = [], CAPS = [], DUR, LK;
 const LOOKS = {
@@ -280,7 +286,7 @@ function md(s) { return s.replace(/\*(.+?)\*/g, '<span class="acc">$1</span>'); 
 function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
 function setup(spec) {
-  S = spec; W = spec.w; H = spec.h; V = spec.video; DUR = spec.dur;
+  ICONS = spec.icons || {}; S = spec; W = spec.w; H = spec.h; V = spec.video; DUR = spec.dur;
   const st = document.getElementById('stage');
   let lname, mix = V.look && typeof V.look === 'object' ? V.look : null;
   if (mix && mix.fam && mix.fam !== 'mix') {
@@ -304,7 +310,8 @@ function setup(spec) {
   r.setProperty('--fs-hook', (vert ? 170 : 175) + 'px'); r.setProperty('--fs-big', (vert ? 150 : 165) + 'px');
   r.setProperty('--fs-sub', (vert ? 52 : 54) + 'px'); r.setProperty('--fs-chip', (vert ? 64 : 62) + 'px');
   r.setProperty('--fs-math', (vert ? 110 : 130) + 'px'); r.setProperty('--fs-cap', (vert ? 74 : 66) + 'px');
-  r.setProperty('--card-w', (vert ? 960 : 1200) + 'px');
+  r.setProperty('--card-w', (vert ? 960 : 1200) + 'px'); r.setProperty('--ill', (vert ? 330 : 250) + 'px');
+  if (spec.scenes.some(x => x.v.draw && x.v.draw.length)) st.classList.add('hand');
   const head = document.getElementById('head');
   head.style.top = (vert ? (LK.head === 'bottom' ? H - 190 : 120) : (LK.head === 'bottom' ? H - 110 : 40)) + 'px';
   const bar = document.getElementById('bar'); if (LK.bar === 'bottom') { bar.style.top = 'auto'; bar.style.bottom = '0'; } if (LK.bar === 'none') bar.style.display = 'none';
@@ -319,7 +326,7 @@ function setup(spec) {
   const top = vert ? LK.top * H : 0.13 * H, bot = vert ? LK.bot * H : 0.78 * H;
   spec.scenes.forEach((sc, i) => {
     const el = document.createElement('div'); el.className = 'scene'; el.style.top = top + 'px'; el.style.height = (bot - top) + 'px';
-    el.innerHTML = build(sc.v); box.appendChild(el); SC.push({ el, t0: sc.t0, t1: sc.t1, v: sc.v });
+    el.innerHTML = ill(sc.v) + build(sc.v); box.appendChild(el); SC.push({ el, t0: sc.t0, t1: sc.t1, v: sc.v });
   });
   document.getElementById('cap').style.top = (vert ? LK.cap * H : 0.83 * H) + 'px';
   // caption chunks
@@ -358,7 +365,26 @@ function build(v) {
   return '';
 }
 
-function kids(el) { return Array.from(el.children); }
+let ICONS = {}, HANDPT = null;
+const SMALL = ['list', 'chat', 'compare', 'tokens', 'quiz', 'toggle', 'steps', 'path', 'math'];
+function ill(v) {
+  if (LK.fam !== 'wb' || !v.draw || !v.draw.length) return '';
+  return `<div class="ill${SMALL.includes(v.type) ? ' sm' : ''}">${v.draw.filter(n => ICONS[n]).slice(0, 2).map(n => `<svg viewBox="0 0 24 24">${ICONS[n]}</svg>`).join('')}</div>`;
+}
+function kids(el) { return Array.from(el.children).filter(e => !e.classList.contains('ill')); }
+function drawIll(s, lt, d) {  // strokes appear in order; the hand follows the tip
+  const box = s.el.querySelector('.ill'); if (!box) return;
+  if (!s.strokes) { s.strokes = []; box.querySelectorAll('path,line,circle,rect,polyline,polygon,ellipse').forEach(e => {
+      const len = e.getTotalLength() || 1; e.style.strokeDasharray = len + ' ' + (len + 1); s.strokes.push({ e, len }); });
+    s.L = s.strokes.reduce((a, x) => a + x.len, 0); }
+  const dur = Math.min(2.2, Math.max(0.9, d * 0.55)), done = s.L * clamp(lt / dur);
+  let acc = 0;
+  for (const k of s.strokes) { const here = clamp(done - acc, 0, k.len); k.e.style.strokeDashoffset = k.len - here;
+    if (here > 0 && here < k.len && !HANDPT) { const pt = k.e.getPointAtLength(here), m = k.e.getScreenCTM();
+      HANDPT = { x: pt.x * m.a + pt.y * m.c + m.e, y: pt.x * m.b + pt.y * m.d + m.f }; }
+    acc += k.len; }
+  return dur;
+}
 let PEN = null;
 function pop(e, p, from = 0.4) {
   const q = clamp(p), a = LK.anim;
@@ -380,7 +406,7 @@ function pop(e, p, from = 0.4) {
   const s = from + (1 - from) * eob(q); e.style.transform = `scale(${p <= 0 ? 0 : s})`; e.style.opacity = clamp(p * 3); }
 
 function draw(t) {
-  PEN = null;
+  PEN = null; HANDPT = null;
   document.getElementById('bar').style.width = (100 * clamp(t / DUR)) + '%';
   document.getElementById('grid').style.transform = `translate(${(t * 20) % 120}px,${(t * 30) % 120}px)`;
   document.querySelectorAll('.coinp').forEach(d => { const y = ((+d.dataset.y - t * d.dataset.sp) % H + H) % H;
@@ -389,7 +415,8 @@ function draw(t) {
     const vis = t >= s.t0 - 0.05 && t < s.t1 + 0.12;
     const fade = clamp((t - s.t0 + 0.05) / 0.12) * clamp((s.t1 + 0.12 - t) / 0.12);
     s.el.style.opacity = vis ? fade : 0; if (!vis) return;
-    const lt = t - s.t0, d = Math.max(0.6, s.t1 - s.t0), ty = s.v.type, ks = kids(s.el);
+    let lt = t - s.t0, d = Math.max(0.6, s.t1 - s.t0); const ty = s.v.type, ks = kids(s.el);
+    const idur = drawIll(s, lt, d); if (idur) { const sh = Math.min(idur * 0.6, d * 0.35); lt -= sh; d -= sh; }
     s.el.style.transform = `scale(${1 + 0.03 * clamp(lt / d)})`;
     if (ty === 'hook') ks.forEach((e, i) => pop(e, (lt - i * 0.22) / 0.3));
     else if (ty === 'big' || ty === 'cta' || ty === 'check') {
@@ -441,6 +468,13 @@ function draw(t) {
       pen.style.left = (x - sr.left - 23) + 'px'; pen.style.top = (y - sr.top - 228) + 'px'; pen.style.transform = 'rotate(24deg)'; pen.style.opacity = 1; }
     else pen.style.opacity = 0;
   }
+  const hand = document.getElementById('hand'), st0 = document.getElementById('stage');
+  if (st0.classList.contains('hand')) { let hp = HANDPT;
+    if (!hp && PEN) { const r = PEN.e.getBoundingClientRect();
+      hp = PEN.a === 'draw' ? { x: r.left + r.width * PEN.q, y: r.top + r.height * (0.6 + 0.2 * Math.sin(t * 14)) } : { x: r.left + r.width * (0.5 + 0.4 * Math.sin(t * 9)), y: r.top + r.height * PEN.q }; }
+    if (hp) { const sr = st0.getBoundingClientRect(), k = 290 / 200;
+      hand.style.left = (hp.x - sr.left - 40 * k) + 'px'; hand.style.top = (hp.y - sr.top - 188 * k) + 'px'; hand.style.opacity = 1; }
+    else hand.style.opacity = 0; }
   if (LK.fam === 'paper') { const f = Math.floor(t * 6);
     SC.forEach((s, j) => { if (s.el.style.opacity > 0) kids(s.el).forEach((e, i) => { e.style.transform += ` rotate(${Math.sin(f * 1.7 + i * 2.3 + j) * 0.6}deg)`; }); }); }
   // captions

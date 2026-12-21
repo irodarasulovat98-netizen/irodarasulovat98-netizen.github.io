@@ -11,6 +11,10 @@ const FPS = 30;
 const videos = JSON.parse(fs.readFileSync(path.join(__dirname, 'videos.json'), 'utf8'));
 const video = videos.find(v => v.id === id);
 if (!video) throw new Error('unknown video ' + id);
+const icons = {};  // line drawings for whiteboard scenes (Lucide, ISC licence)
+video.scenes.forEach(s => (s.v.draw || []).forEach(n => { const f = '/home/user/irodarasulovat98-netizen.github.io/studio/factory/icons/' + n + '.svg';
+  if (fs.existsSync(f)) icons[n] = fs.readFileSync(f, 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, ''); }));
+
 const wav = path.join(audioDir, id + '.wav');
 const words = JSON.parse(fs.readFileSync(path.join(audioDir, id + '.words.json'), 'utf8')).words;
 const adur = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav]).toString());
@@ -33,7 +37,7 @@ scenes.forEach((s, i) => { s.t1 = i < scenes.length - 1 ? scenes[i + 1].t0 : dur
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + path.join(__dirname, 'template.html'));
-  await p.evaluate(spec => setup(spec), { w: W, h: H, video, scenes, words, dur });
+  await p.evaluate(spec => setup(spec), { w: W, h: H, video, scenes, words, dur, icons });
   await p.evaluate(() => fit());
   await p.waitForTimeout(400);
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
