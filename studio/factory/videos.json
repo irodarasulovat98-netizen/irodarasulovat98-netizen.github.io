@@ -2369,5 +2369,1131 @@
    "fam": "wb",
    "bfont": "PatrickHand"
   }
+ },
+ {
+  "id": "arch_notebooklm_podcast",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "You can turn your boring notes into a podcast for free.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "YOUR NOTES",
+      "→ A *PODCAST*",
+      "FREE"
+     ]
+    }
+   },
+   {
+    "say": "Google's Notebook LM lets you upload your own sources. A PDF notes a website or a video.",
+    "v": {
+     "type": "list",
+     "title": "NotebookLM sources",
+     "items": [
+      "PDF",
+      "Notes",
+      "Website",
+      "Video"
+     ]
+    }
+   },
+   {
+    "say": "It answers from your sources, not from the whole internet so it's easier to check.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Whole internet",
+      "text": "Hard to check"
+     },
+     "good": {
+      "label": "Your sources",
+      "text": "Easy to check"
+     }
+    }
+   },
+   {
+    "say": "Tap Audio Overview and two AI hosts talk through your material.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Upload sources",
+      "Audio Overview",
+      "2 AI hosts talk"
+     ]
+    }
+   },
+   {
+    "say": "Only in English, nope. Google said in April 2025 it works in more than 50 languages. Pick yours under Output Language.",
+    "v": {
+     "type": "big",
+     "big": "50+ LANGUAGES",
+     "sub": "Google, April 2025 · Output Language"
+    }
+   },
+   {
+    "say": "Perfect for studying on the bus. Send this to a friend with an exam coming up.",
+    "v": {
+     "type": "cta",
+     "big": "SEND TO A FRIEND",
+     "sub": "with an exam coming up"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fbfbf8",
+    "ink": "#1a1a1a",
+    "acc": "#d62828",
+    "pat": "rgba(0,0,0,.06)",
+    "patop": "1",
+    "name": "classic"
+   },
+   "font": "ShantellSans",
+   "bgp": "grid",
+   "cap": "tape",
+   "anim": "draw",
+   "lay": "D",
+   "fam": "wb",
+   "bfont": "ShantellSans"
+  }
+ },
+ {
+  "id": "arch_ai_reviewers",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_ai-reviewers-can-read-your-chats-for-up-to.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Real people can read some of your AI chats, and deleting them may not delete everything.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "REAL PEOPLE",
+      "READ SOME",
+      "AI *CHATS*"
+     ]
+    }
+   },
+   {
+    "say": "Google's Gemini Privacy Hub says human reviewers read some conversations to improve the service.",
+    "v": {
+     "type": "quote",
+     "text": "Human reviewers read some conversations to improve the service. (Gemini Privacy Hub)"
+    }
+   },
+   {
+    "say": "Before review, they're disconnected from your account.",
+    "v": {
+     "type": "check",
+     "big": "DISCONNECTED",
+     "sub": "from your account first"
+    }
+   },
+   {
+    "say": "But chats that were already reviewed aren't deleted when you delete your activity. They can be kept for up to three years.",
+    "v": {
+     "type": "big",
+     "big": "UP TO 3 YEARS",
+     "sub": "reviewed chats stay after you delete",
+     "bad": true
+    }
+   },
+   {
+    "say": "Google's own advice, don't type anything you wouldn't want a reviewer to see, follow for more.",
+    "v": {
+     "type": "cta",
+     "big": "DON'T TYPE IT",
+     "sub": "if a reviewer shouldn't see it"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#ffffff",
+    "ink": "#0b1f44",
+    "acc": "#e11d48",
+    "pat": "rgba(0,0,0,.05)",
+    "patop": "1",
+    "name": "ink"
+   },
+   "font": "PatrickHand",
+   "bgp": "plain",
+   "cap": "box",
+   "anim": "drop",
+   "lay": "A",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
+ },
+ {
+  "id": "arch_chatgpt_tasks",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Chat GPT can message you first on a schedule.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "CHATGPT",
+      "MESSAGES *YOU*",
+      "FIRST"
+     ]
+    }
+   },
+   {
+    "say": "Just ask every morning at 8. Give me three headlines about my industry. It runs at that time and sends you the result.",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "Every morning at 8, give me three headlines about my industry."
+      },
+      {
+       "who": "ai",
+       "text": "Done. I'll send them every day at 8:00."
+      }
+     ]
+    }
+   },
+   {
+    "say": "One time or every day, week or month.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Once",
+      "Daily",
+      "Weekly",
+      "Monthly"
+     ]
+    }
+   },
+   {
+    "say": "Unlimited? Nope. Open Eye lists three active tasks on free and go, five on plus, 15 on pro.",
+    "v": {
+     "type": "list",
+     "title": "Active tasks (OpenAI)",
+     "items": [
+      "Free & Go: 3",
+      "Plus: 5",
+      "Pro: 15"
+     ]
+    }
+   },
+   {
+    "say": "Good ideas. A weekly meal plan, a daily new word, or a Sunday budget reminder.",
+    "v": {
+     "type": "list",
+     "title": "Ideas",
+     "items": [
+      "Weekly meal plan",
+      "Daily new word",
+      "Sunday budget reminder"
+     ]
+    }
+   },
+   {
+    "say": "And no task runs more than once per hour. Manage them on the scheduled page.",
+    "v": {
+     "type": "big",
+     "big": "MAX 1× / HOUR",
+     "sub": "manage on the Scheduled page"
+    }
+   },
+   {
+    "say": "Follow for more chat GPT features nobody told you about.",
+    "v": {
+     "type": "cta",
+     "big": "FOLLOW",
+     "sub": "for features nobody told you about"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fcfcff",
+    "ink": "#222",
+    "acc": "#7c3aed",
+    "pat": "rgba(80,0,160,.07)",
+    "patop": "1",
+    "name": "grape"
+   },
+   "font": "ShantellSans",
+   "bgp": "grid",
+   "cap": "ink",
+   "anim": "sketch",
+   "lay": "B",
+   "fam": "wb",
+   "bfont": "ShantellSans"
+  }
+ },
+ {
+  "id": "arch_chatgpt_branch",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Chat GPT can split a chat in two, and most people never press this button.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "SPLIT A CHAT",
+      "IN *TWO*"
+     ]
+    }
+   },
+   {
+    "say": "Go to any message, open the three-dot menu, and choose Branch in New Chat.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Any message",
+      "⋯ menu",
+      "Branch in new chat"
+     ]
+    }
+   },
+   {
+    "say": "It copies everything up to that message into a brand new chat.",
+    "v": {
+     "type": "big",
+     "big": "COPY UP TO HERE",
+     "sub": "into a brand-new chat"
+    }
+   },
+   {
+    "say": "Does it mess up your original chat? Nope. It stays exactly as it was.",
+    "v": {
+     "type": "check",
+     "big": "ORIGINAL SAFE",
+     "sub": "stays exactly as it was"
+    }
+   },
+   {
+    "say": "It's like a save point in a game. You can always come back and try another path.",
+    "v": {
+     "type": "big",
+     "big": "SAVE POINT",
+     "sub": "come back, try another path"
+    }
+   },
+   {
+    "say": "Try two versions of an email or two trip plans, side by side. Send this to a friend who starts a new chat every time.",
+    "v": {
+     "type": "cta",
+     "big": "SEND THIS",
+     "sub": "to a friend who starts over every time"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#f3f6f9",
+    "ink": "#123b2b",
+    "acc": "#1f6feb",
+    "pat": "rgba(0,40,80,.07)",
+    "patop": "1",
+    "name": "cool"
+   },
+   "font": "PermanentMarker",
+   "bgp": "dots",
+   "cap": "box",
+   "anim": "draw",
+   "lay": "A",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
+ },
+ {
+  "id": "arch_temporary_chat",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Chat GPT has a private mode, but it has a timer.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "PRIVATE MODE",
+      "HAS A *TIMER*"
+     ]
+    }
+   },
+   {
+    "say": "It's called temporary chat. No history, no memories, no training.",
+    "v": {
+     "type": "list",
+     "title": "Temporary Chat",
+     "items": [
+      "No history",
+      "No memories",
+      "No training"
+     ]
+    }
+   },
+   {
+    "say": "But OpenAI says those chats can still be kept for up to 30 days, for safety.",
+    "v": {
+     "type": "big",
+     "big": "30 DAYS",
+     "sub": "still kept, for safety (OpenAI)",
+     "bad": true
+    }
+   },
+   {
+    "say": "Start one by opening a new chat, and turning on temporary chat at the top.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "New chat",
+      "Top of screen",
+      "Temporary chat: ON"
+     ]
+    }
+   },
+   {
+    "say": "Great for quick private question, not a shredder, follow for more.",
+    "v": {
+     "type": "cta",
+     "big": "NOT A SHREDDER",
+     "sub": "great for quick private questions"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fafaf0",
+    "ink": "#2d2a1f",
+    "acc": "#ca8a04",
+    "pat": "rgba(60,60,0,.07)",
+    "patop": "1",
+    "name": "olive"
+   },
+   "font": "Kalam",
+   "bgp": "plain",
+   "cap": "ink",
+   "anim": "sketch",
+   "lay": "D",
+   "fam": "wb",
+   "bfont": "Kalam"
+  }
+ },
+ {
+  "id": "arch_copilot_switches",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_the-copilot-setting-that-changes-what-it-keeps.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Microsoft Copilot has two training switches, and most people only find one.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "COPILOT HAS",
+      "*TWO* SWITCHES"
+     ]
+    }
+   },
+   {
+    "say": "One for your text conversations, and one for your voice.",
+    "v": {
+     "type": "steps",
+     "items": [
+      "Text conversations",
+      "Voice"
+     ]
+    }
+   },
+   {
+    "say": "On copilot.com, profile your name then privacy. Turn off both.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "copilot.com",
+      "Profile → your name",
+      "Privacy → both OFF"
+     ]
+    }
+   },
+   {
+    "say": "Voice is the one people forget because it feels like talking, not typing.",
+    "v": {
+     "type": "big",
+     "big": "VOICE",
+     "sub": "the switch people forget",
+     "bad": true
+    }
+   },
+   {
+    "say": "It affects future conversations. Follow for more things AI apps don't tell you.",
+    "v": {
+     "type": "cta",
+     "big": "FOLLOW",
+     "sub": "for things AI apps don't tell you"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#ffffff",
+    "ink": "#0b1f44",
+    "acc": "#e11d48",
+    "pat": "rgba(0,0,0,.05)",
+    "patop": "1",
+    "name": "ink"
+   },
+   "font": "Caveat",
+   "bgp": "grid",
+   "cap": "tape",
+   "anim": "drop",
+   "lay": "C",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
+ },
+ {
+  "id": "arch_work_account",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Your Work AI account usually plays by different rules than your personal one.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "WORK AI",
+      "PLAYS BY",
+      "*OTHER RULES*"
+     ]
+    }
+   },
+   {
+    "say": "Microsoft says Copilot doesn't train on work or school accounts.",
+    "v": {
+     "type": "check",
+     "big": "MICROSOFT",
+     "sub": "no training on work/school accounts"
+    }
+   },
+   {
+    "say": "Google says Workspace Gemini chats aren't reviewed by humans or used for training without permission.",
+    "v": {
+     "type": "check",
+     "big": "GOOGLE",
+     "sub": "Workspace: no human review or training without permission"
+    }
+   },
+   {
+    "say": "And Anthropic doesn't train on its business products by default.",
+    "v": {
+     "type": "check",
+     "big": "ANTHROPIC",
+     "sub": "business products: no training by default"
+    }
+   },
+   {
+    "say": "But your employer may have its own rules, so check those too. Follow for more.",
+    "v": {
+     "type": "cta",
+     "big": "CHECK YOUR EMPLOYER",
+     "sub": "their rules apply too"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#f3f6f9",
+    "ink": "#123b2b",
+    "acc": "#1f6feb",
+    "pat": "rgba(0,40,80,.07)",
+    "patop": "1",
+    "name": "cool"
+   },
+   "font": "ShantellSans",
+   "bgp": "dots",
+   "cap": "box",
+   "anim": "sketch",
+   "lay": "B",
+   "fam": "wb",
+   "bfont": "ShantellSans"
+  }
+ },
+ {
+  "id": "arch_thumbs_up",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "That thumbs up button in your AI chat isn't just a like.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "👍 ISN'T",
+      "JUST A *LIKE*"
+     ]
+    }
+   },
+   {
+    "say": "When you rate an answer, you're often sending the whole conversation with it.",
+    "v": {
+     "type": "big",
+     "big": "WHOLE CHAT",
+     "sub": "often sent with your rating",
+     "bad": true
+    }
+   },
+   {
+    "say": "Google says even with history off, feedback you choose to send can be used.",
+    "v": {
+     "type": "quote",
+     "text": "Even with history off, feedback you choose to send can be used. (Google)"
+    }
+   },
+   {
+    "say": "And Anthropic says it keeps submitted feedback for five years.",
+    "v": {
+     "type": "big",
+     "big": "5 YEARS",
+     "sub": "Anthropic keeps submitted feedback",
+     "bad": true
+    }
+   },
+   {
+    "say": "So on anything private, think twice before you tap, follow for more.",
+    "v": {
+     "type": "cta",
+     "big": "THINK TWICE",
+     "sub": "before you tap on private chats"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fff8ec",
+    "ink": "#1d2b53",
+    "acc": "#f26b1d",
+    "pat": "rgba(120,80,0,.07)",
+    "patop": "1",
+    "name": "warm"
+   },
+   "font": "GochiHand",
+   "bgp": "lines",
+   "cap": "under",
+   "anim": "drop",
+   "lay": "C",
+   "fam": "wb",
+   "bfont": "GochiHand"
+  }
+ },
+ {
+  "id": "arch_chatgpt_memory",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_what-does-the-ai-actually-remember-about-you.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Try this right now. Ask chat GPT what do you remember about me?",
+    "v": {
+     "type": "chat",
+     "msgs": [
+      {
+       "who": "you",
+       "text": "What do you remember about me?"
+      }
+     ]
+    }
+   },
+   {
+    "say": "Many people are surprised by the answer. Jobs, plans, family details.",
+    "v": {
+     "type": "list",
+     "title": "What it may remember",
+     "items": [
+      "Your job",
+      "Your plans",
+      "Family details"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "Those memories are stored separately from your chats.",
+    "v": {
+     "type": "big",
+     "big": "SEPARATE",
+     "sub": "memories ≠ chat history"
+    }
+   },
+   {
+    "say": "To manage them, settings, personalization, then memory. Delete what you don't want kept.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Settings",
+      "Personalization",
+      "Memory → delete"
+     ]
+    }
+   },
+   {
+    "say": "Tell me in the comments what it remembered about you and follow for more.",
+    "v": {
+     "type": "cta",
+     "big": "COMMENT",
+     "sub": "what did it remember about you?"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fafaf0",
+    "ink": "#2d2a1f",
+    "acc": "#ca8a04",
+    "pat": "rgba(60,60,0,.07)",
+    "patop": "1",
+    "name": "olive"
+   },
+   "font": "PatrickHand",
+   "bgp": "grid",
+   "cap": "box",
+   "anim": "sketch",
+   "lay": "A",
+   "fam": "wb",
+   "bfont": "PatrickHand"
+  }
+ },
+ {
+  "id": "arch_chatgpt_training",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_your-chatgpt-chats-may-train-the-model-by-default.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Chat GPT can train on your chats by default, and most people never check.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "YOUR CHATS",
+      "TRAIN *CHATGPT*"
+     ]
+    }
+   },
+   {
+    "say": "On personal free, plus, and pro accounts, improve the model for everyone is switched on.",
+    "v": {
+     "type": "list",
+     "title": "“Improve the model” is ON",
+     "items": [
+      "Free",
+      "Plus",
+      "Pro"
+     ],
+     "bad": true
+    }
+   },
+   {
+    "say": "To turn it off, profile settings, data controls, and switch it off.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Profile → Settings",
+      "Data controls",
+      "Improve the model: OFF"
+     ]
+    }
+   },
+   {
+    "say": "Do you lose your chat history? Nope. It just stops being used for training.",
+    "v": {
+     "type": "check",
+     "big": "HISTORY STAYS",
+     "sub": "only training stops"
+    }
+   },
+   {
+    "say": "30 seconds. Send this to a friend who uses Chat GPT every day.",
+    "v": {
+     "type": "cta",
+     "big": "30 SECONDS",
+     "sub": "send this to a daily ChatGPT user"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fbfbf8",
+    "ink": "#1a1a1a",
+    "acc": "#d62828",
+    "pat": "rgba(0,0,0,.06)",
+    "patop": "1",
+    "name": "classic"
+   },
+   "font": "GochiHand",
+   "bgp": "lines",
+   "cap": "under",
+   "anim": "draw",
+   "lay": "B",
+   "fam": "wb",
+   "bfont": "GochiHand"
+  }
+ },
+ {
+  "id": "arch_ml_minimum_payments",
+  "channel": "ml",
+  "format": "short",
+  "source": "archive 2026-12-01_ml_short_minimum-payments-on-5-000-15-years-to-pay.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "$5,000 on a credit card. You pay only the minimum. How long until you're free?",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "$5,000",
+      "MINIMUM",
+      "*PAYMENTS*"
+     ]
+    }
+   },
+   {
+    "say": "More than 15 years. And about $7,600 in interest. More than you borrowed.",
+    "v": {
+     "type": "big",
+     "big": "15+ YEARS",
+     "sub": "≈ $7,600 interest · more than you borrowed",
+     "bad": true
+    }
+   },
+   {
+    "say": "Why? Because the minimum shrinks as you pay, so most of it goes to interest.",
+    "v": {
+     "type": "compare",
+     "bad": {
+      "label": "Minimum",
+      "text": "Shrinks as you pay"
+     },
+     "good": {
+      "label": "Fixed payment",
+      "text": "Debt gone much faster"
+     }
+    }
+   },
+   {
+    "say": "The full breakdown is on our channel. If you can't save yet, subscribe and hit like. The advice you need is still ahead.",
+    "v": {
+     "type": "cta",
+     "big": "SUBSCRIBE",
+     "sub": "full breakdown on the channel"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#fdf6e3",
+    "cardfg": "#2b1a0b",
+    "board": "#c8a26b",
+    "fg": "#2b1a0b",
+    "ink": "#2b1a0b",
+    "acc": "#d62828",
+    "pat": "rgba(80,50,10,.18)",
+    "patop": "1",
+    "name": "kraft"
+   },
+   "font": "BowlbyOne",
+   "bgp": "plain",
+   "cap": "label",
+   "anim": "flip",
+   "lay": "C",
+   "fam": "paper",
+   "bfont": "Fredoka"
+  }
+ },
+ {
+  "id": "arch_shared_links",
+  "channel": "ai",
+  "format": "short",
+  "source": "archive 2026-12-01_ai_short_your-old-chatgpt-shared-links-may-still.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Shared a chat GPT chat months ago. That link may still work today.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "OLD SHARED",
+      "LINKS STILL",
+      "*WORK*"
+     ]
+    }
+   },
+   {
+    "say": "It keeps working until you delete it, and most people never do.",
+    "v": {
+     "type": "big",
+     "big": "UNTIL YOU DELETE IT",
+     "sub": "most people never do",
+     "bad": true
+    }
+   },
+   {
+    "say": "Open settings, then data controls and next to shared links, tap manage.",
+    "v": {
+     "type": "path",
+     "steps": [
+      "Settings",
+      "Data controls",
+      "Shared links → Manage"
+     ]
+    }
+   },
+   {
+    "say": "You'll see every chat you ever shared, even the ones you forgot about. Delete them one by one or all at once. Your original chats stay.",
+    "v": {
+     "type": "list",
+     "title": "Shared links",
+     "items": [
+      "See every shared chat",
+      "Delete one or all",
+      "Originals stay"
+     ]
+    }
+   },
+   {
+    "say": "Does that remove copies people already saved? Nope. Open or I says they may still have them.",
+    "v": {
+     "type": "big",
+     "big": "SAVED COPIES STAY",
+     "sub": "OpenAI: people may still have them",
+     "bad": true
+    }
+   },
+   {
+    "say": "So read a chat once more before you share it. Send this to a friend who shares everything.",
+    "v": {
+     "type": "cta",
+     "big": "READ BEFORE SHARING",
+     "sub": "send to a friend who shares everything"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#ffffff",
+    "cardfg": "#111",
+    "board": "#fbf6ef",
+    "ink": "#4a2c17",
+    "acc": "#0f8b8d",
+    "pat": "rgba(74,44,23,.07)",
+    "patop": "1",
+    "name": "cocoa"
+   },
+   "font": "Kalam",
+   "bgp": "smudge",
+   "cap": "tape",
+   "anim": "sketch",
+   "lay": "C",
+   "fam": "wb",
+   "bfont": "Kalam"
+  }
+ },
+ {
+  "id": "arch_ml_statement_box",
+  "channel": "ml",
+  "format": "short",
+  "source": "archive 2026-12-01_ml_short_the-box-on-your-credit-card-statement-nobody-reads.mp4 (re-rendered, original voice)",
+  "scenes": [
+   {
+    "say": "Your credit card statement has a box most people never read.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "THE BOX",
+      "NOBODY",
+      "*READS*"
+     ]
+    }
+   },
+   {
+    "say": "Since 2009, U.S. statements must show a minimum payment warning.",
+    "v": {
+     "type": "big",
+     "big": "SINCE 2009",
+     "sub": "U.S. statements: minimum payment warning"
+    }
+   },
+   {
+    "say": "It tells you how long it takes to pay off with only minimums and how much it costs in total.",
+    "v": {
+     "type": "list",
+     "title": "Minimum payment warning",
+     "items": [
+      "How long with minimums",
+      "Total cost"
+     ]
+    }
+   },
+   {
+    "say": "Next to it, you'll often see a monthly amount that clears it in about three years.",
+    "v": {
+     "type": "big",
+     "big": "≈ 3 YEARS",
+     "sub": "the monthly amount that clears it"
+    }
+   },
+   {
+    "say": "Open your statement tonight and find that box. 30 seconds.",
+    "v": {
+     "type": "check",
+     "big": "FIND THE BOX",
+     "sub": "tonight · 30 seconds"
+    }
+   },
+   {
+    "say": "If you can't save yet, subscribe and hit like. The advice you need is still ahead. you",
+    "v": {
+     "type": "cta",
+     "big": "SUBSCRIBE",
+     "sub": "the advice you need is still ahead"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#fff4ea",
+    "cardfg": "#3a0d06",
+    "board": "#ff8f70",
+    "fg": "#3a0d06",
+    "ink": "#3a0d06",
+    "acc": "#1d3557",
+    "pat": "rgba(255,255,255,.18)",
+    "patop": "1",
+    "name": "coral"
+   },
+   "font": "RubikMonoOne",
+   "bgp": "corrugated",
+   "cap": "tape",
+   "anim": "slide",
+   "lay": "A",
+   "fam": "paper",
+   "bfont": "Fredoka"
+  }
  }
 ]
