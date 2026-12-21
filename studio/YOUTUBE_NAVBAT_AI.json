@@ -24,11 +24,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/long/ai/tut_ai02_stop_ai_making_things_up_v2.mp4",
       "thumbnail_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/thumbnails/tut_ai02_stop_ai_making_things_up_v2.png",
       "source": "factory tut_ai02_stop_ai_making_things_up (whiteboard look + anime hook)",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-24T06:00:00+05:00",
       "category_id": "27",
-      "rerender_id": "tut_ai02_stop_ai_making_things_up",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "tut_ai02_stop_ai_making_things_up"
     },
     {
       "channel": "ai",
@@ -279,12 +278,11 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_notebooklm_podcast.mp4",
       "source": "archive 2026-11-30_ai_short_turn-your-notes-into-a-podcast-with-this.mp4",
       "publish_at": "2027-01-01T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "last_error": "init error 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}",
       "old_title": "Turn Your Notes Into a Podcast With This Free Google Tool #Shorts",
-      "rerender_id": "arch_notebooklm_podcast",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_notebooklm_podcast"
     },
     {
       "channel": "ai",
@@ -305,11 +303,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_chatgpt_tasks.mp4",
       "source": "archive 2026-12-01_ai_short_chatgpt-can-message-you-first-scheduled.mp4",
       "publish_at": "2027-01-02T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "ChatGPT Can Message You First (Scheduled Tasks) #Shorts",
-      "rerender_id": "arch_chatgpt_tasks",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_chatgpt_tasks"
     },
     {
       "channel": "ai",
@@ -318,11 +315,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_chatgpt_branch.mp4",
       "source": "archive 2026-12-01_ai_short_chatgpt-can-split-a-chat-in-two-branch-in.mp4",
       "publish_at": "2027-01-03T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "ChatGPT Can Split a Chat in Two (Branch in New Chat) #Shorts",
-      "rerender_id": "arch_chatgpt_branch",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_chatgpt_branch"
     },
     {
       "channel": "ai",
@@ -331,11 +327,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_temporary_chat.mp4",
       "source": "archive 2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
       "publish_at": "2027-01-04T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "'Temporary' AI chats are still stored for 30 days #Shorts",
-      "rerender_id": "arch_temporary_chat",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_temporary_chat"
     },
     {
       "channel": "ai",
@@ -356,11 +351,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_work_account.mp4",
       "source": "archive 2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
       "publish_at": "2027-01-05T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "Use a separate account for work AI #Shorts",
-      "rerender_id": "arch_work_account",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_work_account"
     },
     {
       "channel": "ai",
@@ -369,11 +363,10 @@
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_thumbs_up.mp4",
       "source": "archive 2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
       "publish_at": "2027-01-06T06:00:00+05:00",
-      "status": "hold_rerender",
+      "status": "todo",
       "kind": "short",
       "old_title": "What a thumbs-up on an AI reply really does #Shorts",
-      "rerender_id": "arch_thumbs_up",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "arch_thumbs_up"
     },
     {
       "channel": "ai",
@@ -425,10 +418,9 @@
       ],
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai09_dont_paste_this_v3.mp4",
       "source": "factory ai09_dont_paste_this",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-29T06:00:00+05:00",
-      "rerender_id": "ai09_dont_paste_this",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "ai09_dont_paste_this"
     },
     {
       "channel": "ai",
@@ -444,10 +436,9 @@
       ],
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai10_small_print_warning_v3.mp4",
       "source": "factory ai10_small_print_warning",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-30T06:00:00+05:00",
-      "rerender_id": "ai10_small_print_warning",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "ai10_small_print_warning"
     },
     {
       "channel": "ai",
@@ -463,10 +454,9 @@
       ],
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/ai11_fake_cases_fine_v3.mp4",
       "source": "factory ai11_fake_cases_fine",
-      "status": "hold_rerender",
+      "status": "todo",
       "publish_at": "2026-12-31T06:00:00+05:00",
-      "rerender_id": "ai11_fake_cases_fine",
-      "note": "adding hand-drawn pictures to whiteboard"
+      "rerender_id": "ai11_fake_cases_fine"
     }
   ]
 }

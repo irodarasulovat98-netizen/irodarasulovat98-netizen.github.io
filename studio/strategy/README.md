@@ -29,3 +29,8 @@ Liked: anime (clean modern), paper cut-out, whiteboard drawing.
 - Budget rule: $10 must cover at least 20 videos (max $0.50 per video on average).
   Shorts hook = one 5 s clip ($0.21). Long video / tutorial hook = one 5 s clip ($0.21), 10 s ($0.42) only if needed.
   Never order a clip twice without the owner's OK; check every clip (faces, hands, text) before use.
+
+## Next whiteboard upgrade (from the next new AI video)
+- Owner request: the hand must draw pictures that match what is being said (VideoScribe style), not only text.
+- Plan: each scene gets 1-2 line drawings (Lucide line icons, ISC licence) chosen to fit the narration; strokes are drawn on with a hand holding a marker following the line tip.
+- Videos already made stay as they are.
