@@ -1,5 +1,5 @@
 {
-  "rule": "Upload with vidIQ (free plan: 3 YouTube uploads/day, resets 08:00 UTC). Earliest publish_at first. Public at publish_at. Publish time for both channels: 06:00 Tashkent (= 20:00 New York, EST) — user's rule, 8 Dec.",
+  "rule": "Upload with direct YouTube Data API: python3 studio/factory/yt_queue.py ml studio/YOUTUBE_NAVBAT.json (token ~/.yt_token_ml.json, outside repo; project quota approved 22 Dec 2026, 100 uploads/day). vidIQ (3/day) is fallback only. Earliest publish_at first. Public at publish_at. Publish time for both channels: 06:00 Tashkent — user's rule, 8 Dec.",
   "channel_id": "UCwA4L2bUQaIId2K1fqfgeyA",
   "queue": [
     {
