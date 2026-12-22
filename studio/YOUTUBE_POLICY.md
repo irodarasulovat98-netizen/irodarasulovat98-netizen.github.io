@@ -1,0 +1,99 @@
+# YouTube siyosati — har bir video va har bir harakat uchun majburiy qoidalar
+
+Kanallar: **AI Nobody Told You** (@ainobodytoldyou1) va **Money Leaks** (@money_leaks-r7z).
+Bu fayl YouTube'ning rasmiy qoidalarining o'z so'zimiz bilan yozilgan qisqa mazmuni va ulardan kelib chiqqan
+ish qoidalarimiz. Rasmiy matnning o'zi ko'chirilmagan (u YouTube'ga tegishli). Qoidalar o'zgarishi mumkin, shuning uchun har oyda
+quyidagi rasmiy sahifalarni qayta tekshiring.
+
+Oxirgi tekshiruv: 2026-12-22.
+
+## Rasmiy manbalar
+
+| Mavzu | Havola |
+|---|---|
+| YouTube Partner Program (YPP) monetizatsiya qoidalari, shu jumladan "inauthentic content" | https://support.google.com/youtube/answer/1311392 |
+| AI (GenAI) ishlatilganini oshkor qilish | https://support.google.com/youtube/answer/14328491 |
+| "How this content was made" yorlig'i | https://support.google.com/youtube/answer/15447836 |
+| Community Guidelines (umumiy qoidalar) | https://www.youtube.com/howyoutubeworks/policies/community-guidelines/ |
+| Reklama uchun qulay kontent (advertiser-friendly) | https://support.google.com/youtube/answer/6162278 |
+| Spam, aldovchi amaliyotlar va firibgarlik | https://support.google.com/youtube/answer/2801973 |
+| Mualliflik huquqi | https://support.google.com/youtube/answer/2797466 |
+| Thumbnail qoidalari | https://support.google.com/youtube/answer/9229980 |
+| YouTube Privacy Policy (Google) | https://policies.google.com/privacy |
+| YouTube API Services siyosati (bizning API loyihamiz uchun) | https://developers.google.com/youtube/terms/developer-policies |
+
+## 1. Asosiy xavf: "inauthentic content" (2026-yil iyul yangilanishi)
+
+YouTube 2025-yil iyulda "repetitious content" qoidasini aniqlashtirdi, 2026-yil iyulda esa uning nomini **"inauthentic content"** deb o'zgartirdi.
+Monetizatsiyadan chiqariladigan 3 tur kontent:
+
+1. **Umumiy, takroriy yoki shablon asosidagi** videolar: AI, CGI yoki bir xil shablon bilan ommaviy chiqarilgan, bir-biriga deyarli o'xshash videolar.
+2. **Qoniqtirmaydigan yoki yoqimsiz** kontent: past sifatli, tomoshabinga qiymat bermaydigan videolar.
+3. **Sezgir mavzularda gapiradigan AI personajlar.** Bizga tegishli: moliya ham "sezgir" mavzu hisoblanadi.
+
+AI'dan foydalanishning **o'zi taqiqlanmagan**. G'oya, skript, thumbnail yoki montaj uchun AI ishlatish mumkin.
+Jazo esa **kam ijodiy hissa qo'shilgan, bir xil qolipdagi ommaviy ishlab chiqarish** uchun beriladi. YPP sharti alohida baholanmaydi:
+**butun kanal** ko'rib chiqiladi. Shuning uchun bitta takroriy seriya butun kanalning monetizatsiyasini olib qo'yishi mumkin.
+
+## 2. AI'ni oshkor qilish
+
+- Realistik ko'rinadigan AI kontent (haqiqiy odam, joy yoki voqeaga o'xshash) bo'lsa, yuklashda **"AI use"** belgilanadi.
+  `yt_api.py upload` buni `containsSyntheticMedia: true` bilan avtomatik qiladi. Uni **o'chirmang**.
+- Moliya mavzusi sezgir mavzu, shuning uchun ML videolarida yorliq yanada ko'zga ko'rinadigan bo'lishi mumkin. Bu normal holat.
+- Yorliqning o'zi tavsiyalarga ham, monetizatsiyaga ham ta'sir qilmaydi. Yashirish esa jarimaga olib keladi.
+- Haqiqiy odamning yuzi yoki ovozi **roziligisiz hech qachon** ishlatilmaydi.
+
+## 3. Har bir video uchun majburiy qoidalar (publish oldidan tekshiruv)
+
+Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
+
+### Original qiymat
+- [ ] Videoda **aniq, tekshirilgan ma'lumot** bor: raqamlar, qadamlar, misollar. Faqat umumiy gaplar emas.
+- [ ] Skript **shu video uchun yozilgan**. Avvalgi videoning so'zlari almashtirilgan nusxasi emas.
+- [ ] Ichida kamida bitta **o'ziga xos element** bor: hisob-kitob, qiyoslash, real ekran yozuvi, hikoya yoki xulosa.
+- [ ] Faktlar manbadan tekshirilgan. Moliyada "moliyaviy maslahat emas" degan eslatma bor, va'da yoki kafolat berilmaydi.
+
+### Takrorlanmaslik ("bir xil shablon" xavfi)
+- [ ] **Vizual uslub** oxirgi 5 ta videodan farq qiladi (`unique look` qoidasi, `factory/README.md`).
+- [ ] **Thumbnail kompozitsiyasi** oldingilaridan farq qiladi. Bir xil "chap yozuv + o'ng rasm" qolipi qatorasiga ishlatilmaydi.
+  Rang, joylashuv, shrift va obyekt har safar o'zgaradi.
+- [ ] Sarlavha formulasi ketma-ket 3 videoda takrorlanmaydi.
+- [ ] Bir video kanalga **ikki marta yuklanmaydi**. Takroriy yuklash "repetitive" signalidir.
+- [ ] Bir kunda shablon bo'yicha ko'p video chiqarilmaydi. Sifat soni ustidan ustun.
+
+### Inson hissasi
+- [ ] Skriptni egasi ko'rib chiqadi yoki tasdiqlaydi. Rasmlar gapga mos ravishda chiziladi.
+- [ ] Har bir AI klip tekshiriladi (yuz, qo'l, matn xatolari). Nuqsonli klip ishlatilmaydi.
+- [ ] Ovoz kanalning doimiy ovozi (Kokoro: ML = af_heart, AI = am_adam), lekin har bir videoga intonatsiya va mood alohida beriladi.
+
+### Reklamaga qulaylik va xavfsizlik
+- [ ] Haqoratli so'z, zo'ravonlik, shok rasm, chalg'ituvchi da'vo ("kafolatlangan daromad" kabi) yo'q.
+- [ ] Thumbnail va sarlavha video mazmuniga **to'g'ri keladi**. Clickbait bilan aldash spam hisoblanadi.
+- [ ] Thumbnail'da yalang'ochlik, qon yoki shok effekt yo'q.
+
+### Mualliflik huquqi
+- [ ] Musiqa, rasm va b-roll faqat litsenziyali yoki o'zimiz yaratgan manbadan olinadi.
+- [ ] Boshqa kanallarning videolari, logotiplari va brendlari ruxsatsiz ishlatilmaydi.
+- [ ] YouTube siyosatining o'zi ham repoga to'liq ko'chirilmaydi, faqat havola va mazmuni yoziladi.
+
+### Maxfiylik (Privacy)
+- [ ] Hech bir videoda, repoda yoki tavsifda shaxsiy ma'lumot (email, telefon, token, kalit) yo'q.
+- [ ] `~/.yt_token_*.json` va `~/.yt_client_secret.json` fayllari hech qachon commit qilinmaydi va chop etilmaydi.
+- [ ] Egasining shaxsiy rasmlari va ovozi ommaviy repoga qo'yilmaydi.
+- [ ] YouTube API ma'lumotlari faqat o'z kanallarimizni boshqarish uchun ishlatiladi (API Services siyosati).
+
+## 4. Har bir harakat uchun qoidalar (kanalni boshqarish)
+
+- Videoni o'chirish yoki almashtirish faqat egasining aniq ruxsati bilan qilinadi.
+- Ommaviy o'zgartirishlar (masalan, barcha thumbnail'lar) avval 2–3 ta namunada ko'rsatiladi, keyin qo'llanadi.
+- Qoidalarni chetlab o'tadigan hiylalar ishlatilmaydi: sun'iy ko'rishlar, layklar yoki izohlar, tag spam, chalg'ituvchi metadata.
+- Kanallar orasida bir xil videoni qayta yuklash yo'q. TikTok va IG uchun esa qisqa teaser va havola ishlatiladi.
+
+## 5. Hozirgi xavflar (2026-12-22 holati)
+
+- **Money Leaks:** "7 Money Leaks Draining Your Paycheck" ikki marta yuklangan (`xzargZ-_5kA`, `kd4iDr46u54`).
+  Shorts'larda ham dublikatlar bor: "2 Bank App Settings" (`vslv0dYECCQ`, `7ClIeMrQ40E`) va
+  "Freeze Your Credit Card" (`4ulLyy7F14Y`, `Wdz23oPbHCM`). Tavsiya: har bir juftdan bittasini **Private** qilish (egasi qaror qiladi).
+- **Thumbnail'lar:** 2026-12-22 da yasalgan 19 ta muqova bir xil qolipda bo'lgani uchun egasi rad etdi. Ular ishlatilmaydi.
+  Har bir video uchun alohida kompozitsiya yasaladi.
+- **AI Shorts seriyasi:** "ChatGPT ... #shorts" seriyasi bir xil formulada. Keyingi shorts'larda format, uslub va hook almashtiriladi.
