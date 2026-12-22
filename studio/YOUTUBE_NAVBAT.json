@@ -185,32 +185,34 @@
       "uploaded_at": "2026-12-20"
     },
     {
-      "publish_at": "2026-12-24T06:00:00+05:00",
+      "publish_at": "2026-12-22T13:21:00+05:00",
       "channel": "money_leaks",
       "title": "$5,000 on Minimums = 15 Years #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/money_leaks/arch_ml_minimum_payments.mp4",
       "description": "Five thousand dollars on a credit card. You pay only the minimum. How long until you're free? More than fifteen years. And about seven thousand six hundred dollars in interest. More than you borrowed. Why? Because the minimum shrinks as you pay, so most of it goes to interest. The full breakdown is on our channel.\n\nMoney, explained simply — no finance degree needed.\nFull video: https://youtu.be/HsrGeA9YDxw\n📊 FREE Budget & Leak Tracker: https://docs.google.com/spreadsheets/d/1Twcq74D2BUoxtGAB_l5rDr2VbTaElUUGNRpBI39ICsE/copy\n\nSource: Example: $5,000 · 22.36% APR (Federal Reserve G.19) · minimum = 1% + interest, $40 floor\nEducation only — not personal financial advice. Voice: AI. Footage: Pixabay. Music: \"Dreamer\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\nIf you can't save yet, subscribe — the advice you need is still ahead. 👍\n\n#shorts #moneytips #personalfinance #savemoney",
       "source": "archive 2026-12-01_ml_short_minimum-payments-on-5-000-15-years-to-pay.mp4",
-      "status": "scheduled",
+      "status": "published",
       "old_title": "Minimum Payments on $5,000: 15 Years to Pay Off #Shorts",
       "rerender_id": "arch_ml_minimum_payments",
       "youtube_id": "a7qcm3eqfmQ",
       "uploaded_via": "vidiq",
-      "uploaded_at": "2026-12-22"
+      "uploaded_at": "2026-12-22",
+      "note": "published early on owner's request"
     },
     {
-      "publish_at": "2026-12-25T06:00:00+05:00",
+      "publish_at": "2026-12-22T13:21:00+05:00",
       "channel": "money_leaks",
       "title": "The Box Nobody Reads #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/money_leaks/arch_ml_statement_box.mp4",
       "description": "Your credit card statement has a box most people never read. Since two thousand nine, U.S. statements must show a minimum payment warning. It tells you how long it takes to pay off with only minimums, and how much it costs in total. Next to it, you'll often see a monthly amount that clears it in about three years. Open your statement tonight and find that box. Thirty seconds.\n\nMoney, explained simply — no finance degree needed.\nFull video: https://youtu.be/HsrGeA9YDxw\n📊 FREE Budget & Leak Tracker: https://docs.google.com/spreadsheets/d/1Twcq74D2BUoxtGAB_l5rDr2VbTaElUUGNRpBI39ICsE/copy\n\nSource: Credit CARD Act of 2009 — minimum payment warning\nEducation only — not personal financial advice. Voice: AI. Footage: Pixabay. Music: \"Dreamer\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\nIf you can't save yet, subscribe — the advice you need is still ahead. 👍\n\n#shorts #moneytips #personalfinance #savemoney",
       "source": "archive 2026-12-01_ml_short_the-box-on-your-credit-card-statement-nobody-reads.mp4",
-      "status": "scheduled",
+      "status": "published",
       "old_title": "The Box on Your Credit Card Statement Nobody Reads #Shorts",
       "rerender_id": "arch_ml_statement_box",
       "youtube_id": "d41zGCaWacE",
       "uploaded_via": "vidiq",
-      "uploaded_at": "2026-12-22"
+      "uploaded_at": "2026-12-22",
+      "note": "published early on owner's request"
     },
     {
       "publish_at": "2026-12-16T06:00:00+05:00",
@@ -238,15 +240,16 @@
       "postId": "4c307d5b-9887-449e-8f34-d0fd596fc9c8"
     },
     {
-      "publish_at": "2026-12-23T06:00:00+05:00",
+      "publish_at": "2026-12-22T13:21:00+05:00",
       "channel": "money_leaks",
       "kind": "tutorial",
       "title": "Pay Off Credit Card Debt 2X Faster",
       "source": "tut_ml02_debt_payoff_v2.mp4 (147 MB, not in repo)",
-      "status": "scheduled",
+      "status": "published",
       "youtube_id": "dAgWfJubhTg",
       "uploaded_via": "vidiq",
-      "uploaded_at": "2026-12-22"
+      "uploaded_at": "2026-12-22",
+      "note": "published early on owner's request"
     }
   ]
 }
