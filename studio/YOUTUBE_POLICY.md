@@ -91,8 +91,18 @@ Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
 
 ## 5. Hozirgi xavflar (2026-12-22 holati)
 
-- **Money Leaks dublikatlari:** 2026-12-22 da o'chirildi (`xzargZ-_5kA`, `7ClIeMrQ40E`, `Wdz23oPbHCM`). Asl nusxalari qoldi. Tafsilotlar: `archive/README.md`.
+- **Money Leaks dublikatlari:** 2026-12-22 da o'chirildi (`xzargZ-_5kA`, `7ClIeMrQ40E`, `Wdz23oPbHCM`). Asl nusxalari qoldi. Tafsilotlar: `archive/README.md` (2026-12-22 da yana 20 ta o'chirildi, 6-bo'limga qarang).
 - **DUDU KIDS (12 ta private video):** mavzusi kanalga mos emas. Fayllari GitHub Releases'ga saqlangach o'chiriladi.
 - **Thumbnail'lar:** 2026-12-22 da yasalgan 19 ta muqova bir xil qolipda bo'lgani uchun egasi rad etdi. Ular ishlatilmaydi.
   Har bir video uchun alohida kompozitsiya yasaladi.
 - **AI Shorts seriyasi:** "ChatGPT ... #shorts" seriyasi bir xil formulada. Keyingi shorts'larda format, uslub va hook almashtiriladi.
+
+## 6. Doimiy audit
+
+- `python3 factory/yt_audit.py` ikkala kanalni tekshiradi: dublikatlar, ommaviy yuklash, mavzuga mos bo'lmagan ochiq video va sarlavha qolipi.
+  Skript faqat o'qiydi, hech narsani o'zgartirmaydi.
+- `yt_queue.py` yuklashdan oldin kanalda shu sarlavha yoki tavsif bor-yo'qligini tekshiradi.
+  Bor bo'lsa, video yuklanmaydi va `skipped_duplicate` deb belgilanadi.
+- Audit har kuni avtomatik ishlaydi. Topilgan muammolar egasiga xabar qilinadi. O'chirish faqat egasining ruxsati bilan qilinadi.
+- 2026-12-22: 20 ta dublikat o'chirildi (ML 8 ta, AI 12 ta: 3 ta ochiq va 9 ta rejalashtirilgan).
+  Ularning meta-ma'lumotlari `archive/duplicates/metadata.json` faylida.

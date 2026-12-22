@@ -18,7 +18,16 @@ items = d["items"] if "items" in d else d["queue"]
 todo = sorted((x for x in items if x.get("status") == "todo" and not x.get("youtube_id")), key=lambda x: x.get("publish_at", ""))
 now = dt.datetime.now(dt.timezone.utc)
 done = 0
+# Duplicate guard (studio/YOUTUBE_POLICY.md): never upload a video whose title or description already exists on the channel.
+sys.path.insert(0, HERE)
+from yt_audit import existing_signatures, norm_title, desc_key
+seen_t, seen_d = existing_signatures(ch)
 for x in todo[:cap]:
+    if norm_title(x["title"]) in seen_t or (desc_key(x.get("description")) and desc_key(x.get("description")) in seen_d):
+        x.update(status="skipped_duplicate", note="already on channel (duplicate guard)")
+        json.dump(d, open(qpath, "w"), ensure_ascii=False, indent=2)
+        print("SKIP duplicate", x["title"], flush=True)
+        continue
     pa = x.get("publish_at")
     future = pa and dt.datetime.fromisoformat(pa) > now + dt.timedelta(minutes=20)
     meta = {"title": x["title"], "description": x.get("description", ""),
@@ -42,6 +51,7 @@ for x in todo[:cap]:
              uploaded_at=now.date().isoformat())
     x.pop("last_error", None)
     json.dump(d, open(qpath, "w"), ensure_ascii=False, indent=2)
+    seen_t.add(norm_title(x["title"])); seen_d.add(desc_key(x.get("description")))
     done += 1
     print("OK", vid, x["status"], pa if future else "now", x["title"], flush=True)
 print("DONE", done, "left", sum(1 for y in items if y.get("status") == "todo"), flush=True)
