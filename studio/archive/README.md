@@ -9,11 +9,13 @@ Oddiy git'ga sig'maydi, shuning uchun **GitHub Releases** (bitta fayl 2 GB gacha
 Fayllarni olish: YouTube Studio → Content → video ⋮ → Download, yoki Google Takeout → YouTube.
 Fayllar Releases'ga yuklanmaguncha videolar YouTube'dan o'chirilmaydi.
 
-## ml_duplicates/
-2026-12-22 da o'chirilgan 3 ta dublikatning meta-ma'lumotlari. Asl nusxalari kanalda qoldi:
+## duplicates/
+2026-12-22 da o'chirilgan 23 ta dublikatning meta-ma'lumotlari (`metadata.json`). Asl nusxalari kanalda qoldi. Birinchi 3 tasi:
 
 | O'chirilgan | Asl nusxa (public) |
 |---|---|
 | xzargZ-_5kA | kd4iDr46u54 |
 | 7ClIeMrQ40E | vslv0dYECCQ |
 | Wdz23oPbHCM | 4ulLyy7F14Y |
+
+Qolgan 20 tasi (ML 8 ta, AI 12 ta) `metadata.json` faylida: kanal, id, sarlavha va sanasi bilan.
