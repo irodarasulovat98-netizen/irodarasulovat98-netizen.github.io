@@ -91,9 +91,8 @@ Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
 
 ## 5. Hozirgi xavflar (2026-12-22 holati)
 
-- **Money Leaks:** "7 Money Leaks Draining Your Paycheck" ikki marta yuklangan (`xzargZ-_5kA`, `kd4iDr46u54`).
-  Shorts'larda ham dublikatlar bor: "2 Bank App Settings" (`vslv0dYECCQ`, `7ClIeMrQ40E`) va
-  "Freeze Your Credit Card" (`4ulLyy7F14Y`, `Wdz23oPbHCM`). Tavsiya: har bir juftdan bittasini **Private** qilish (egasi qaror qiladi).
+- **Money Leaks dublikatlari:** 2026-12-22 da o'chirildi (`xzargZ-_5kA`, `7ClIeMrQ40E`, `Wdz23oPbHCM`). Asl nusxalari qoldi. Tafsilotlar: `archive/README.md`.
+- **DUDU KIDS (12 ta private video):** mavzusi kanalga mos emas. Fayllari GitHub Releases'ga saqlangach o'chiriladi.
 - **Thumbnail'lar:** 2026-12-22 da yasalgan 19 ta muqova bir xil qolipda bo'lgani uchun egasi rad etdi. Ular ishlatilmaydi.
   Har bir video uchun alohida kompozitsiya yasaladi.
 - **AI Shorts seriyasi:** "ChatGPT ... #shorts" seriyasi bir xil formulada. Keyingi shorts'larda format, uslub va hook almashtiriladi.
