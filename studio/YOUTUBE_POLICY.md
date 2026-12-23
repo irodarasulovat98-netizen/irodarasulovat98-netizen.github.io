@@ -106,3 +106,5 @@ Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
 - Audit har kuni avtomatik ishlaydi. Topilgan muammolar egasiga xabar qilinadi. O'chirish faqat egasining ruxsati bilan qilinadi.
 - 2026-12-22: 20 ta dublikat o'chirildi (ML 8 ta, AI 12 ta: 3 ta ochiq va 9 ta rejalashtirilgan).
   Ularning meta-ma'lumotlari `archive/duplicates/metadata.json` faylida.
+
+- 2026-12-23: egasining qarori bilan 83 ta videoning nomi 3 so'zli qisqa nomga almashtirildi. Har bir nom mazmunga mos, misol summalari kafolat kabi berilmagan. Eski nomlar: `archive/title_backup_2026-12-23.json`.

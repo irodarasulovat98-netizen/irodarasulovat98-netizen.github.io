@@ -5,7 +5,7 @@
     {
       "channel": "ai",
       "kind": "tutorial",
-      "title": "Why AI Makes Things Up (7 Fixes)",
+      "title": "AI Lies Confidently",
       "description": "AI chatbots can invent facts, quotes and even court cases, and they sound just as confident when they're wrong. In 2023, two New York lawyers were fined $5,000 after ChatGPT gave them six cases that didn't exist. Here are 7 simple tricks that make ChatGPT, Gemini, Claude and Copilot far less likely to make things up, plus a live demo and one copy-paste prompt that combines them all.\n\nThe anti-hallucination prompt (copy it):\n\"Answer only from the sources I give you or that you find with search. Quote the exact sentence for each key fact. If you're not sure, say \"I don't know.\" At the end, list what you're least sure about.\"\n\nFull tutorial on custom instructions: https://youtu.be/WFQqOUUs4SQ\n\nChapters\n0:00 Six fake court cases\n0:48 Why AI makes things up\n2:41 Trick 1: Give it the source\n3:49 Trick 2: Let it say \"I don't know\"\n4:41 Trick 3: Ask for exact quotes\n5:26 Trick 4: Make it rate its confidence\n6:17 Trick 5: Use search for recent facts\n7:28 Trick 6: Ask twice, compare\n8:40 Trick 7: The anti-hallucination prompt\n9:32 Live demo: checking a lease\n11:32 3 mistakes careful people make\n12:37 Never trust AI alone for these\n13:46 Recap\n\nSources\nMata v. Avianca, Inc., No. 22-cv-1461 (S.D.N.Y.), sanctions order of June 22, 2023 (,000 fine).\nThe token percentages in this video are an illustration, not real model numbers. The lease in the demo is an example.\n\nThis video uses an AI voice and animated graphics. Not legal, medical or financial advice.\n\n#ChatGPT #AI #AItips",
       "tags": [
         "AI hallucinations",
@@ -35,7 +35,7 @@
     {
       "channel": "ai",
       "kind": "long",
-      "title": "6 AI Settings You Should Turn Off Today",
+      "title": "Turn These Off",
       "publish_at": "2026-12-14T06:00:00+05:00",
       "status": "scheduled",
       "youtube_id": "WgcpC9yng2Y",
@@ -43,7 +43,7 @@
     },
     {
       "channel": "ai",
-      "title": "I Turned Off This ChatGPT Setting (You Should Too) #Shorts",
+      "title": "Disable This Now",
       "description": "I Turned Off This ChatGPT Setting (You Should Too)\n\nChatGPT is learning from everything you type. Unless you flip this one switch. Tap your name, then Settings, then Data controls. Find: Improve the model for everyone. It's on. Turn it off. Now your new chats aren't used to train the model. Need one private question? Start a Temporary Chat. It isn't saved to your history or memory. Follow. Tomorrow I'll show you what ChatGPT already remembers about you.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai01_chatgpt_training_off.mp4",
       "source": "factory ai01_chatgpt_training_off",
@@ -55,7 +55,7 @@
     {
       "channel": "ai",
       "kind": "tutorial",
-      "title": "Make ChatGPT Know You: Custom Instructions Full Tutorial (Claude & Gemini Too)",
+      "title": "Make ChatGPT Remember",
       "description": "Stop getting generic answers. This full tutorial shows exactly how to set up ChatGPT Custom Instructions so it knows who you are and how you want answers — the four boxes, what to write in each, the one line that makes it ask you questions first, what you should never put in there, and how to test it. Then the same setup in Claude and Gemini.\n\n⏱ Chapters\n00:00 Intro\n00:58 Why the answers feel generic\n01:44 Where to find it\n02:33 The four boxes\n03:16 Step 1 · Who you are\n04:34 Step 2 · How to answer\n06:14 Step 3 · The 3-questions line\n07:34 Style and memory\n08:20 What never to add\n08:56 Save and test\n10:33 Claude\n11:07 Gemini\n11:44 Pro tips and mistakes\n\nMenu names can change between app versions — look for Settings → Personalization in ChatGPT, Settings → Profile in Claude, and Saved info in Gemini.\n\n#chatgpt #customInstructions #claude #gemini #aitips",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/tutorials/tut_ai01_custom_instructions.mp4",
       "thumbnail_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/thumbnails/tut_ai01_custom_instructions.png",
@@ -81,7 +81,7 @@
     },
     {
       "channel": "ai",
-      "title": "ChatGPT Keeps a File on You. Here's How to Read It #Shorts",
+      "title": "Your ChatGPT File",
       "description": "ChatGPT Keeps a File on You. Here's How to Read It\n\nChatGPT keeps a list of facts about you. Want to see it? Open Settings, Personalization, Memory, then Manage memories. This is everything it saved. Your job. Your kids. Your plans. Delete one line, or clear them all. Don't want it saving anything new? Turn memory off right there. Check yours, and tell me in the comments what surprised you.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai02_chatgpt_memory.mp4",
       "source": "factory ai02_chatgpt_memory",
@@ -94,7 +94,7 @@
     },
     {
       "channel": "ai",
-      "title": "Real People Can Read Your Gemini Chats (Google Says So) #Shorts",
+      "title": "Humans Read Gemini",
       "description": "Real People Can Read Your Gemini Chats (Google Says So)\n\nGoogle's own privacy page says human reviewers may read some of your Gemini chats. Here's how to stop it. Go to my activity dot google dot com, then Gemini Apps Activity. On newer accounts it's called Keep Activity. Turn it off, and delete your old activity. Even when it's off, Google keeps chats for a short time to run the service. So never type passwords, card numbers, or medical details into any chatbot. Save this, and send it to the friend who tells Gemini everything.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai03_gemini_humans_read.mp4",
       "source": "factory ai03_gemini_humans_read",
@@ -107,7 +107,7 @@
     },
     {
       "channel": "ai",
-      "title": "LinkedIn Uses Your Posts to Train AI — 1 Switch to Stop It #Shorts",
+      "title": "LinkedIn Trains AI",
       "description": "LinkedIn Uses Your Posts to Train AI — 1 Switch to Stop It\n\nYour LinkedIn posts might be training AI right now. Tap Me, then Settings and Privacy, then Data privacy. Find Data for Generative AI Improvement. If it says on, switch it off. It stops future use. It doesn't pull back what was already used. Share this with your team. Most people have never opened this menu.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai04_linkedin_trains_ai.mp4",
       "source": "factory ai04_linkedin_trains_ai",
@@ -120,7 +120,7 @@
     },
     {
       "channel": "ai",
-      "title": "X Is Feeding Your Posts to Grok — Here's the Opt-Out #Shorts",
+      "title": "Stop Feeding Grok",
       "description": "X Is Feeding Your Posts to Grok — Here's the Opt-Out\n\nEvery post you write on X can be used to train Grok. Open Settings and privacy, then Privacy and safety, then Grok and Third-party Collaborators. Untick the box that lets your posts and Grok chats be used for training. Can't find it on your phone? Open x dot com in a browser. Follow for one hidden setting every day.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai05_x_grok_optout.mp4",
       "source": "factory ai05_x_grok_optout",
@@ -133,7 +133,7 @@
     },
     {
       "channel": "ai",
-      "title": "That ChatGPT Link You Shared? Anyone Can Open It #Shorts",
+      "title": "Anyone Can Open",
       "description": "That ChatGPT Link You Shared? Anyone Can Open It\n\nShared a ChatGPT chat once? Anyone with that link can still read it. Go to Settings, Data controls, Shared links, then Manage. Here's every chat you ever shared. Delete the ones you don't need. Thirty seconds, and your old chats are private again. Follow for the next one.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai06_chatgpt_shared_links.mp4",
       "source": "factory ai06_chatgpt_shared_links",
@@ -146,7 +146,7 @@
     },
     {
       "channel": "ai",
-      "title": "The AI Privacy Switch Hidden in Claude and Copilot #Shorts",
+      "title": "Hidden Privacy Switch",
       "description": "The AI Privacy Switch Hidden in Claude and Copilot\n\nUse Claude or Microsoft Copilot? There's a training switch for you too. In Claude: Settings, Privacy, then Help improve Claude. Turn it off. In Copilot: your profile, Privacy, then Model training on text, and on voice. Turn both off. Now you've done ChatGPT, Gemini, LinkedIn, X, Claude and Copilot. You're ahead of ninety nine percent of people.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai07_claude_copilot_switch.mp4",
       "source": "factory ai07_claude_copilot_switch",
@@ -159,7 +159,7 @@
     },
     {
       "channel": "ai",
-      "title": "Add This Line and ChatGPT Gets 10x Better #Shorts",
+      "title": "Add This Line",
       "description": "Add This Line and ChatGPT Gets 10x Better\n\nOne sentence makes every AI answer better. Add this to the end of your request: Before you answer, ask me three questions you need to do this well. Plan my week, gives you something generic. Add the line, and it asks about your job, your kids, your gym days. Now the plan actually fits. Works in ChatGPT, Gemini, Claude. All of them. Save this.\n\nMenu names can differ by app version — look for the closest match.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai08_ask_me_3_questions.mp4",
       "source": "factory ai08_ask_me_3_questions",
@@ -344,7 +344,7 @@
     },
     {
       "channel": "ai",
-      "title": "Private Mode Has a Timer #Shorts",
+      "title": "Private Mode Timer",
       "description": "Temporary chat is not instant deletion — providers keep it for about 30 days for safety checks.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_temporary_chat.mp4",
       "source": "archive 2026-12-01_ai_short_temporary-ai-chats-are-still-stored-for-30-days.mp4",
@@ -371,7 +371,7 @@
     },
     {
       "channel": "ai",
-      "title": "Work AI Plays by Other Rules #Shorts",
+      "title": "Separate Work AI",
       "description": "A one-minute habit that keeps your work prompts out of your personal AI history.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_work_account.mp4",
       "source": "archive 2026-12-01_ai_short_use-a-separate-account-for-work-ai.mp4",
@@ -386,7 +386,7 @@
     },
     {
       "channel": "ai",
-      "title": "Don't Tap 👍 on Private Chats #Shorts",
+      "title": "Don't Tap 👍",
       "description": "Your feedback can send the whole conversation to be reviewed and used for training.\n\nMenu names can differ by app version — look for the closest match.\nVoice: AI.\n\n#AI #ChatGPT #privacy #techtips #Shorts",
       "video_url": "https://raw.githubusercontent.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/claude/studio-md-mo6ymr/studio/videos/shorts/ai/arch_thumbs_up.mp4",
       "source": "archive 2026-12-01_ai_short_what-a-thumbs-up-on-an-ai-reply-really.mp4",
@@ -437,7 +437,7 @@
     },
     {
       "channel": "ai",
-      "title": "Don't Type This Into Gemini #Shorts",
+      "title": "Never Tell Gemini",
       "description": "Google's own Gemini privacy notice says: don't enter anything you wouldn't want a reviewer to see.\n\nSome Gemini chats are read by trained human reviewers to improve Google's products, and OpenAI also asks users not to share sensitive information in conversations. Three things never go in a chat box: passwords, bank PINs and card numbers, and ID documents. Black out private details before you upload a document.\n\nFull tutorial (what never to put in your AI settings): https://youtu.be/WFQqOUUs4SQ\n\nSources: Gemini Apps Privacy Hub (support.google.com/gemini); OpenAI Help Center, data controls FAQ.\nVoice: AI.\n\n#aiprivacy #gemini #chatgpt #Shorts",
       "tags": [
         "ai privacy",
@@ -458,7 +458,7 @@
     },
     {
       "channel": "ai",
-      "title": "The AI Warning Nobody Reads #Shorts",
+      "title": "Nobody Reads This",
       "description": "There's a line under the chat box in ChatGPT, Gemini and Claude that almost nobody reads.\n\nChatGPT: \"ChatGPT can make mistakes. Check important info.\" Gemini and Claude show almost the same warning. The real danger is a wrong answer that sounds sure of itself. One habit fixes most of it: ask for the source, open it, check the claim.\n\nSource: the disclaimer shown under the message box in each app (check yours; wording can change between versions).\nVoice: AI.\n\n#chatgpt #ai #aitips #Shorts",
       "tags": [
         "chatgpt can make mistakes",
@@ -479,7 +479,7 @@
     },
     {
       "channel": "ai",
-      "title": "Lawyers Fined $5,000 Over ChatGPT #Shorts",
+      "title": "Lawyers Fined $5,000",
       "description": "In 2023, two New York lawyers and their firm were fined $5,000 after ChatGPT invented court cases they cited.\n\nThe cases came with names, quotes and citations, and none of them existed. That's an AI hallucination: the model predicts what a good answer looks like, not what is true. When AI gives you a source, open it before you use it.\n\nSource: Mata v. Avianca, Inc., U.S. District Court, S.D.N.Y., sanctions order of June 22, 2023.\nVoice: AI.\n\n#chatgpt #aihallucination #ai #Shorts",
       "tags": [
         "ai hallucination",
