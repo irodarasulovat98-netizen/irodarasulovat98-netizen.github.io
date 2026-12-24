@@ -899,9 +899,59 @@
       "upload_date": "2026-12-24T16:56:02Z",
       "sha256": "a30f24c95a9392bfebcd9f6a9637e2720c026d6584a2b8772d797485866c839d",
       "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/instagram/ig_2026-12-25_cc_qidiring.mp4"
+    },
+    {
+      "id": "ai_2026-12-25_creative_combinator",
+      "filename": "ai_2026-12-25_creative_combinator_v2.mp4",
+      "path": "studio/videos/long/ai/ai_2026-12-25_creative_combinator_v2.mp4",
+      "channel": "AI Nobody Told You",
+      "channel_key": "ai",
+      "kind": "long",
+      "title": "Creative Combinator | Siz meni qidirgandingiz",
+      "description": "Creative Combinator jamoasiga sovg'a: G'oya Kombinatori. Bitta tugmada g'oya, hook, ssenariy va tayyor muqova.\n\n👉 Sayt: https://irodarasulovat98-netizen.github.io/cc/\n\nInstagram: @creativecombinator\nMuallif: @chatgpt_ustoz\n\nFaktlar: creativecombinator.uz va Instagram'dagi ochiq statistika (24.12.2026).\nBu rasmiy Creative Combinator videosi emas, ularga sovg'a sifatida tayyorlangan.\nVideo va rasmlarning bir qismi sun'iy intellekt yordamida yaratilgan. Musiqa original.\n\n#CreativeCombinator #10XYouTube #GoyaKombinatori",
+      "duration_seconds": 83.27,
+      "format": {
+        "container": "mp4",
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 1542,
+        "size_bytes": 16052107
+      },
+      "upload_date": "2026-12-24T17:10:18Z",
+      "sha256": "c6da79c3ce0a5ae6b6d2e67ac3dc04ad7ae887b7bab5ac83aae5fbe072349cb5",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/long/ai/ai_2026-12-25_creative_combinator_v2.mp4"
+    },
+    {
+      "id": "ig_2026-12-25_cc_qidiring",
+      "filename": "ig_2026-12-25_cc_qidiring_v2.mp4",
+      "path": "studio/videos/instagram/ig_2026-12-25_cc_qidiring_v2.mp4",
+      "channel": "Instagram @leyla_luxehomes",
+      "channel_key": "instagram",
+      "kind": "instagram",
+      "title": "Siz meni qidirdingiz",
+      "description": "@creativecombinator, siz meni qidirdingiz 👀\nEndi YouTube'da qidiring: 🔍 Creative Combinator\nHamma javobim o'sha yerda.\n\n#CreativeCombinator #10XYouTube",
+      "duration_seconds": 10.0,
+      "format": {
+        "container": "mp4",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "bitrate_kbps": 3622,
+        "size_bytes": 4527575
+      },
+      "upload_date": "2026-12-24T17:10:18Z",
+      "sha256": "4c7e242d5c01a819e9320d6a3af86934e37189237f8939a2752db18d26559cc1",
+      "raw_url": "https://github.com/irodarasulovat98-netizen/irodarasulovat98-netizen.github.io/raw/claude/studio-md-mo6ymr/studio/videos/instagram/ig_2026-12-25_cc_qidiring_v2.mp4"
     }
   ],
   "repository": "irodarasulovat98-netizen/irodarasulovat98-netizen.github.io",
   "branch": "claude/studio-md-mo6ymr",
-  "updated": "2026-12-24T16:56:17Z"
+  "updated": "2026-12-24T17:10:18Z"
 }
