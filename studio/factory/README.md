@@ -46,6 +46,9 @@ Facts stay true and sourced (AI: official docs/help pages; Money Leaks: plain-sp
 
 ## Every video looks different (from 20 Dec 2026)
 
+Approved extra look: **sketch** (hand-drawn colored pencil). Prompt, animation and rules: `styles/SKETCH_STYLE.md`; template: `styles/sketch_reel_template.html`.
+
+
 YouTube's "inauthentic / mass-produced content" policy can remove monetization from channels whose videos
 are all the same template. So:
 

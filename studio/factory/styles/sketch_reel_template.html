@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#f3ecdf;font-family:Caveat;color:#2a1f3d}
+.sc{position:absolute;inset:0;opacity:0}
+.img{position:absolute;inset:0;background-size:cover;background-position:center bottom}
+.hw{position:absolute;left:0;right:0;text-align:center;font:700 150px/1 Caveat;color:#3b1a6e}
+.hw span{display:inline-block}
+.mark{background:linear-gradient(transparent 55%,#fde04799 55%,#fde04799 88%,transparent 88%);padding:0 10px}
+svg{position:absolute;inset:0;width:1080px;height:1920px}
+svg path{fill:none;stroke:#e0475b;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body>
+<div class="sc" id="s1"><div class="img" id="i1" style="background-image:url(raw/h1.png)"></div>
+ <div class="hw" style="top:170px"><span id="t1a">Siz meni</span><br><span id="t1b" class="mark">qidirdingiz</span></div>
+ <svg><path id="p1" d="M690 520 C 760 560, 790 640, 760 720"/><path id="p1h" d="M735 690 L760 725 L790 695"/></svg></div>
+<div class="sc" id="s2"><div class="img" id="i2" style="background-image:url(raw/h2.png)"></div>
+ <div class="hw" style="top:140px;font-size:130px"><span id="t2a">Endi</span> <span id="t2b" class="mark">YouTube'da</span><br><span id="t2c">qidiring</span></div>
+ <div id="q" style="position:absolute;left:378px;top:782px;width:240px;text-align:center;font:700 37px/1 Caveat;color:#3b1a6e;white-space:nowrap;transform:rotate(-10deg);transform-origin:50% 50%">Creative Combinator</div>
+ <svg><path id="p2" d="M310 860 C 290 790, 560 720, 650 755 C 700 790, 610 850, 470 880 C 380 900, 320 890, 315 850"/></svg></div>
+<div class="sc" id="s3"><div class="img" id="i3" style="background-image:url(raw/h3.png)"></div>
+ <div class="hw" style="top:170px"><span id="t3a">Hamma javobim</span><br><span id="t3b" class="mark">o'sha yerda</span></div></div>
+<div class="sc" id="s4" style="background:#f3ecdf">
+ <div class="hw" style="top:600px;font-size:120px;color:#7a6b8f" id="t4a">YouTube'da qidiring:</div>
+ <div class="hw" style="top:800px;font-size:170px" id="t4b">🔍 Creative<br>Combinator</div>
+ <svg><path id="p4" d="M170 1200 C 400 1170, 700 1175, 910 1195"/><path id="p4b" d="M200 1240 C 450 1220, 680 1225, 880 1235"/></svg>
+ <div class="hw" style="top:1420px;font-size:70px;color:#7a6b8f" id="t4c">@chatgpt_ustoz</div></div>
+<script>let TL;async function init(){TL=await (await fetch('tlr2.json')).json();await document.fonts.ready;
+ for(const u of ['h1','h2','h3'])await new Promise(r=>{const i=new Image();i.onload=r;i.src='raw/'+u+'.png'});
+ document.querySelectorAll('path').forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.dataset.L=L})}
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const $=i=>document.getElementById(i);
+function vis(id,t,a,b,f=.25){$(id).style.opacity=cl(Math.min((t-a)/f+1,(b-t)/f+1))}
+function write(id,t,a,d){const k=cl((t-a)/d);$(id).style.clipPath=`inset(-20% ${100-k*112}% -20% -8%)`}
+function draw(id,t,a,d){const p=$(id),k=cl((t-a)/d);p.style.strokeDashoffset=p.dataset.L*(1-k)}
+function sketch(id,t,a,d){const k=cl((t-a)/d);const e=$(id);e.style.clipPath=`circle(${k*150}% at 50% 80%)`;e.style.filter=`grayscale(${1-k}) contrast(${1+.3*(1-k)})`;e.style.transform=`scale(${1.04-.04*k})`}
+function render(t){
+ vis('s1',t,-1,2.3);sketch('i1',t,0,1.4);write('t1a',t,.35,.5);write('t1b',t,.8,.8);draw('p1',t,1.2,.4);draw('p1h',t,1.55,.2);
+ vis('s2',t,2.3,5.0);sketch('i2',t,2.3,1.0);write('t2a',t,2.55,.35);write('t2b',t,2.9,.6);write('t2c',t,3.5,.5);write('q',t,3.3,1.0);draw('p2',t,3.9,.8);
+ vis('s3',t,5.0,7.95);sketch('i3',t,5.0,1.2);write('t3a',t,5.3,.8);write('t3b',t,6.2,.9);
+ vis('s4',t,7.95,99);write('t4a',t,8.05,.5);write('t4b',t,8.4,.9);draw('p4',t,9.0,.3);draw('p4b',t,9.2,.3);write('t4c',t,9.3,.35);
+}
+</script></body></html>
