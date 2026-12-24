@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G'oya Kombinatori — kreatorlar uchun g'oya mashinasi</title>
+<meta name="description" content="Tugmani bosing: auditoriya, format va mavzu birlashib, tayyor video g'oya, hook va sarlavha chiqadi. Creative Combinator jamoasiga sovg'a sifatida tayyorlangan namuna.">
+<meta property="og:title" content="G'oya Kombinatori">
+<meta property="og:description" content="3 baraban. 8 000 g'oya. Bitta tugma.">
+<meta name="theme-color" content="#0c0614">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0614; --panel:#160c24; --panel2:#1e1131; --line:#2e1d47;
+  --vio:#8b5cf6; --vio2:#c4b5fd; --pink:#f472b6; --gold:#fbbf24;
+  --txt:#f4efff; --mut:#a99bc4; --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;
+  background:radial-gradient(40% 35% at 20% 10%,#5b21b655,transparent 70%),
+             radial-gradient(35% 30% at 90% 30%,#db277733,transparent 70%),
+             radial-gradient(45% 40% at 50% 100%,#4c1d9555,transparent 70%);}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+header{text-align:center;margin-bottom:26px}
+.badge{display:inline-flex;gap:8px;align-items:center;font:600 12px Inter;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--vio2);border:1px solid var(--line);background:#ffffff08;padding:7px 14px;border-radius:99px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
+h1{font:900 clamp(34px,8vw,58px)/1.02 Unbounded,sans-serif;margin:16px 0 10px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--vio2),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:16px;max-width:460px;margin:0 auto;line-height:1.5}
+
+/* machine */
+.machine{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:30px;
+  padding:18px;box-shadow:0 30px 80px #00000080, inset 0 1px 0 #ffffff12}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.reel{display:flex;flex-direction:column;gap:8px}
+.rlabel{display:flex;white-space:nowrap;justify-content:space-between;align-items:center;font:600 11px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:0 4px}
+.lock{all:unset;cursor:pointer;font-size:13px;padding:3px 7px;border-radius:8px;color:var(--mut);border:1px solid transparent}
+.lock[aria-pressed="true"]{color:var(--gold);border-color:#fbbf2466;background:#fbbf2414}
+.lock:focus-visible{outline:2px solid var(--vio)}
+.win{position:relative;height:192px;overflow:hidden;border-radius:18px;background:#07030d;border:1px solid var(--line)}
+.win::before,.win::after{content:"";position:absolute;left:0;right:0;height:64px;z-index:2;pointer-events:none}
+.win::before{top:0;background:linear-gradient(#07030d,#07030d00)}
+.win::after{bottom:0;background:linear-gradient(#07030d00,#07030d)}
+.win .mark{position:absolute;left:6px;right:6px;top:64px;height:64px;border-radius:12px;z-index:1;
+  border:1px solid #8b5cf680;background:#8b5cf614;box-shadow:0 0 24px #8b5cf640 inset}
+.reel.locked .win .mark{border-color:#fbbf2499;background:#fbbf2410}
+.strip{position:absolute;left:0;right:0;top:0;will-change:transform;z-index:1}
+.item{height:64px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 10px;
+  font:600 clamp(11px,3.1vw,16px)/1.15 Inter;color:#ddd3f5}
+.item .e{font-size:1.3em;margin-right:6px}
+
+.spin{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;margin-top:16px;height:66px;border-radius:20px;font:800 19px Unbounded,sans-serif;letter-spacing:.02em;color:#fff;
+  background:linear-gradient(90deg,#7c3aed,#c026d3 55%,#ec4899);box-shadow:0 12px 30px #a21caf55, inset 0 1px 0 #ffffff40;
+  transition:transform .12s, filter .2s}
+.spin:hover{filter:brightness(1.08)}
+.spin:active{transform:scale(.98)}
+.spin:focus-visible{outline:3px solid var(--vio2);outline-offset:3px}
+.spin[disabled]{filter:saturate(.5) brightness(.8);cursor:wait}
+.hint{text-align:center;color:var(--mut);font-size:12.5px;margin-top:10px}
+kbd{font:600 11px Inter;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:var(--vio2)}
+
+/* result */
+.result{margin-top:22px;border-radius:26px;padding:24px;border:1px solid var(--line);
+  background:linear-gradient(160deg,#1d1030,#12091d);position:relative;overflow:hidden;opacity:.35;transition:opacity .4s}
+.result.on{opacity:1}
+.result::before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(#ec489955,transparent 70%)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{font:600 12px Inter;padding:5px 10px;border-radius:99px;background:#ffffff0d;border:1px solid var(--line);color:var(--vio2)}
+.lbl{font:700 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px}
+.idea{font:800 clamp(22px,5.2vw,30px)/1.22 Unbounded,sans-serif;letter-spacing:-.01em}
+.hook{font:500 17px/1.5 Inter;color:#fde68a;border-left:3px solid var(--gold);padding-left:12px}
+.ttl{font:700 17px Inter;color:#fff}
+.why{font:400 14.5px/1.55 Inter;color:var(--mut)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:600 14px Inter;padding:11px 16px;border-radius:14px;
+  background:#ffffff0f;border:1px solid var(--line);color:var(--txt);transition:background .2s}
+.btn:hover{background:#ffffff1c}
+.btn:focus-visible{outline:2px solid var(--vio)}
+.btn.primary{background:var(--txt);color:#1a0b2e;border-color:transparent}
+.btn.primary:hover{background:#fff}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;transition:.3s;background:#fff;color:#1a0b2e;
+  font:600 14px Inter;padding:11px 18px;border-radius:12px;z-index:9;pointer-events:none}
+.toast.on{transform:translate(-50%,0);opacity:1}
+
+.hist{margin-top:26px}
+.hist h3{font:700 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.hist ol{list-style:none;display:grid;gap:8px}
+.hist li button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;
+  border:1px solid var(--line);background:#ffffff06;font:500 14px/1.4 Inter;color:#d9cdf3}
+.hist li button:hover{background:#ffffff10}
+.count{display:flex;justify-content:center;gap:26px;margin:30px 0 0;text-align:center}
+.count b{display:block;font:900 26px Unbounded,sans-serif;background:linear-gradient(90deg,var(--vio2),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.count span{font:500 12px Inter;color:var(--mut)}
+footer{margin-top:40px;text-align:center;color:var(--mut);font-size:13px;line-height:1.6}
+footer a{color:var(--vio2)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:420px){.rlabel{font-size:10px;letter-spacing:.06em}.win{height:168px}.win .mark{top:56px;height:56px}.win::before,.win::after{height:56px}.item{height:56px}}
+@media (prefers-reduced-motion:reduce){.strip{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge"><i></i>Creative Combinator uchun sovg'a</div>
+    <h1>G'oya <span>Kombinatori</span></h1>
+    <p class="sub">Uchta baraban: kim uchun, qanday format, qaysi mavzu. Tugmani bosing va tayyor video g'oya, hook va sarlavha oling.</p>
+  </header>
+
+  <section class="machine" aria-label="G'oya mashinasi">
+    <div class="reels">
+      <div class="reel" id="r0"><div class="rlabel">Kim uchun <button class="lock" aria-pressed="false" title="Barabanni qulflash">🔓</button></div><div class="win"><div class="mark"></div><div class="strip"></div></div></div>
+      <div class="reel" id="r1"><div class="rlabel">Format <button class="lock" aria-pressed="false" title="Barabanni qulflash">🔓</button></div><div class="win"><div class="mark"></div><div class="strip"></div></div></div>
+      <div class="reel" id="r2"><div class="rlabel">Mavzu <button class="lock" aria-pressed="false" title="Barabanni qulflash">🔓</button></div><div class="win"><div class="mark"></div><div class="strip"></div></div></div>
+    </div>
+    <button class="spin" id="spin"><span>⚡</span> Kombinatsiya qilish</button>
+    <p class="hint">🔒 bilan barabanni qulflang, qolganlari aylanadi · <kbd>Probel</kbd> ham ishlaydi</p>
+  </section>
+
+  <section class="result" id="result" aria-live="polite">
+    <div class="chips" id="chips"></div>
+    <div class="lbl">G'oya</div>
+    <div class="idea" id="idea">Tugmani bosing — birinchi g'oyangiz shu yerda chiqadi.</div>
+    <div class="lbl">Birinchi 3 soniya (hook)</div>
+    <div class="hook" id="hook">…</div>
+    <div class="lbl">Sarlavha</div>
+    <div class="ttl" id="ttl">…</div>
+    <div class="lbl">Nega ishlaydi</div>
+    <div class="why" id="why">…</div>
+    <div class="actions">
+      <button class="btn primary" id="share">📲 Stories uchun rasm</button>
+      <button class="btn" id="copy">📋 Nusxa olish</button>
+      <button class="btn" id="link">🔗 Havola</button>
+    </div>
+  </section>
+
+  <section class="hist" id="histWrap" hidden>
+    <h3>Oxirgi g'oyalaringiz</h3>
+    <ol id="hist"></ol>
+  </section>
+
+  <div class="count">
+    <div><b>8 000</b><span>kombinatsiya</span></div>
+    <div><b>3</b><span>baraban</span></div>
+    <div><b>1</b><span>tugma</span></div>
+  </div>
+
+  <footer>
+    G'oyani oldingizmi? Kreatorlar qanday o'sishini kuzating:<br>
+    <a href="https://www.youtube.com/@CreativeCombinator" target="_blank" rel="noopener">YouTube · Creative Combinator</a> ·
+    <a href="https://www.instagram.com/creativecombinator/" target="_blank" rel="noopener">Instagram</a>
+    <br><br>
+    Bu sahifa Creative Combinator jamoasiga sovg'a sifatida taklif qilingan namuna. Rasmiy CC sahifasi emas.
+  </footer>
+</div>
+<div class="toast" id="toast"></div>
+<canvas id="cv" width="1080" height="1920" hidden></canvas>
+
+<script>
+/* ---------- data ---------- */
+const KIM=[ // n, ga, dan, lar
+ ["🎓","talaba","talabaga","talabadan","talabalar"],
+ ["👩‍🍼","yosh ona","yosh onaga","yosh onadan","yosh onalar"],
+ ["💼","tadbirkor","tadbirkorga","tadbirkordan","tadbirkorlar"],
+ ["🎮","geymer","geymerga","geymerdan","geymerlar"],
+ ["💻","dasturchi","dasturchiga","dasturchidan","dasturchilar"],
+ ["👨‍🍳","oshpaz","oshpazga","oshpazdan","oshpazlar"],
+ ["🏋️","sportchi","sportchiga","sportchidan","sportchilar"],
+ ["🎒","maktab o'quvchisi","maktab o'quvchisiga","maktab o'quvchisidan","maktab o'quvchilari"],
+ ["🚕","taksi haydovchisi","taksi haydovchisiga","taksi haydovchisidan","taksi haydovchilari"],
+ ["👵","buvijon","buvijonga","buvijondan","buvijonlar"],
+ ["💍","yangi kelin","yangi kelinga","yangi kelindan","yangi kelinlar"],
+ ["🎨","rassom","rassomga","rassomdan","rassomlar"],
+ ["🛒","bozordagi sotuvchi","bozordagi sotuvchiga","bozordagi sotuvchidan","bozordagi sotuvchilar"],
+ ["🌾","fermer","fermerga","fermerdan","fermerlar"],
+ ["🩺","shifokor","shifokorga","shifokordan","shifokorlar"],
+ ["📚","o'qituvchi","o'qituvchiga","o'qituvchidan","o'qituvchilar"],
+ ["📱","yangi bloger","yangi blogerga","yangi blogerdan","yangi blogerlar"],
+ ["🎸","musiqachi","musiqachiga","musiqachidan","musiqachilar"],
+ ["🧱","quruvchi","quruvchiga","quruvchidan","quruvchilar"],
+ ["🧳","sayyoh","sayyohga","sayyohdan","sayyohlar"]
+];
+const MAV=[ // n, ni, ga, siz, dan
+ ["🤖","AI","AI'ni","AI'ga","AI'siz","AI'dan"],
+ ["💵","pul","pulni","pulga","pulsiz","puldan"],
+ ["🌐","internet","internetni","internetga","internetsiz","internetdan"],
+ ["📱","telefon","telefonni","telefonga","telefonsiz","telefondan"],
+ ["💬","ijtimoiy tarmoqlar","ijtimoiy tarmoqlarni","ijtimoiy tarmoqlarga","ijtimoiy tarmoqlarsiz","ijtimoiy tarmoqlardan"],
+ ["🍬","shakar","shakarni","shakarga","shakarsiz","shakardan"],
+ ["🇬🇧","ingliz tili","ingliz tilini","ingliz tiliga","ingliz tilisiz","ingliz tilidan"],
+ ["😴","uyqu","uyquni","uyquga","uyqusiz","uyqudan"],
+ ["📖","kitob","kitobni","kitobga","kitobsiz","kitobdan"],
+ ["🫓","non","nonni","nonga","nonsiz","nondan"],
+ ["🍵","choy","choyni","choyga","choysiz","choydan"],
+ ["🏟️","sport zali","sport zalini","sport zaliga","sport zalisiz","sport zalidan"],
+ ["✨","ChatGPT","ChatGPT'ni","ChatGPT'ga","ChatGPT'siz","ChatGPT'dan"],
+ ["🚌","avtobus","avtobusni","avtobusga","avtobussiz","avtobusdan"],
+ ["📊","Excel jadvali","Excel jadvalini","Excel jadvaliga","Excel jadvalisiz","Excel jadvalidan"],
+ ["💴","naqd pul","naqd pulni","naqd pulga","naqd pulsiz","naqd puldan"],
+ ["🍰","shirinlik","shirinlikni","shirinlikka","shirinliksiz","shirinlikdan"],
+ ["☕","kofe","kofeni","kofega","kofesiz","kofedan"],
+ ["🎥","kamera","kamerani","kameraga","kamerasiz","kameradan"],
+ ["💳","kredit","kreditni","kreditga","kreditsiz","kreditdan"]
+];
+// format: emoji, name, idea, hook, title, why
+const FMT=[
+ ["⏱️","24 soat","{K} 24 soat faqat {M} bilan yashaydi","Men — {K}. Bugun 24 soat faqat {M} bilan yashayman. 18-soatda nima bo'lganiga ishonmaysiz.","24 soat faqat {M} bilan","Vaqt cheklovi tabiiy keskinlik yaratadi: tomoshabin oxirida nima bo'lishini bilish uchun qoladi."],
+ ["🚫","7 kun -siz","{K} 7 kun {Msiz} yashab ko'radi","Men — {K}. 7 kun {Msiz}. 3-kuni taslim bo'lishimga oz qoldi.","7 kun {Msiz}","Odamlar o'zi qila olmaydigan narsani boshqalar sinab ko'rganini tomosha qilishni yaxshi ko'radi."],
+ ["🔁","Oldin / keyin","{K} 30 kun har kuni {Mga} 1 soat ajratadi: oldin va keyin","30 kun oldin men shunday edim. Bugun — mana bunday.","30 kun: oldin va keyin","O'zgarish — eng kuchli hikoya. Birinchi kadrda natijani ko'rsating, keyin yo'lni."],
+ ["🎤","Ko'cha intervyusi","10 nafar {Kdan} bitta savol: «{M} hayotingizni qanday o'zgartirdi?»","10 nafar {Kdan} bitta savol so'radik. 7-javob hammasini o'zgartirdi.","{M} haqida 10 ta javob","Har bir javob — yangi kichik hook. Tomoshabin «keyingisi qanday?» deb qoladi."],
+ ["⚔️","Jang","Ikki {K} bahslashadi: kim {Mni} yaxshiroq ishlatadi?","Ikki {K}. Bitta {M}. Faqat bittasi g'alaba qiladi.","{Klar} jangi: {M}","Raqobat izoh yozdiradi: tomoshabin o'z g'olibini tanlaydi."],
+ ["❌","5 ta xato","{K} {M} bo'yicha qiladigan 5 ta xato","Agar siz ham {K} bo'lsangiz, 3-xato sizda ham bor.","{M}: 5 ta xato","«Men ham shunday qilaman» hissi saqlash va ulashishni oshiradi."],
+ ["🌅","Bir kun","{Kning} bir kuni — hammasini {M} hal qiladi","Bu — {Kning} bir kuni. Lekin hammasini {M} hal qiladi.","{Kning} bir kuni","Kundalik hayot + bitta g'alati qoida = tanish, lekin yangi."],
+ ["💰","Pul ishlash","{K} 1 haftada {Mdan} pul ishlashga urinadi","Men — {K}. Maqsad: 1 haftada {Mdan} pul ishlash. Hisobimda hozir 0 so'm.","1 haftada {Mdan} pul","Aniq raqam va muddat — tomoshabin natijani kutadi."],
+ ["🧪","Afsona yoki haqiqat","{Klar} {M} haqida ishonadigan 3 ta afsona — tekshirdik","{Klar} buni haqiqat deb o'ylaydi. Tekshirib ko'rdik.","{M}: afsona yoki haqiqat?","Ishonchni buzish qiziqish uyg'otadi va bahsga sabab bo'ladi."],
+ ["⚡","60 soniyalik qo'llanma","{Kga} {M} bo'yicha 60 soniyalik qo'llanma","Agar siz {K} bo'lsangiz, shu 60 soniya sizga 1 yil tejaydi.","{M}: 60 soniyada","Aniq foyda va'dasi — saqlash (save) tugmasining eng yaxshi do'sti."],
+ ["🏆","Reyting","{K} nigohida: {M} bo'yicha eng yaxshidan eng yomongacha","Men — {K}. {M} bo'yicha reyting tuzdim. 1-o'rin sizni hayron qoldiradi.","{M} reytingi","Reytingga hamma qo'shilmaydi — izohlarda bahs boshlanadi."],
+ ["🕰️","O'shanda va hozir","30 yil oldingi {K} va bugungi {K}: {M} qanday o'zgardi","Buvamning davrida {M} umuman bunday emas edi.","30 yil oldin va bugun: {M}","Nostalgiya + taqqoslash — ikki avlodni bir videoga yig'adi."],
+ ["🔮","2035-yil","2035-yildagi {K} va {M}: qanday bo'ladi?","Men 2035-yildan keldim. {K} endi umuman boshqacha.","2035-yil: {M}","Kelajak haqidagi bashorat bahs va ulashishga sabab beradi."],
+ ["🧾","Aniq hisob","{K} bir oyda {Mga} qancha pul sarflaydi — aniq hisob","Hisoblab chiqdim. Raqam meni qo'rqitdi.","{M}: oylik hisob","Shaxsiy raqamlar — ishonch. Tomoshabin o'zini solishtiradi."],
+ ["🎬","Mini-serial","Mini-serial: {K} va {M} — 5 qism","1-qism. Hammasi {Mdan} boshlandi.","{K} va {M} · 1-qism","Serial obuna bo'lishga sabab beradi: keyingi qismni o'tkazib yubormaslik uchun."],
+ ["❓","Savol-javob","{Klar}ning {M} haqidagi eng ko'p beriladigan 5 savoli","Izohlarda eng ko'p so'ralgan savol — {M}. Javob beraman.","{M}: 5 ta savol","Auditoriyaning o'z savoli — kafolatlangan qiziqish."],
+ ["🔄","Rol almashish","Bir kunga kamera {Kga} beriladi. Mavzu — {M}","Bugun kamerani {Kga} beraman. Mavzu — {M}.","Kamera {Kga}","Yangi nigoh — yangi kontent. Mehmon o'z auditoriyasini ham olib keladi."],
+ ["⏳","60 soniya sinov","{K} {Mni} 60 soniyada tushuntira oladimi?","60 soniya. Bitta {K}. Mavzu — {M}. Boshladik.","{M}: 60 soniyada tushuntir","Taymer — eng oddiy retention vositasi."],
+ ["📈","100 kun","{K} 100 kun ketma-ket {M} haqida video joylaydi","1-kun. Hozir 0 obunachi. 100-kunda nima bo'ladi?","100 kun {M}","Uzoq challenge — qaytib keladigan tomoshabin va tayyor kontent rejasi."],
+ ["🤫","Hech kim aytmaydi","{Klarga} {M} haqida hech kim aytmaydigan haqiqat","Bu haqda {Klarga} hech kim aytmaydi. Men aytaman.","{M}: aytilmagan haqiqat","Sir va'dasi — eng kuchli ochilish turlaridan biri."]
+];
+
+/* ---------- helpers ---------- */
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function fill(t,k,m){
+  const K=KIM[k],M=MAV[m];
+  const map={"{Klarga}":K[4]+"ga","{Klar}":K[4],"{Kning}":K[1]+"ning","{Kdan}":K[3],"{Kga}":K[2],"{K}":K[1],
+             "{Mni}":M[2],"{Mga}":M[3],"{Msiz}":M[4],"{Mdan}":M[5],"{M}":M[1]};
+  for(const key of Object.keys(map)) t=t.split(key).join(map[key]);
+  return t.replace(/(^|[.!?]\s+|«)([a-zo'ʻ])/g,(a,p,c)=>p+c.toUpperCase());
+}
+const LISTS=[KIM.map(x=>[x[0],x[1]]),FMT.map(x=>[x[0],x[1]]),MAV.map(x=>[x[0],x[1]])];
+const state=[0,0,0], locked=[false,false,false];
+let spinning=false;
+
+/* ---------- reels ---------- */
+const reels=[0,1,2].map(i=>document.querySelector('#r'+i));
+function itemH(){return reels[0].querySelector('.win').clientHeight/3}
+function html(e,t){return `<div class="item"><span class="e">${e}</span>${t}</div>`}
+function render(i,idx){
+  const L=LISTS[i],n=L.length,s=reels[i].querySelector('.strip');
+  s.style.transition='none';
+  s.innerHTML=[ (idx-1+n)%n, idx, (idx+1)%n ].map(j=>html(...L[j])).join('');
+  s.style.transform='translateY(0)';
+}
+function spinReel(i,target,dur){
+  return new Promise(res=>{
+    const L=LISTS[i],n=L.length,s=reels[i].querySelector('.strip'),h=itemH();
+    const laps=n+((target-state[i]+n)%n);       // at least one full lap
+    const seq=[];
+    for(let j=-1;j<=laps+1;j++) seq.push(L[(state[i]+j+n*4)%n]);
+    s.style.transition='none';
+    s.innerHTML=seq.map(x=>html(...x)).join('');
+    s.style.transform='translateY(0)';
+    s.offsetHeight;
+    const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    s.style.transition=reduce?'none':`transform ${dur}ms cubic-bezier(.12,.75,.15,1.02)`;
+    s.style.transform=`translateY(${-laps*h}px)`;
+    const done=()=>{state[i]=target;render(i,target);tick(i);res()};
+    reduce?setTimeout(done,50):setTimeout(done,dur+20);
+  });
+}
+
+/* ---------- sound ---------- */
+let ac;
+function tick(i){
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=[520,660,880][i];
+    g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.18);
+    o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.2);}catch(e){}
+}
+
+/* ---------- result ---------- */
+const $=id=>document.getElementById(id);
+let cur=null;
+function show(k,f,m,push=true){
+  const F=FMT[f];
+  cur={k,f,m,idea:fill(F[2],k,m),hook:fill(F[3],k,m),title:cap(fill(F[4],k,m)),why:F[5]};
+  cur.idea=cap(cur.idea);
+  $('chips').innerHTML=[KIM[k],F,MAV[m]].map(x=>`<span class="chip">${x[0]} ${x[1]}</span>`).join('');
+  $('idea').textContent=cur.idea; $('hook').textContent='«'+cur.hook+'»';
+  $('ttl').textContent=cur.title; $('why').textContent=cur.why;
+  $('result').classList.add('on');
+  history.replaceState(null,'',`#${k}-${f}-${m}`);
+  if(push) addHist(cur);
+}
+const H=[];
+function addHist(c){
+  H.unshift({...c}); H.splice(5);
+  $('histWrap').hidden=false;
+  $('hist').innerHTML=H.map((x,i)=>`<li><button data-i="${i}">${x.idea}</button></li>`).join('');
+}
+$('hist').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b||spinning) return;
+  const x=H[+b.dataset.i]; [x.k,x.f,x.m].forEach((v,i)=>{state[i]=v;render(i,v)}); show(x.k,x.f,x.m,false);
+});
+
+/* ---------- spin ---------- */
+async function go(){
+  if(spinning) return; spinning=true; $('spin').disabled=true;
+  const tgt=[0,1,2].map(i=>locked[i]?state[i]:(()=>{let r;do{r=Math.floor(Math.random()*LISTS[i].length)}while(r===state[i]);return r})());
+  await Promise.all([0,1,2].map(i=>locked[i]?Promise.resolve():spinReel(i,tgt[i],1300+i*450)));
+  show(...tgt);
+  spinning=false; $('spin').disabled=false;
+}
+$('spin').addEventListener('click',go);
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|TEXTAREA|BUTTON/.test(e.target.tagName)){e.preventDefault();go()}});
+reels.forEach((r,i)=>{const b=r.querySelector('.lock');b.addEventListener('click',()=>{
+  locked[i]=!locked[i]; b.setAttribute('aria-pressed',locked[i]); b.textContent=locked[i]?'🔒':'🔓'; r.classList.toggle('locked',locked[i]);
+  if(locked.every(Boolean)) toast('Hammasi qulflangan — bittasini oching');
+})});
+
+/* ---------- actions ---------- */
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
+function text(){return `💡 ${cur.idea}\n\n🎬 Hook: «${cur.hook}»\n📝 Sarlavha: ${cur.title}\n\nG'oya Kombinatori: ${location.href}`}
+$('copy').onclick=async()=>{if(!cur)return toast('Avval tugmani bosing');try{await navigator.clipboard.writeText(text());toast('Nusxa olindi ✓')}catch(e){toast('Nusxa olib bo\'lmadi')}};
+$('link').onclick=async()=>{if(!cur)return toast('Avval tugmani bosing');try{await navigator.clipboard.writeText(location.href);toast('Havola nusxalandi ✓')}catch(e){toast(location.href)}};
+
+function wrap(ctx,t,maxW){const w=t.split(' '),L=[];let line='';for(const x of w){const tr=line?line+' '+x:x;if(ctx.measureText(tr).width>maxW&&line){L.push(line);line=x}else line=tr}L.push(line);return L}
+async function card(){
+  await document.fonts.ready;
+  const c=$('cv'),x=c.getContext('2d'),W=1080,Hh=1920;
+  const g=x.createLinearGradient(0,0,W,Hh);g.addColorStop(0,'#1a0b33');g.addColorStop(.55,'#0c0614');g.addColorStop(1,'#2a0b2e');
+  x.fillStyle=g;x.fillRect(0,0,W,Hh);
+  const glow=(cx,cy,r,col)=>{const rg=x.createRadialGradient(cx,cy,0,cx,cy,r);rg.addColorStop(0,col);rg.addColorStop(1,'transparent');x.fillStyle=rg;x.fillRect(0,0,W,Hh)};
+  glow(900,260,520,'#7c3aed66');glow(120,1650,600,'#db277744');
+  x.textAlign='left';x.fillStyle='#c4b5fd';x.font='600 34px Inter';x.fillText('G\'OYA KOMBINATORI',90,190);
+  x.fillStyle='#ffffff22';x.fillRect(90,222,900,2);
+  const content=(x,dy)=>{
+  // chips
+  let cx=90,cy=300+dy;x.font='600 34px Inter';
+  for(const t of [KIM[cur.k],FMT[cur.f],MAV[cur.m]].map(a=>a[0]+' '+a[1])){
+    const w=x.measureText(t).width+56; if(cx+w>990){cx=90;cy+=84}
+    x.fillStyle='#ffffff14';x.beginPath();x.roundRect(cx,cy-52,w,72,36);x.fill();
+    x.fillStyle='#e9e2ff';x.fillText(t,cx+28,cy-4);cx+=w+16;
+  }
+  // idea
+  x.fillStyle='#ffffff';x.font='800 76px Unbounded';
+  let y=cy+170; for(const l of wrap(x,cur.idea,900)){x.fillText(l,90,y);y+=98}
+  // hook
+  y+=60;x.fillStyle='#fbbf24';x.fillRect(90,y-44,8,0);
+  x.font='700 30px Inter';x.fillStyle='#a99bc4';x.fillText('HOOK · BIRINCHI 3 SONIYA',90,y);y+=64;
+  x.font='500 44px Inter';x.fillStyle='#fde68a';const hl=wrap(x,'«'+cur.hook+'»',880);
+  x.fillStyle='#fbbf24';x.fillRect(90,y-44,8,hl.length*62);x.fillStyle='#fde68a';
+  for(const l of hl){x.fillText(l,124,y);y+=62}
+  y+=50;x.font='700 30px Inter';x.fillStyle='#a99bc4';x.fillText('SARLAVHA',90,y);y+=60;
+  x.font='700 46px Inter';x.fillStyle='#fff';for(const l of wrap(x,cur.title,900)){x.fillText(l,90,y);y+=60}
+  return y;};
+  const tmp=document.createElement('canvas');tmp.width=W;tmp.height=Hh;
+  const endY=content(tmp.getContext('2d'),0);
+  const dy=Math.max(0,Math.min(260,(1600-endY)/2));
+  content(x,dy);
+  // footer
+  const fy=1660;x.fillStyle='#ffffff10';x.beginPath();x.roundRect(90,fy,900,150,32);x.fill();
+  x.font='600 30px Inter';x.fillStyle='#a99bc4';x.fillText('Kreatorlar qanday o\'sishini kuzating',130,fy+60);
+  x.font='800 40px Unbounded';x.fillStyle='#fff';x.fillText('YouTube 🔍 Creative Combinator',130,fy+115);
+  return new Promise(r=>c.toBlob(r,'image/png'));
+}
+$('share').onclick=async()=>{
+  if(!cur)return toast('Avval tugmani bosing');
+  const b=await card(),f=new File([b],'goya-kombinatori.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:'G\'oya Kombinatori'});return}catch(e){if(e.name==='AbortError')return}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();toast('Rasm yuklab olindi ✓');
+};
+
+/* ---------- init ---------- */
+const m=location.hash.match(/^#(\d+)-(\d+)-(\d+)$/);
+const init=m?[+m[1],+m[2],+m[3]].map((v,i)=>v%LISTS[i].length):[0,1,2].map(i=>Math.floor(Math.random()*LISTS[i].length));
+init.forEach((v,i)=>{state[i]=v;render(i,v)});
+if(m) show(...init);
+addEventListener('resize',()=>state.forEach((v,i)=>render(i,v)));
+</script>
+</body>
+</html>
