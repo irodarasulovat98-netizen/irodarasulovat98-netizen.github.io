@@ -99,6 +99,8 @@ kbd{font:600 11px Inter;border:1px solid var(--line);border-bottom-width:2px;bor
 .guide a{color:var(--vio2)}
 .cover{display:inline-block;font:900 22px/1.1 Unbounded,sans-serif;text-transform:uppercase;color:#1a0b2e;background:#fde68a;padding:10px 14px;border-radius:10px;transform:rotate(-1.5deg)}
 .cap{white-space:pre-wrap;font:500 14px/1.55 Inter;color:#e9e2ff;background:#07030d;border:1px solid var(--line);border-radius:12px;padding:12px}
+.covers{display:grid;grid-template-columns:.42fr 1fr;gap:10px;align-items:start}
+.covers img{width:100%;border-radius:12px;border:1px solid var(--line);background:#07030d;min-height:60px}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:600 14px Inter;padding:11px 16px;border-radius:14px;
   background:#ffffff0f;border:1px solid var(--line);color:var(--txt);transition:background .2s}
@@ -169,6 +171,14 @@ footer a{color:var(--vio2)}
     <div class="ttl" id="ttl">…</div>
     <div class="lbl">Muqova matni</div>
     <div class="cover" id="cover"></div>
+    <div class="lbl">Tayyor muqova rasmi</div>
+    <div class="covers"><img id="cv916" alt="9:16 muqova"><img id="cv169" alt="16:9 muqova"></div>
+    <div class="actions" style="margin-top:10px">
+      <button class="btn sm" id="dl916">⬇️ Reels / Shorts (9:16)</button>
+      <button class="btn sm" id="dl169">⬇️ YouTube (16:9)</button>
+    </div>
+    <div class="plbl">Fotorealistik muqova kerakmi? AI uchun prompt:</div>
+    <pre class="prm" id="cprmt"></pre><button class="btn sm" id="ccpr">📋 Muqova promptini nusxalash</button>
     <div class="lbl">Musiqa kayfiyati</div>
     <div class="why" id="mood"></div>
     <div class="lbl">Instagram / TikTok uchun post matni</div>
@@ -416,6 +426,7 @@ const FIT=["📱 Telefonda o'zingiz suratga oling. AI tavsiya etilmaydi: bu form
  "🤖 To'liq AI bilan yasasa bo'ladi."];
 
 const MOOD=["Tez, energiyali beat — kun o'tayotganini his qildiradi","Sokin pianino → oxirida ko'tariluvchi musiqa","Ilhomlantiruvchi, sekin ko'tariluvchi (cinematic build-up)","Shahar shovqini + yengil lo-fi","Sport/shou musiqasi, baraban zarblari","Minimal, ishonch uyg'otadigan fon","Yengil, quvnoq akustik gitara","Keskinlik beruvchi, puls urib turuvchi beat","Sirli → oxirida «ochilish» zarbasi","Tez, toza elektron fon","O'yin-shou musiqasi, har o'rinda «zarb»","Retro 90-lar → zamonaviy beat","Kosmik, futuristik sintezator","Jiddiy, sekin piano — raqam ochilganda pauza","Kino musiqasi, dramatik torli cholg'ular","Yumshoq lo-fi fon","Samimiy akustik musiqa","Soat chiqillashi + oxirida zarb","Motivatsion, kundan-kunga kuchayadigan","Past, sirli ambient"];
+const COV=["24 soat: {M}","7 kun {Msiz}","30 kundan keyin","{M}? 10 ta javob","{Klar} jangi","5 ta xato","{Kning} bir kuni","{Mdan} pul?","Afsona yoki haqiqat?","60 soniyada","{M} reytingi","30 yil oldin","2035-yil","Qancha pul ketdi?","1-qism","5 ta savol","Kamera {Kga}","60 soniya","100 kun","Hech kim aytmaydi"];
 /* ---------- helpers ---------- */
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 function fill(t,k,m){
@@ -486,11 +497,13 @@ function show(k,f,m,push=true){
   $('sty').textContent='🎬 '+Hw[0];$('fit').textContent=FIT[Hw[1]];
   $('pwrap').hidden=!cur.prompt; if(cur.prompt) $('prm').textContent=cur.prompt;
   const tag=t=>'#'+t.replace(/[^A-Za-z0-9ʻ'’]/g,'').replace(/['’ʻ]/g,'');
-  const words=cur.title.split(/[\s:]+/).filter(Boolean);
-  cur.cover=words.slice(0,3).join(' ');
+  cur.cover=cap(fill(COV[f],k,m));
   cur.mood=MOOD[f];
   cur.caption=`${cur.hook}\n\n${cur.idea}${/[.!?»]$/.test(cur.idea)?'':'.'}\n${S[S.length-1][2]}\n\n${tag(KIM[k][1])} ${tag(MAV[m][1])} #kontent #reels #ozbekiston`;
   $('cover').textContent=cur.cover;$('mood').textContent='🎵 '+cur.mood;$('capt').textContent=cur.caption;
+  cur.coverPrompt=`Eye-catching social media cover, ${'{AR}'}, close-up of a ${KEN[k]} with a strong surprised expression, ${MEN[m]} prominent in the foreground, high contrast, saturated colors, clean background, large empty area for bold headline text, photorealistic`;
+  $('cprmt').textContent=cur.coverPrompt.replace('{AR}','vertical 9:16');
+  renderCovers();
   $('result').classList.add('on');
   history.replaceState(null,'',`#${k}-${f}-${m}`);
   if(push) addHist(cur);
@@ -521,12 +534,56 @@ reels.forEach((r,i)=>{const b=r.querySelector('.lock');b.addEventListener('click
   if(locked.every(Boolean)) toast('Hammasi qulflangan — bittasini oching');
 })});
 
+
+/* ---------- covers ---------- */
+const PAL=[["#7c3aed","#1e0b3a","#fde047","#1a0b2e"],["#e11d48","#3b0414","#ffffff","#3b0414"],["#0ea5e9","#062237","#fde047","#062237"],
+ ["#f97316","#3a1202","#ffffff","#3a1202"],["#10b981","#022c22","#fef08a","#022c22"],["#ec4899","#3b0626","#ffffff","#3b0626"],
+ ["#facc15","#3b2a00","#111111","#facc15"],["#6366f1","#0b0f3a","#f9a8d4","#0b0f3a"]];
+function coverDraw(W,H){
+  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const P=PAL[(cur.f*3+cur.k)%PAL.length], wide=W>H, lay=cur.f%3;
+  const g=x.createLinearGradient(0,0,wide?W:0,H);g.addColorStop(0,P[0]);g.addColorStop(1,P[1]);x.fillStyle=g;x.fillRect(0,0,W,H);
+  // rays
+  x.save();x.globalAlpha=.10;x.translate(wide?W*.72:W/2,wide?H/2:H*.62);
+  for(let i=0;i<18;i++){x.rotate(Math.PI/9);x.fillStyle='#fff';x.beginPath();x.moveTo(0,0);x.lineTo(H*1.2,-H*.08);x.lineTo(H*1.2,H*.08);x.fill()}
+  x.restore();
+  const E=(t,cx,cy,size,rot=0)=>{x.save();x.translate(cx,cy);x.rotate(rot);x.font=`${size}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+    x.textAlign='center';x.textBaseline='middle';x.shadowColor='#0008';x.shadowBlur=size*.12;x.shadowOffsetY=size*.05;x.fillText(t,0,0);x.restore()};
+  const U=Math.min(W,H);
+  // text
+  const words=cur.cover.toUpperCase().split(/\s+/);
+  const fs=wide?U*.17:U*.16; x.font=`900 ${fs}px Unbounded`;
+  const maxW=wide?W*.56:W*.86, lines=[];let ln='';
+  for(const w of words){const t=ln?ln+' '+w:w;if(x.measureText(t).width>maxW&&ln){lines.push(ln);ln=w}else ln=t}lines.push(ln);
+  let f2=fs;while(lines.some(l=>x.measureText(l).width>maxW)&&f2>20){f2-=4;x.font=`900 ${f2}px Unbounded`}
+  const lh=f2*1.22, tx=wide?W*.06:W*.07;
+  let ty= wide? H/2-(lines.length*lh)/2+lh*.5 : (lay===1? H*.60 : H*.14+lh*.5);
+  // emojis
+  if(wide){E(MAV[cur.m][0],W*.78,H*.50,U*.52,-.08);E(KIM[cur.k][0],W*.63,H*.76,U*.24,.12);}
+  else if(lay===1){E(MAV[cur.m][0],W*.55,H*.30,U*.62,-.06);E(KIM[cur.k][0],W*.24,H*.43,U*.30,.12);}
+  else {E(MAV[cur.m][0],W*.52,H*.64,U*.66,.05);E(KIM[cur.k][0],W*.80,H*.80,U*.28,-.12);}
+  lines.forEach((l,i)=>{const w=x.measureText(l).width,yy=ty+i*lh;
+    x.save();x.translate(tx,yy);x.rotate(-.025);x.fillStyle=P[2];x.fillRect(-f2*.18,-f2*.86,w+f2*.36,f2*1.12);
+    x.fillStyle=P[3];x.textBaseline='alphabetic';x.fillText(l,0,0);x.restore()});
+  // format badge
+  x.font=`700 ${U*.045}px Inter`;const bt=FMT[cur.f][0]+' '+FMT[cur.f][1].toUpperCase(),bw=x.measureText(bt).width+U*.07;
+  const by=ty-f2*.86-U*.11;
+  x.fillStyle='#000a';x.beginPath();x.roundRect(tx-U*.01,by,bw,U*.075,U*.04);x.fill();x.fillStyle='#fff';x.textBaseline='middle';x.fillText(bt,tx+U*.025,by+U*.0385);
+  return c;
+}
+function coverURL(W,H){return coverDraw(W,H).toDataURL('image/jpeg',.92)}
+async function renderCovers(){await document.fonts.ready;if(!cur)return;$('cv916').src=coverURL(540,960);$('cv169').src=coverURL(960,540)}
+function dl(W,H,name){const a=document.createElement('a');a.href=coverURL(W,H);a.download=name;a.click();toast('Muqova yuklab olindi ✓')}
+
 /* ---------- actions ---------- */
 function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
 function text(){return `💡 ${cur.idea}\n\n🎬 Hook: «${cur.hook}»\n📝 Sarlavha: ${cur.title}\n\n🎞 SSENARIY\n`+cur.scr.map(r=>`${r[0]} s\n🎥 ${r[1]}\n🎙 ${r[2]}`).join('\n\n')+`\n\n🖼 Muqova: ${cur.cover}\n🎵 Musiqa: ${cur.mood}\n\n🎬 Uslub: ${cur.style}\n${cur.fit}`+(cur.prompt?`\n🤖 AI prompt: ${cur.prompt}`:'')+`\n\nG'oya Kombinatori: ${location.href}`}
 $('copy').onclick=async()=>{if(!cur)return toast('Avval tugmani bosing');try{await navigator.clipboard.writeText(text());toast('Nusxa olindi ✓')}catch(e){toast('Nusxa olib bo\'lmadi')}};
 $('cprm').onclick=async()=>{try{await navigator.clipboard.writeText(cur.prompt);toast('Prompt nusxalandi ✓')}catch(e){toast('Nusxa olib bo\'lmadi')}};
 $('ccap').onclick=async()=>{try{await navigator.clipboard.writeText(cur.caption);toast('Post matni nusxalandi ✓')}catch(e){toast('Nusxa olib bo\'lmadi')}};
+$('dl916').onclick=()=>cur?dl(1080,1920,'muqova-9x16.jpg'):toast('Avval tugmani bosing');
+$('dl169').onclick=()=>cur?dl(1280,720,'muqova-16x9.jpg'):toast('Avval tugmani bosing');
+$('ccpr').onclick=async()=>{try{await navigator.clipboard.writeText($('cprmt').textContent);toast('Prompt nusxalandi ✓')}catch(e){toast('Nusxa olib bo\'lmadi')}};
 $('link').onclick=async()=>{if(!cur)return toast('Avval tugmani bosing');try{await navigator.clipboard.writeText(location.href);toast('Havola nusxalandi ✓')}catch(e){toast(location.href)}};
 
 function wrap(ctx,t,maxW){const w=t.split(' '),L=[];let line='';for(const x of w){const tr=line?line+' '+x:x;if(ctx.measureText(tr).width>maxW&&line){L.push(line);line=x}else line=tr}L.push(line);return L}
