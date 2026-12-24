@@ -110,3 +110,18 @@ Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
 - 2026-12-23: egasining qarori bilan 83 ta videoning nomi 3 so'zli qisqa nomga almashtirildi. Har bir nom mazmunga mos, misol summalari kafolat kabi berilmagan. Eski nomlar: `archive/title_backup_2026-12-23.json`.
 
 - 2026-12-24: egasining ruxsati bilan `o1xWnMaUKSA` o'chirildi. Bu "Creative Combinator | Siz meni qidirgandingiz" videosining erkak ovozli yopiq nusxasi edi, hech qachon ochiq bo'lmagan. Uning o'rniga ayol ovozli `GcIM_EH1YVA` ochiq turibdi. Fayli repoda saqlangan: `studio/videos/long/ai/ai_2026-12-25_creative_combinator.mp4`.
+
+## Yuklash vaqti qoidasi (egasi, 2026-12-24)
+- **Hech qachon ikki video bir vaqtda yuklanmaydi yoki chiqmaydi.** Bir kanalda ikki video orasida kamida 20 soat bo'ladi.
+- **Qat'iy soat (masalan har kuni 06:00) ishlatilmaydi.** Har bir video o'z kuni va o'z daqiqasida chiqadi (:00 va :30 emas).
+- Bir ishga tushirishda faqat bitta video "hozir" chiqadi, qolganlari kelajakka tarqatiladi.
+- `yt_queue.py` buni avtomatik bajaradi (`spread_time`). Qo'lda yuklashda ham shu qoidaga amal qilinadi.
+
+## 2026-12-24 tozalash (audit: `studio/AUDIT_2026-12-24.md`)
+Hech narsa o'chirilmadi. Takroriylar faqat yopildi yoki unlisted qilindi, ular havola orqali ochiladi:
+- **Rejadan olindi (private, saqlangan):** `_3_y4K0eHzg` Private Mode Timer, `FfAZNArYBGU` Don't Tap 👍, `HufbLiuBuLA` Never Tell Gemini.
+- **Qayta vaqtlandi:** `BrFKludMYiE` 2026-12-29 02:17Z, `49YmIKOlPrA` 2027-01-01 03:41Z, `ppxE13kuAUU` 2027-01-04 01:52Z.
+- **Unlisted (AI):** HN5VJtqA9yQ, FwqgQM5qB1c, 3Zd7GPcyCQY, zFaBRjeaC3g, V9UYlIRVvOM, 1NefeIIxJMk, iPyBfIN147E, 5GRg_VzDgpo, U39Ow8k4lhU.
+- **Unlisted (ML):** SK1c-PivD9g, HsrGeA9YDxw, vGerv8z6n6E, onTUc4BTGk0.
+- **Tavsifi alohida qayta yozildi:** 7 ta Shorts (2-dekabrda bir daqiqada chiqqanlar), 7 Silent Leaks, Still Paying This?.
+- **Ish tartibi:** har bir kanalga haftasiga 1 ta uzun video va 2–3 ta Shorts. Har biri yangi mavzu, haqiqiy test yoki hisob-kitob va boshqa uslub bilan.
