@@ -108,3 +108,5 @@ Quyidagi bandlardan biri bajarilmasa, video **yuklanmaydi**.
   Ularning meta-ma'lumotlari `archive/duplicates/metadata.json` faylida.
 
 - 2026-12-23: egasining qarori bilan 83 ta videoning nomi 3 so'zli qisqa nomga almashtirildi. Har bir nom mazmunga mos, misol summalari kafolat kabi berilmagan. Eski nomlar: `archive/title_backup_2026-12-23.json`.
+
+- 2026-12-24: egasining ruxsati bilan `o1xWnMaUKSA` o'chirildi. Bu "Creative Combinator | Siz meni qidirgandingiz" videosining erkak ovozli yopiq nusxasi edi, hech qachon ochiq bo'lmagan. Uning o'rniga ayol ovozli `GcIM_EH1YVA` ochiq turibdi. Fayli repoda saqlangan: `studio/videos/long/ai/ai_2026-12-25_creative_combinator.mp4`.
