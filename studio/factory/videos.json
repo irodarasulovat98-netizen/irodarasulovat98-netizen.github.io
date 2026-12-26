@@ -5090,5 +5090,86 @@
    "fam": "paper",
    "bfont": "Fredoka"
   }
+ },
+ {
+  "id": "ml11_ask_lower_apr",
+  "channel": "ml",
+  "format": "short",
+  "title": "84% Got a Lower Rate",
+  "scenes": [
+   {
+    "say": "Eighty-four percent of people who asked their credit card company for a lower rate got one.",
+    "v": {
+     "type": "hook",
+     "lines": [
+      "84%",
+      "ASKED.",
+      "*GOT IT.*"
+     ]
+    }
+   },
+   {
+    "say": "One phone call. On average, their rate dropped by six points.",
+    "v": {
+     "type": "big",
+     "big": "−6.3 POINTS",
+     "sub": "average drop · one phone call"
+    }
+   },
+   {
+    "say": "On a five thousand dollar balance, that's about three hundred dollars a year you stop handing to the bank.",
+    "v": {
+     "type": "big",
+     "big": "≈ $315 / YEAR",
+     "sub": "$5,000 balance × 6.3%"
+    }
+   },
+   {
+    "say": "What to say on that call, plus three more ways to crush debt faster, is in my full debt video. Tap my name.",
+    "v": {
+     "type": "list",
+     "title": "In the full video",
+     "items": [
+      "What to say on the call",
+      "3 more debt boosters"
+     ]
+    }
+   },
+   {
+    "say": "Have you ever asked? Tell me in the comments.",
+    "v": {
+     "type": "cta",
+     "big": "HAVE YOU ASKED?",
+     "sub": "tell me in the comments · FULL VIDEO ↑"
+    }
+   }
+  ],
+  "look": {
+   "palette": {
+    "good": "#15803d",
+    "bad": "#dc2626",
+    "line": "rgba(0,0,0,.25)",
+    "sub": "#444",
+    "onacc": "#fff",
+    "tape": "#f3e6b3",
+    "tapefg": "#222",
+    "card": "#fbfff7",
+    "cardfg": "#0b3d2e",
+    "board": "#8fd3b6",
+    "fg": "#0b3d2e",
+    "ink": "#0b3d2e",
+    "acc": "#e85d04",
+    "pat": "rgba(0,60,40,.14)",
+    "patop": "1",
+    "name": "mint"
+   },
+   "font": "ShantellSans",
+   "bgp": "plain",
+   "cap": "tape",
+   "anim": "slide",
+   "lay": "B",
+   "fam": "paper",
+   "bfont": "ShantellSans"
+  }
  }
 ]
