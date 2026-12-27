@@ -12,3 +12,15 @@ Fixed look (never changes between episodes):
 Per-episode change (only this): colour of the chest heart + backpack light
 - ChatGPT = green · Gemini = blue-violet · Claude = warm orange · Grok = white-silver · Siri = pink-blue
 No official logos are drawn on the hero.
+
+## Character (owner, 2026-12-27)
+- Always amazed ("Wow!", "Whoa!"), often confused ("Hmm? What is... rent?"), naive.
+- Knows ONLY what people tell it; what nobody told it, it doesn't know.
+- Speaks itself, first person, robot voice (Kokoro am_puck + robot.py effect), with "Beep/Boop/Error/Uh-oh".
+- Slowly learns cunning/cleverness across the series (season arc). Early episodes: innocent; later: a bit smarter.
+- Fun genre for young and old, not a serious lecture. Facts inside must still be real and sourced.
+
+## Series rule: every episode = 1 thing it LEARNS + 1 BLUNDER it makes
+- Ep1 ChatGPT: learns how it "thinks" (next-word guessing) and Memory; blunders: fake court cases, tells Sam's secrets to the cousin.
+- Each episode adds one new real fact/lesson the viewer can use, and one new funny mistake. Never reuse a blunder.
+- End line teases next episode + reminds that the robot is still learning.
