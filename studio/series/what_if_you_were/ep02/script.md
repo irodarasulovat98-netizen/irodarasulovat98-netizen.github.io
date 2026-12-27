@@ -1,9 +1,16 @@
 # Ep2 — What If You Were Gemini?
 ~3:00 · fully animated (~38 clips) · robot voice (am_puck + robot.py) · hero = same robot, chest heart + backpack light BLUE-VIOLET
 Learns: connected apps, human reviewers, 3-year rule · Blunder: the telescope mistake (real) + spoils a surprise (story)
+Structure: cold open on the blunder (LEARNINGS.md #2), then rewind.
 Tone: simple words, short lines, big emotions. Every line = one feeling.
 
-## 1. EVERYDAY HOOK (0:00–0:20)
+## 0. COLD OPEN — craziest moment first (0:00–0:08) · first frame must work with sound OFF
+(visual, frame 1: robot on a phone screen mid-sentence, Lily screaming with joy, coffee flying out of Maya's hands, cat jumping off the table)
+[hype] "On Saturday, you get a pup—"
+[nope] Beep! Lily screams. Coffee flies. The cat runs. Uh-oh.
+[q] Wait, wait, wait. Let me explain. From the beginning.
+
+## 1. EVERYDAY HOOK (0:08–0:25)
 [hook] It's two a.m. You can't sleep. And you type: "Why is my cat staring at me?"
 [hook] Or: "How do I tell Mom... I broke her favorite cup?"
 [hype] Beep! Hi! That's me. I read all of that.
@@ -38,7 +45,7 @@ Tone: simple words, short lines, big emotions. Every line = one feeling.
 [calm] Next morning. Six-year-old Lily grabs Mom's phone. "Gemini! What's happening on Saturday?"
 [hype] Ooh! I know this! I know this one! Pick me!
 [nope] "On Saturday, you get a pup—" Beep. Wait. Was that... a secret?
-[nope] Lily screams. Maya drops her coffee. The cat runs away. Uh-oh.
+[nope] Yep. That's the moment you saw at the start. Lily screams. Coffee flies. The cat is gone. Uh-oh.
 [calm] Nobody told me it was a surprise! I only know what's in front of me. I don't know what's a secret.
 
 ## 7. WHAT I LEARNED (2:05–2:35) — real facts
