@@ -132,3 +132,5 @@ Hech narsa o'chirilmadi. Takroriylar faqat yopildi yoki unlisted qilindi, ular h
 - Har qism yangi AI, yangi fakt, yangi qovun: bir xil qolip bo'lib qolmasligi uchun.
 - Custom thumbnail API orqali qo'yilmaydi (403: kanal telefon orqali tasdiqlanmagan). Thumbnail qo'lda Studio'da qo'yiladi yoki kanal tasdiqlanadi.
 - Ep1: `Cykt4TKOmLM`, 2026-12-27 ~20:20Z ochiq qilindi (egasi "hozir yukla" dedi).
+- 2026-12-27: egasining aniq ruxsati bilan ("xozir creative combinatorni ochir", "tillar aralashib ketmasin") `GcIM_EH1YVA` "Creative Combinator | Siz meni qidirgandingiz" AI kanalidan o'chirildi: o'zbekcha video ingliz tilidagi kanalga mos emas. Fayli repoda saqlangan: `studio/videos/long/ai/ai_2026-12-25_creative_combinator_v2.mp4`.
+- Qoida: AI va ML kanallari faqat ingliz tilida. O'zbekcha kontent (CC va boshqalar) bu kanallarga yuklanmaydi.
