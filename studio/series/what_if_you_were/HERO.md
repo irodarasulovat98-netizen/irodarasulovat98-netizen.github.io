@@ -24,3 +24,7 @@ No official logos are drawn on the hero.
 - Ep1 ChatGPT: learns how it "thinks" (next-word guessing) and Memory; blunders: fake court cases, tells Sam's secrets to the cousin.
 - Each episode adds one new real fact/lesson the viewer can use, and one new funny mistake. Never reuse a blunder.
 - End line teases next episode + reminds that the robot is still learning.
+
+## Recurring humor (owner, 2026-12-27)
+- People write to the robot "I love you", "will you marry me?", "be my girlfriend". Robot is confused ("What is... marry?").
+- Use in later episodes too (and a full episode later, e.g. why people fall for chatbots). Keep it family-friendly: no sexual content.
