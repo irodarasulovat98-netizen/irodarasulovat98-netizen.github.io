@@ -28,3 +28,8 @@ No official logos are drawn on the hero.
 ## Recurring humor (owner, 2026-12-27)
 - People write to the robot "I love you", "will you marry me?", "be my girlfriend". Robot is confused ("What is... marry?").
 - Use in later episodes too (and a full episode later, e.g. why people fall for chatbots). Keep it family-friendly: no sexual content.
+
+## Every ending (owner, 2026-12-27)
+- Cliffhanger: robot teases tomorrow's adventure with a funny worry ("What could possibly go wrong?") + on-screen "NEXT: …".
+- Then asks for LIKE + SUBSCRIBE in character (Beep/Boop). Viewer must want the next episode.
+- Mood: uplifting, never boring; keep scenes short, a joke or surprise every ~15 s.
