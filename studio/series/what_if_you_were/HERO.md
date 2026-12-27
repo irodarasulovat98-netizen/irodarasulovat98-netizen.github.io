@@ -33,3 +33,10 @@ No official logos are drawn on the hero.
 - Cliffhanger: robot teases tomorrow's adventure with a funny worry ("What could possibly go wrong?") + on-screen "NEXT: …".
 - Then asks for LIKE + SUBSCRIBE in character (Beep/Boop). Viewer must want the next episode.
 - Mood: uplifting, never boring; keep scenes short, a joke or surprise every ~15 s.
+
+## Owner feedback after Ep1 (2026-12-27) — apply from Ep2
+- Ending needs more emotion: "Ooh! Do you know what happens next time?..." — excited, curious, makes viewer wait.
+- Not static pictures: make it MOVE like TOI (animated scenes: blinking/talking face screen, character motion, clips). More, faster scenes.
+- Music and sound effects: keep as in Ep1 (owner liked them).
+- Titles: surprising/amazing ("What If You Were ChatGPT… and Knew Every Secret?").
+- Ep1 published: Cykt4TKOmLM (AI channel), files in ep01/.

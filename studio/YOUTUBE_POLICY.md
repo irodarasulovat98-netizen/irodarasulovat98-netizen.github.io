@@ -125,3 +125,10 @@ Hech narsa o'chirilmadi. Takroriylar faqat yopildi yoki unlisted qilindi, ular h
 - **Unlisted (ML):** SK1c-PivD9g, HsrGeA9YDxw, vGerv8z6n6E, onTUc4BTGk0.
 - **Tavsifi alohida qayta yozildi:** 7 ta Shorts (2-dekabrda bir daqiqada chiqqanlar), 7 Silent Leaks, Still Paying This?.
 - **Ish tartibi:** har bir kanalga haftasiga 1 ta uzun video va 2–3 ta Shorts. Har biri yangi mavzu, haqiqiy test yoki hisob-kitob va boshqa uslub bilan.
+
+## 2026-12-27: "What If You Were…" seriyasi (egasining qarori)
+- AI kanali "TOI" uslubidagi hikoyali seriyaga o'tdi: bosh qahramon robot, har kuni 1 qism (20 soatlik qoida saqlanadi).
+- Bu seriyada ovoz am_adam emas: robot ovozi (Kokoro am_puck + robot effekti), egasi tasdiqlagan. Qoidalar: `studio/series/what_if_you_were/HERO.md`.
+- Har qism yangi AI, yangi fakt, yangi qovun: bir xil qolip bo'lib qolmasligi uchun.
+- Custom thumbnail API orqali qo'yilmaydi (403: kanal telefon orqali tasdiqlanmagan). Thumbnail qo'lda Studio'da qo'yiladi yoki kanal tasdiqlanadi.
+- Ep1: `Cykt4TKOmLM`, 2026-12-27 ~20:20Z ochiq qilindi (egasi "hozir yukla" dedi).
