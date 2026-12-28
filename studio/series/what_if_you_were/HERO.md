@@ -40,3 +40,8 @@ No official logos are drawn on the hero.
 - Music and sound effects: keep as in Ep1 (owner liked them).
 - Titles: surprising/amazing ("What If You Were ChatGPT… and Knew Every Secret?").
 - Ep1 published: Cykt4TKOmLM (AI channel), files in ep01/.
+
+## Voice v2 (owner: "endi juda idealniy", 2026-12-28) — use for every episode from Ep2
+- Gemini TTS `gemini-2.5-flash-preview-tts`, voice **Puck**, acting prompt "tiny, cute, super curious cartoon robot… BIG emotions… amazed on Whoa/Wow/Ooh…" (ep02/gvoice.py),
+  then robot.py effect, then atempo 1.12.
+- "Beep/Boop" are NEVER spoken: replaced by robot signal tones (ep02/beepify.md).
