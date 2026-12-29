@@ -16,3 +16,12 @@ Their study: 3,098 AI-cartoon Shorts, 47 channels. Our own takeaways (their numb
 7. Recipe, not copy: own characters, ideas, voice — mass-produced template copies don't get paid (matches YOUTUBE_POLICY.md).
 8. Claim in the video (UNVERIFIED, check official YPP page before relying on it): from 2027-02-01 higher Shorts thresholds;
    long videos are the safer way to earn. → Keep long episodes + cut a Short from each episode's cold open.
+
+## greenfroglabs "15 Creative Video Ideas" (read 2026-12-29)
+- Agency blog. Many of its numbers cannot be checked or look made-up (e.g. "Chipotle 240M views per earnings call"). **Take the formats, not the numbers.**
+- Useful for us:
+  - **Myth-busting** inside an episode: the robot believes a myth and then learns the truth. A myth/debunk title.
+  - **Reaction:** the robot reacts to real AI news and to viewer comments. Comments become the next episode → more comments.
+  - **Mini-documentary feel**, 3–8 min story, not a product pitch: this is what our series already is.
+  - **Recap/highlight reel:** a weekly "Robot's best blunders" compilation Short.
+  - **Twist a trend** (quote from Jenny Hoyos): keep the trend and change one element.
