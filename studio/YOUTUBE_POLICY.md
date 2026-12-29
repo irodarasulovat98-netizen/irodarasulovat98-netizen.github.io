@@ -134,3 +134,9 @@ Hech narsa o'chirilmadi. Takroriylar faqat yopildi yoki unlisted qilindi, ular h
 - Ep1: `Cykt4TKOmLM`, 2026-12-27 ~20:20Z ochiq qilindi (egasi "hozir yukla" dedi).
 - 2026-12-27: egasining aniq ruxsati bilan ("xozir creative combinatorni ochir", "tillar aralashib ketmasin") `GcIM_EH1YVA` "Creative Combinator | Siz meni qidirgandingiz" AI kanalidan o'chirildi: o'zbekcha video ingliz tilidagi kanalga mos emas. Fayli repoda saqlangan: `studio/videos/long/ai/ai_2026-12-25_creative_combinator_v2.mp4`.
 - Qoida: AI va ML kanallari faqat ingliz tilida. O'zbekcha kontent (CC va boshqalar) bu kanallarga yuklanmaydi.
+
+## 2026-12-29 — Ep1 Shorts (owner: "eng tez fursatda joyla, marry me bugun")
+- Uploaded (AI channel, scheduled, 20 h apart): `y_KeCOE2tJM` "Will You Marry Me?" 2026-12-29 22:23Z · `SoS68UHVOuY` "What Do You Know About Me?" 2026-12-30 19:41Z · `zKtIxMdOz-g` "Cost a Lawyer $5,000" 2026-12-31 16:52Z.
+- Marry-me could not go out right away: `BrFKludMYiE` went public 2026-12-29 02:17Z, so 22:23Z is the first slot that keeps the 20 h rule.
+- Old videos moved later (owner approved): `ppxE13kuAUU` → 2027-01-08 03:17Z; `49YmIKOlPrA` (same lawyer topic as the Short) → 2027-01-11 02:38Z.
+- YouTube rejects descriptions that contain `<` or `>` (invalidDescription).
