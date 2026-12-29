@@ -140,3 +140,7 @@ Hech narsa o'chirilmadi. Takroriylar faqat yopildi yoki unlisted qilindi, ular h
 - Marry-me could not go out right away: `BrFKludMYiE` went public 2026-12-29 02:17Z, so 22:23Z is the first slot that keeps the 20 h rule.
 - Old videos moved later (owner approved): `ppxE13kuAUU` → 2027-01-08 03:17Z; `49YmIKOlPrA` (same lawyer topic as the Short) → 2027-01-11 02:38Z.
 - YouTube rejects descriptions that contain `<` or `>` (invalidDescription).
+
+## 2026-12-29 — Separate schedules (owner: "uzun videoni shorts jadvaliga aloqasi yoq, alohida jadval")
+- The 20 h rule applies **within each track**: Shorts ↔ Shorts at least 20 h apart; long ↔ long at least 20 h apart.
+- A Short and a long video may come out on the same day, but never at the same time: keep **at least 4 h** between them, with different random minutes.
