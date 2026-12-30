@@ -45,3 +45,6 @@ No official logos are drawn on the hero.
 - Gemini TTS `gemini-2.5-flash-preview-tts`, voice **Puck**, acting prompt "tiny, cute, super curious cartoon robot… BIG emotions… amazed on Whoa/Wow/Ooh…" (ep02/gvoice.py),
   then robot.py effect, then atempo 1.12.
 - "Beep/Boop" are NEVER spoken: replaced by robot signal tones (ep02/beepify.md).
+
+## Script guide
+Every episode script is written through `SCRIPT_GUIDE.md` (6 stages, from the owner's youtube-story-agent).
