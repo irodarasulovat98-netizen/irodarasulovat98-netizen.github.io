@@ -25,3 +25,16 @@ Their study: 3,098 AI-cartoon Shorts, 47 channels. Our own takeaways (their numb
   - **Mini-documentary feel**, 3–8 min story, not a product pitch: this is what our series already is.
   - **Recap/highlight reel:** a weekly "Robot's best blunders" compilation Short.
   - **Twist a trend** (quote from Jenny Hoyos): keep the trend and change one element.
+
+## TOI visual style (from thumbnails and frames, 2026-12-31). Style and genre only, not a copy
+- **Hero:** a very simple shape (white egg-like head, minimal face, always a blue hoodie). Easy to keep identical in every frame. Ours: robot with a face screen whose expressions change.
+- **Video:** flat 2D cartoon characters with thin dark outlines placed on **bright 3D "toy/game" backgrounds** with soft daylight, saturated pastel colours and a simple modern town/home/school.
+- **Motion:** limited. Walks, poses, blinks, camera pans and zooms, quick cuts. Few full animations, but **every 3–5 s something changes**.
+- **Thumbnail:** an ultra-saturated AI illustration.
+  - The hero shows an exaggerated emotion (sweat drop, tongue out, sly smirk) plus 1–2 reacting side characters.
+  - The key prop is shown huge (1000 KG, $, wifi).
+  - Text: 1–3 words, yellow/white Anton-like, thick black outline, arrows.
+- **Production plan for us (hybrid):**
+  - **Robot as a rigged puppet** (head, body, arms, legs, screen-face expressions) animated in our own code: free and always on-model.
+  - **AI backgrounds** in "bright 3D toon diorama" style.
+  - **AI video clips** (Veo/Flow or WaveSpeed) only for 3–5 big action moments per episode.
