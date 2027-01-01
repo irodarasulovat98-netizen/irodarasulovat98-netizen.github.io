@@ -538,6 +538,127 @@ def timeline():
     return list(zip(st, en))
 
 
+# ---- TOI-style shot grammar ---------------------------------------------
+# Each shot is cut into camera set-ups: (fraction, zoom, focus, opts)
+# opts: to=(x,y) / zto=z  -> camera moves (pan, track, crane) during the set-up
+#       rot=deg           -> dutch / low-high angle tilt
+#       fg='ots_hair:<hex>' | 'ots_robot' | 'pov' | 'pov_kid' -> foreground layer
+#       whip=1            -> whip-pan smear into the set-up
+W0 = (0, 1.0, (960, 540), {})
+def C(f, z, p, **o): return (f, z, p, o)
+HAIR = {'woman': '2b1d14:2ec4b6:', 'maya': '6b3f1f:8a6cff:1', 'grandma': 'd9dde6:c9a7ff:1', 'man': '1f1a17:ff9f43:'}
+CUTS = {
+ 0: [C(0, 1.15, (700, 560), to=(1100, 540)), C(0.12, 4.0, (900, 735), rot=-7, whip=1), C(0.27, 1.0, (960, 540)),
+     C(0.55, 2.4, (560, 720), rot=6, zto=2.7), C(0.76, 2.2, (1400, 480), rot=-5)],
+ 1: [C(0, 1.25, (960, 560), fg='pov'), C(0.45, 2.0, (960, 335), fg='pov', zto=2.3)],
+ 2: [C(0, 1.1, (700, 560), to=(1100, 600)), C(0.3, 2.4, (1250, 700), fg='ots_hair:' + HAIR['woman'], zto=2.7),
+     C(0.55, 2.4, (760, 505), rot=4), C(0.78, 3.6, (1327, 763), zto=4.2)],
+ 3: [W0, C(0.3, 3.0, (790, 710), rot=-9), C(0.58, 2.4, (900, 514), zto=2.8)],
+ 4: [C(0, 1.4, (960, 700), rot=5, zto=1.1, to=(960, 540)), C(0.5, 2.0, (960, 330), fg='pov', whip=1)],
+ 5: [W0, C(0.2, 2.6, (960, 690), to=(960, 620)), C(0.45, 1.0, (960, 540), rot=-4), C(0.7, 2.2, (960, 422), rot=6)],
+ 6: [C(0, 3.0, (960, 762), zto=1.0, to=(960, 540))],
+ 7: [C(0, 1.9, (230, 740), to=(1750, 740))],
+ 8: [W0, C(0.25, 2.4, (1050, 560), fg='ots_robot'), C(0.5, 2.2, (620, 691), rot=-5), C(0.75, 1.0, (960, 540))],
+ 9: [C(0, 1.3, (800, 640), to=(900, 600)), C(0.5, 2.2, (700, 645), rot=5)],
+ 10: [W0, C(0.35, 2.4, (960, 560), fg='ots_robot'), C(0.65, 1.7, (960, 470), rot=-6)],
+ 11: [C(0, 1.0, (960, 540), zto=1.15), C(0.5, 1.8, (1100, 440), fg='ots_robot')],
+ 12: [C(0, 2.6, (480, 626), rot=10, whip=1), C(0.35, 1.0, (960, 540)), C(0.6, 1.8, (1000, 430), rot=-6)],
+ 13: [C(0, 1.6, (400, 300), to=(1150, 720)), C(0.45, 2.4, (1650, 618), rot=8), C(0.75, 3.0, (160, 898))],
+ 14: [C(0, 2.3, (960, 430), rot=-6, to=(1000, 430)), C(0.6, 1.2, (960, 560), rot=4)],
+ 15: [C(0, 1.0, (960, 540), zto=1.1), C(0.4, 2.6, (960, 487)), C(0.7, 3.0, (1040, 660), rot=-6)],
+ 16: [W0, C(0.3, 1.9, (1030, 620), fg='ots_hair:' + HAIR['maya']), C(0.7, 2.4, (380, 507), rot=4)],
+ 17: [C(0, 1.4, (960, 600), rot=-8, to=(900, 560)), C(0.5, 2.2, (420, 780), whip=1), C(0.75, 1.0, (960, 540), rot=5)],
+ 18: [W0, C(0.3, 2.6, (960, 700), zto=3.0), C(0.6, 2.2, (960, 462), rot=-5)],
+ 19: [C(0, 1.1, (960, 560), to=(980, 520)), C(0.35, 3.0, (1000, 700), rot=7), C(0.65, 2.4, (960, 518))],
+ 20: [C(0, 2.0, (960, 460), rot=-8), C(0.5, 2.0, (960, 460), rot=8)],
+ 21: [W0, C(0.35, 3.2, (1010, 650), rot=-6), C(0.65, 2.6, (900, 523))],
+ 22: [C(0, 1.75, (740, 500), fg='ots_hair:' + HAIR['grandma']), C(0.55, 2.2, (760, 422), rot=4)],
+ 23: [C(0, 3.2, (1000, 760), rot=-6), C(0.35, 1.3, (900, 600), to=(500, 600))],
+ 24: [C(0, 1.3, (960, 540), fg='pov_kid'), C(0.5, 2.0, (960, 300), fg='pov_kid', rot=-5)],
+ 25: [C(0, 1.3, (960, 540), fg='pov_kid'), C(0.35, 2.4, (960, 335), zto=2.8), C(0.65, 4.2, (960, 325), rot=4)],
+ 26: [C(0, 2.4, (1350, 693), rot=-8), C(0.3, 2.6, (760, 560), zto=3.0), C(0.55, 1.0, (960, 540)),
+      C(0.8, 2.0, (1500, 500), whip=1)],
+ 27: [C(0, 1.2, (960, 540), zto=1.0), C(0.5, 2.2, (960, 620))],
+ 28: [C(0, 1.0, (960, 540), zto=1.3, to=(960, 500)), C(0.55, 2.4, (960, 493), zto=2.8)],
+ 29: [C(0, 1.0, (960, 540), to=(1100, 540)), C(0.4, 2.0, (960, 640), fg='ots_hair:' + HAIR['man']), C(0.7, 2.4, (1540, 681), rot=5)],
+ 30: [C(0, 1.6, (620, 560), rot=-5), C(0.55, 2.2, (1410, 540))],
+ 31: [C(0, 2.4, (520, 681), to=(1321, 700), zto=1.2)],
+ 32: [C(0, 1.2, (960, 540), rot=-4), C(0.5, 2.8, (960, 432), rot=4)],
+ 33: [W0, C(0.4, 2.4, (1500, 360), rot=-5), C(0.7, 2.2, (620, 660), fg='ots_robot')],
+ 34: [C(0, 2.0, (620, 540)), C(0.6, 2.2, (1550, 480), whip=1)],
+ 35: [C(0, 1.0, (960, 540), zto=1.1), C(0.35, 2.6, (980, 700), rot=5), C(0.65, 2.6, (560, 738), rot=-4)],
+ 36: [W0, C(0.4, 2.4, (760, 335), rot=6), C(0.7, 2.4, (1282, 804), rot=-5)],
+ 37: [C(0, 1.0, (900, 560), zto=1.4, to=(1300, 520))],
+ 38: [C(0, 1.6, (300, 500), to=(1600, 500)), C(0.6, 2.6, (960, 741), rot=-7)],
+ 39: [C(0, 1.0, (960, 540), zto=1.2), C(0.35, 2.4, (960, 549), rot=-6), C(0.7, 4.0, (960, 791), zto=4.6)],
+ 40: [W0, C(0.5, 2.2, (1440, 560), rot=-4)],
+}
+
+
+def cut_at(i, t, Tt):
+    cs = CUTS.get(i)
+    if not cs:
+        return None
+    u = t / max(Tt, 0.1)
+    k = max(j for j, cd in enumerate(cs) if cd[0] <= u)
+    a = cs[k][0]; b = cs[k + 1][0] if k + 1 < len(cs) else 1.0
+    v = T.ease((u - a) / max(b - a, 1e-3))
+    f, z0, p0, o = cs[k]
+    z1 = o.get('zto', z0 * 1.05)
+    p1 = o.get('to', p0)
+    z = z0 + (z1 - z0) * v
+    fx = p0[0] + (p1[0] - p0[0]) * v; fy = p0[1] + (p1[1] - p0[1]) * v
+    rot = o.get('rot', 0)
+    zc = z * (1 + abs(math.sin(math.radians(rot))) * 0.9)   # cover corners when tilted
+    fx = min(max(fx, 960 / zc), 1920 - 960 / zc)
+    fy = min(max(fy, 540 / zc), 1080 - 540 / zc)
+    whip = o.get('whip', 0) and (t - a * Tt) < 0.14
+    return zc, fx, fy, rot, o.get('fg'), (t - a * Tt) if whip else None
+
+
+def fg_layer(c, kind, t):
+    """Foreground elements in screen space: they put the viewer inside the scene."""
+    if not kind:
+        return
+    if kind.startswith('ots_hair'):
+        _, hx, shirt, bun = (kind.split(':') + ['', '', ''])[:4]
+        hair = rgb(hx); shirt = rgb(shirt) if shirt else rgb('7a6cff')
+        c.save(); c.translate(-40 + 6 * math.sin(t * 1.3), 10 * math.sin(t * 0.9))
+        T.t_rrect(c, -260, 860, 980, 520, 230, shirt, T.LW * 1.6)             # shoulder
+        T.t_ellipse(c, 560, 770, 46, 70, T.SKIN[0], T.LW * 1.4, hi=False)   # ear
+        T.t_ellipse(c, 250, 740, 330, 350, hair, T.LW * 1.6)                  # back of head
+        if bun:
+            T.t_ellipse(c, 260, 360, 120, 105, hair, T.LW * 1.6)
+        c.set_source_rgba(1, 1, 1, 0.18); c.set_line_width(14)
+        for k in range(3):
+            c.new_path(); c.arc(250, 760, 230 - k * 60, math.pi * 1.15, math.pi * 1.55); c.stroke()
+        c.restore()
+    elif kind == 'ots_robot':
+        c.save(); c.translate(6 * math.sin(t * 1.3), 0)
+        T.t_ellipse(c, 230, 880, 360, 350, T.WHITE, T.LW * 1.6)
+        T.t_rrect(c, 555, 740, 80, 230, 34, T.ORANGE, T.LW * 1.6, hi=False)
+        T.t_rrect(c, 110, 515, 240, 80, 34, T.ORANGE, T.LW * 1.6, hi=False)
+        c.restore()
+    elif kind.startswith('pov'):
+        skin = T.SKIN[0] if kind == 'pov' else rgb('ffc9a3')
+        sway = 8 * math.sin(t * 1.7)
+        for side in (-1, 1):
+            x = 960 + side * 420; y = 1080 + 40 + sway
+            c.save(); c.translate(x, y); c.rotate(side * -0.35)
+            T.t_rrect(c, -110, -330, 220, 420, 90, skin)
+            T.t_rrect(c, -side * 60 - 40, -400, 80, 190, 40, skin)   # thumb over the phone edge
+            c.restore()
+
+
+def whip_paint(c, pat, k):
+    """Horizontal smear for a whip pan: several shifted, faded copies."""
+    amt = (1 - k / 0.14) * 160
+    for j in range(6):
+        c.save(); c.translate(-amt * (j / 5 - 0.5), 0)
+        c.set_source(pat); c.paint_with_alpha(0.28 if j else 1.0)
+        c.restore()
+
+
 def render_frame(tg, W, H, tl):
     for i, (a, b) in enumerate(tl):
         if a <= tg < b:
@@ -556,8 +677,20 @@ def render_frame(tg, W, H, tl):
     sh = cam.get('shake', 0)
     dx = math.sin(tg * 53) * sh + math.sin(tg * 31) * sh * 0.6
     dy = math.cos(tg * 47) * sh
-    c.translate(fx + dx, fy + dy); c.scale(z, z); c.translate(-fx, -fy)
-    c.set_source(pat); c.paint()
+    cc = cut_at(i, t, Tt)
+    if cc:
+        z, fx, fy, rot, fg, whip = cc
+        c.save()
+        c.translate(960 + dx, 540 + dy); c.rotate(math.radians(rot)); c.scale(z, z); c.translate(-fx, -fy)
+        if whip is not None:
+            whip_paint(c, pat, whip)
+        else:
+            c.set_source(pat); c.paint()
+        c.restore()
+        fg_layer(c, fg, tg)
+    else:
+        c.translate(fx + dx, fy + dy); c.scale(z, z); c.translate(-fx, -fy)
+        c.set_source(pat); c.paint()
     return surf
 
 
