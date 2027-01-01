@@ -26,7 +26,7 @@ inline float sdHeart2(float x, float y) {  // iq heart, tip at (0,0), top ~ y=1
 
 // ---- performance (frames, 24 fps; on twos except the hop) -----------------
 constexpr int LAST = 131;
-inline int stepped(int f) { return (f >= 86 && f <= 100) ? f : (f & ~1); }
+inline int stepped(int f) { return f; }   // every frame exposed: smooth, clear motion
 struct Track {
     std::vector<std::pair<float, float>> k;
     Track(std::initializer_list<std::pair<float, float>> l) : k(l) {}
@@ -37,23 +37,26 @@ struct Track {
         return k.back().second;
     }
 };
-const Track tTilt{{0, 0}, {20, 0}, {26, 0.18f}, {36, 0.22f}, {44, -0.06f}, {80, -0.04f}, {86, 0}, {131, 0.08f}};
-const Track tNod{{0, 0.12f}, {18, 0.12f}, {24, -0.1f}, {32, -0.08f}, {44, 0.02f}, {86, 0.0f}, {90, 0.08f}, {96, -0.06f}, {104, 0}, {131, 0}};
-const Track tYaw{{0, -0.25f}, {18, -0.25f}, {26, 0.0f}, {131, 0.05f}};
-const Track tBlink{{0, 1}, {8, 1}, {10, 0.08f}, {12, 1}, {60, 1}, {62, 0.08f}, {64, 1}, {120, 1}, {122, 0.08f}, {124, 1}, {131, 1}};
-const Track tEye{{0, 0.85f}, {20, 0.85f}, {26, 1.35f}, {40, 1.3f}, {46, 1.0f}, {131, 1.0f}};       // eye scale (surprise)
-const Track tWow{{0, 0}, {22, 0}, {26, 1}, {40, 1}, {46, 0}, {131, 0}};                              // O mouth
-const Track tHappy{{0, 0}, {84, 0}, {88, 1}, {112, 1}, {118, 0}, {131, 0}};                          // ^ ^ eyes
-const Track tArmA{{0, 0.22f}, {40, 0.22f}, {48, 1.9f}, {80, 1.9f}, {86, 0.5f}, {100, 0.9f}, {110, 0.22f}, {131, 0.22f}};
-const Track tWaveAmp{{0, 0}, {46, 0}, {50, 1}, {76, 1}, {80, 0}, {131, 0}};
-const Track tHop{{0, 0}, {86, 0}, {88, -0.06f}, {90, -0.07f}, {93, 0.22f}, {96, 0.26f}, {98, 0.12f}, {100, -0.05f}, {103, 0.01f}, {106, 0}, {131, 0}};
-const Track tHeart{{0, 0.6f}, {20, 0.6f}, {26, 1.6f}, {34, 1.0f}, {86, 1.0f}, {92, 1.8f}, {104, 1.0f}, {131, 1.0f}};
+const Track tTilt{{0, 0}, {16, 0.05f}, {26, -0.12f}, {34, 0.2f}, {44, 0.15f}, {52, -0.15f}, {60, 0.15f}, {68, -0.15f}, {76, 0.12f}, {82, 0}, {131, 0.06f}};
+const Track tNod{{0, 0.05f}, {16, 0.05f}, {20, 0.18f}, {25, -0.2f}, {32, -0.12f}, {40, 0.15f}, {46, 0.0f}, {80, 0.0f}, {84, 0.15f}, {92, -0.15f}, {104, 0.18f}, {112, -0.05f}, {131, 0}};
+const Track tYaw{{0, -0.55f}, {16, -0.55f}, {23, 0.08f}, {27, -0.04f}, {32, 0}, {131, 0}};
+const Track tBlink{{0, 1}, {8, 1}, {10, 0.06f}, {12, 1}, {64, 1}, {66, 0.06f}, {68, 1}, {126, 1}, {128, 0.06f}, {130, 1}, {131, 1}};
+const Track tEye{{0, 0.9f}, {20, 0.9f}, {24, 1.45f}, {36, 1.35f}, {44, 1.0f}, {131, 1.0f}};
+const Track tWow{{0, 0}, {21, 0}, {24, 1}, {36, 1}, {42, 0}, {131, 0}};
+const Track tHappy{{0, 0}, {44, 0}, {48, 1}, {78, 1}, {82, 0}, {100, 0}, {104, 1}, {131, 1}};
+const Track tArmA{{0, 0.2f}, {20, 0.2f}, {24, 0.9f}, {34, 0.4f}, {42, 0.2f}, {48, 2.0f}, {78, 2.0f}, {84, 0.35f}, {88, 0.0f}, {94, 2.6f}, {104, 2.4f}, {110, 2.55f}, {131, 2.55f}};
+const Track tArmL{{0, 0.2f}, {20, 0.2f}, {24, 0.9f}, {34, 0.4f}, {42, 0.2f}, {84, 0.35f}, {88, 0.0f}, {94, 2.6f}, {104, 2.4f}, {110, 2.55f}, {131, 2.55f}};
+const Track tWaveAmp{{0, 0}, {48, 0}, {52, 1}, {74, 1}, {78, 0}, {131, 0}};
+const Track tHop{{0, 0}, {18, 0}, {21, -0.05f}, {25, 0.12f}, {28, 0.0f}, {30, -0.03f}, {33, 0}, {80, 0}, {85, -0.09f}, {87, -0.1f}, {92, 0.38f}, {95, 0.42f}, {98, 0.3f}, {101, -0.08f}, {104, 0.01f}, {107, 0}, {131, 0}};
+const Track tSpin{{0, 0}, {87, 0}, {100, 6.2832f}, {131, 6.2832f}};
+const Track tLean{{0, 0}, {20, 0}, {25, -0.12f}, {32, 0.04f}, {40, 0}, {131, 0}};
+const Track tHeart{{0, 0.7f}, {20, 0.7f}, {24, 1.6f}, {34, 1.0f}, {86, 1.0f}, {95, 1.8f}, {108, 1.2f}, {131, 1.2f}};
 
 enum { M_SKY, M_FLOOR, M_WALL, M_WHITE, M_ORANGE, M_DARK, M_GREY, M_SCREEN, M_HEART, M_STAR };
 
 struct Print { V c, t1, t2; float rho, depth, amp, lambda; };
 static float prints(V p, const std::vector<Print> &ps, float &ridge) {
-    float d = 0.006f * vnoise(p * 3.3f) + 0.003f * vnoise(p * 7.4f + V(5, 2, 9));
+    float d = 0;
     ridge = 0;
     for (const Print &pr : ps) {
         V q = p - pr.c; float r2 = dot(q, q) / (pr.rho * pr.rho);
@@ -65,23 +68,24 @@ static float prints(V p, const std::vector<Print> &ps, float &ridge) {
     return d;
 }
 
-struct Hit { int mat = M_SKY; V local; float ridge = 0; };
+struct Hit { int mat = M_SKY; V local; float ridge = 0; V col; };
 
 struct Robot {
-    float f, tilt, nod, yaw, blink, eye, wow, happy, armA, wave, hop, heart, squash;
+    float f, tilt, nod, yaw, blink, eye, wow, happy, armA, armL, wave, hop, heart, squash, spin, lean, sway;
     V heartCol;
     std::vector<Print> ps, floorPs;
     V headPivot;
 
     void pose(float fr) {
         f = fr; tilt = tTilt(fr); nod = tNod(fr); yaw = tYaw(fr); blink = tBlink(fr); eye = tEye(fr);
-        wow = tWow(fr); happy = tHappy(fr); armA = tArmA(fr); wave = tWaveAmp(fr) * std::sin((fr - 46) * 0.55f);
+        wow = tWow(fr); happy = tHappy(fr); armA = tArmA(fr); armL = tArmL(fr); wave = tWaveAmp(fr) * std::sin((fr - 48) * 0.6f);
+        spin = tSpin(fr); lean = tLean(fr); sway = 0.07f * tWaveAmp(fr) * std::sin((fr - 48) * 0.3f);
         hop = tHop(fr) + 0.012f * std::sin(fr * 0.2f);
-        squash = hop < 0 ? 1 + hop * 1.6f : 1 - 0.0f;   // crouch squashes
+        squash = hop < 0 ? 1 + hop * 1.8f : 1 + std::min(0.08f, hop * 0.25f);   // squash and stretch
         heart = tHeart(fr) * (0.9f + 0.1f * std::sin(fr * 0.5f));
         headPivot = V(0, 1.0f, 0);
         auto mk = [&](V c, V n, float roll, float rho) { Frame F = frameFrom(n, roll); ps.push_back({c, F.u, F.w, rho, 0.006f, 0.0011f, 0.02f}); };
-        ps.clear();
+        ps.clear(); if (true) { floorPs.clear(); return; }
         mk(V(-0.3f, 1.78f, 0.35f), V(-0.4f, 0.7f, 0.5f), 0.3f, 0.17f);
         mk(V(0.42f, 1.6f, 0.2f), V(0.8f, 0.3f, 0.4f), 1.4f, 0.15f);
         mk(V(0.2f, 0.72f, 0.28f), V(0.3f, 0, 1), 2.1f, 0.13f);
@@ -90,7 +94,7 @@ struct Robot {
         for (int i = 0; i < 5; ++i) { Frame F = frameFrom(V(0, 1, 0), i * 1.3f); floorPs.push_back({V(-1.6f + i * 0.9f, 0, 0.6f + 0.5f * hash1(i)), F.u, F.w, 0.3f, 0.012f, 0.002f, 0.03f}); }
     }
     // body space: hop + squash around the floor
-    V bodyP(V p) const { V q = p - V(0, std::max(0.f, hop), 0); q.y /= squash; return q; }
+    V bodyP(V p) const { V q = p - V(0, std::max(0.f, hop), 0); q = rotY(q, -spin); q = rotZ(q, -sway); q = rotX(q, -lean); q.y /= squash; return q; }
     V headLocal(V q) const {  // from body space
         V r = q - headPivot;
         r = rotY(r, -yaw); r = rotX(r, -nod); r = rotZ(r, -tilt);
@@ -149,14 +153,30 @@ struct Robot {
         float room = smin(fl, wall, 1.2f);
         float best = room;
         if (hit) { hit->mat = wall < fl - 0.3f ? M_WALL : M_FLOOR; hit->local = p; hit->ridge = rid; }
-        // floating clay stars on the wall
-        for (int i = 0; i < 6; ++i) {
-            V c(-2.6f + i * 1.05f, 1.5f + 0.7f * hash1(i * 3 + 1) + 0.05f * std::sin(f * 0.1f + i), -2.35f);
+        // bright toy props: balls, blocks, floating balloons
+        struct Prop { int kind; V c; V sz; V col; };
+        static const Prop props[] = {
+            {0, V(-1.55f, 0.32f, -0.6f), V(0.32f, 0, 0), V(0.95f, 0.15f, 0.2f)},
+            {0, V(1.65f, 0.24f, -0.3f), V(0.24f, 0, 0), V(0.15f, 0.45f, 1.0f)},
+            {0, V(2.0f, 0.15f, 0.55f), V(0.15f, 0, 0), V(0.25f, 0.85f, 0.3f)},
+            {1, V(-2.0f, 0.22f, 0.35f), V(0.22f, 0.22f, 0.22f), V(0.6f, 0.25f, 0.95f)},
+            {1, V(-2.02f, 0.62f, 0.33f), V(0.18f, 0.18f, 0.18f), V(1.0f, 0.8f, 0.1f)},
+            {1, V(-1.3f, 0.16f, 0.75f), V(0.16f, 0.16f, 0.16f), V(0.1f, 0.8f, 0.85f)},
+            {2, V(-1.0f, 2.3f, -1.6f), V(0.22f, 0.28f, 0.22f), V(1.0f, 0.35f, 0.6f)},
+            {2, V(1.2f, 2.5f, -1.8f), V(0.2f, 0.26f, 0.2f), V(1.0f, 0.75f, 0.1f)},
+            {2, V(2.3f, 2.1f, -1.5f), V(0.18f, 0.24f, 0.18f), V(0.3f, 0.6f, 1.0f)},
+        };
+        int pi = 0;
+        for (const Prop &pr : props) {
+            V c = pr.c;
+            if (pr.kind == 2) c.y += 0.06f * std::sin(f * 0.09f + pi * 1.7f);
             V q = p - c;
-            if (len(q) - 0.2f > best) continue;
-            float ang = std::atan2(q.y, q.x) + f * 0.02f * (i % 2 ? 1 : -1), r = std::sqrt(q.x * q.x + q.y * q.y);
-            float star = std::max(r - (0.11f + 0.05f * std::cos(5 * ang)), std::fabs(q.z) - 0.03f) - 0.02f;
-            if (star < best) { best = star; if (hit) hit->mat = M_STAR; }
+            float dp;
+            if (pr.kind == 0) dp = len(q) - pr.sz.x;
+            else if (pr.kind == 1) dp = sdRoundBox(rotY(q, 0.4f * pi), pr.sz, 0.05f);
+            else dp = std::min(sdEllipsoid(q, pr.sz), sdCapsule(q, V(0, -pr.sz.y, 0), V(0.05f * std::sin(pi + 0.f), -pr.sz.y - 0.8f, 0), 0.006f));
+            if (dp < best) { best = dp; if (hit) { hit->mat = M_STAR; hit->col = pr.col; hit->local = q; } }
+            ++pi;
         }
         V q = bodyP(p);
         if (len(q - V(0, 0.95f, 0)) - 1.6f > best) return best;
@@ -191,8 +211,8 @@ struct Robot {
         float dk1, o1, dk2, o2;
         float up01 = sstep(0.3f, 1.9f, armA);
         float armR = arm(q, 1, armA, 0.15f + up01 * (0.2f + 0.45f * wave), dk1, o1);
-        float armL = arm(q, -1, 0.22f + 0.1f * std::max(0.f, hop) * 3, 0.15f, dk2, o2);
-        white = std::min(white, std::min(armR, armL));
+        float armL2 = arm(q, -1, armL, 0.15f + 0.2f * sstep(0.3f, 2.f, armL), dk2, o2);
+        white = std::min(white, std::min(armR, armL2));
         dark = std::min(dark, std::min(dk1, dk2));
         orange = std::min(orange, std::min(o1, o2));
         // legs and boots
@@ -247,8 +267,8 @@ struct Robot {
 
 // ---------------------------------------------------------------- render ----
 const V KEY = norm(V(-0.5f, 0.85f, 0.6f));
-const V KEYC(0.85f, 0.78f, 0.66f);
-static V skyC(V rd) { return mix(V(0.98f, 0.84f, 0.62f), V(0.5f, 0.78f, 0.86f), clamp01(rd.y + 0.5f)); }
+const V KEYC(1.0f, 0.93f, 0.82f);
+static V skyC(V rd) { return mix(V(1.0f, 0.7f, 0.75f), V(0.55f, 0.5f, 1.0f), clamp01(rd.y + 0.5f)); }
 
 static float shadow(const Robot &r, V o, V d) {
     float res = 1, t = 0.01f;
@@ -282,19 +302,23 @@ static Px shadePx(const Robot &r, V ro, V rd) {
             V alb; float spec = 0.12f, pw = 30; float em = 0;
             V col;
             switch (h.mat) {
-            case M_WHITE: alb = V(0.86f, 0.86f, 0.88f); break;
-            case M_ORANGE: alb = V(0.92f, 0.32f, 0.06f); break;
-            case M_DARK: alb = V(0.12f, 0.12f, 0.14f); spec = 0.2f; break;
+            case M_WHITE: alb = V(0.9f, 0.91f, 0.95f); spec = 0.55f; pw = 70; break;
+            case M_ORANGE: alb = V(1.0f, 0.36f, 0.04f); spec = 0.55f; pw = 70; break;
+            case M_DARK: alb = V(0.1f, 0.1f, 0.13f); spec = 0.5f; pw = 60; break;
             case M_GREY: alb = V(0.52f, 0.56f, 0.62f); spec = 0.3f; pw = 60; break;
-            case M_FLOOR: alb = V(0.95f, 0.62f, 0.25f) * (0.94f + 0.06f * vnoise(p * 9.f)); break;
-            case M_WALL: alb = V(0.18f, 0.6f, 0.72f); break;
-            case M_STAR: alb = V(1.0f, 0.82f, 0.25f); break;
+            case M_FLOOR: { float rr = len(V(p.x, 0, p.z - 0.2f)); alb = ((int)std::floor(rr * 2.2f) % 2) ? V(1.0f, 0.78f, 0.22f) : V(1.0f, 0.62f, 0.2f); spec = 0.25f; pw = 40; break; }
+            case M_WALL: alb = mix(V(1.0f, 0.5f, 0.7f), V(0.45f, 0.3f, 0.95f), clamp01((p.y - 0.3f) / 3.f)); spec = 0.05f; break;
+            case M_STAR: alb = h.col; spec = 0.8f; pw = 90; break;
             case M_HEART: alb = V(0, 0, 0); break;
             case M_SCREEN: alb = V(0.012f, 0.015f, 0.025f); spec = 1.2f; pw = 400; break;
             }
-            alb = alb * (0.92f + 0.08f * clamp01(0.5f + 0.5f * h.ridge));   // clay print valleys
             col = alb * (KEYC * (wrap * sh) + amb * ao) + V(0.1f, 0.05f, 0.02f) * alb * (1 - clamp01(ndl)) * ao;
             col += V(1, 0.97f, 0.92f) * (std::pow(clamp01(dot(n, hv)), pw) * spec * (0.3f + 0.7f * fres + 0.5f) * sh);
+            if (h.mat != M_SCREEN && h.mat != M_FLOOR && h.mat != M_WALL) {
+                V rr = rd - n * (2 * dot(rd, n));
+                col += skyC(rr) * (spec * 0.25f * (0.2f + 0.8f * fres)) * ao;
+                col += V(0.6f, 0.75f, 1.0f) * (0.5f * std::pow(1 - clamp01(dot(n, -rd)), 3.f) * clamp01(dot(n, norm(V(0.8f, 0.4f, -0.5f))) + 0.3f)) * ao;
+            }
             if (h.mat == M_SCREEN) {
                 V rr = rd - n * (2 * dot(rd, n));
                 col += skyC(rr) * (0.05f + 0.6f * fres) * ao;
@@ -323,9 +347,9 @@ int main(int argc, char **argv) {
     std::string out = argv[5];
     V heartCol = argc >= 9 ? V(atof(argv[6]), atof(argv[7]), atof(argv[8])) : V(0.3f, 1.0f, 0.45f);
     std::filesystem::create_directories(out);
-    V ro(0.35f, 1.15f, 4.3f), ta(0.05f, 0.98f, 0);
+    V ro(0.35f, 1.2f, 4.6f), ta(0.05f, 1.1f, 0);
     V fw = norm(ta - ro), rt = norm(cross(fw, V(0, 1, 0))), up = cross(rt, fw);
-    float th = 0.33f;
+    float th = 0.36f;
     int nth = std::max(1u, std::thread::hardware_concurrency());
     int last = -1;
     for (int fr = from; fr <= to; ++fr) {
