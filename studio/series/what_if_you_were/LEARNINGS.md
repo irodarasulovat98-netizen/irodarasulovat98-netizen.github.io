@@ -38,3 +38,18 @@ Their study: 3,098 AI-cartoon Shorts, 47 channels. Our own takeaways (their numb
   - **Robot as a rigged puppet** (head, body, arms, legs, screen-face expressions) animated in our own code: free and always on-model.
   - **AI backgrounds** in "bright 3D toon diorama" style.
   - **AI video clips** (Veo/Flow or WaveSpeed) only for 3–5 big action moments per episode.
+
+## @ifnation-f4z (IFNation) analysis, 2027-01-01
+- 124K subscribers, 118 videos. **2–3 videos a day**, each 18–23 min. Last 30 videos: 74K–1.5M views (most 100K–500K). Also a "12 Hours of What If to Fall Asleep To" compilation.
+- It is the English version of the TOI format. Some thumbnails still carry French text ("ANNÉE 10", "1 CLIGNEMENT = MAT"), so they translate/reuse. **We do not copy this. Format and mechanics only.**
+- **Animation:** very simple flat 2D vector art. Round black heads, white eyes, yellow-hoodie hero, simple flat rooms, reused crowd shots. **Proof: cheap and simple animation is enough.** Story and packaging win.
+- **Thumbnail:** glossy, over-saturated AI illustration with a neon rim light. The hero has a sly smirk while others react in shock. Text is a 1–3 word quote or number in white+yellow ("1%.", "YES, LORD!", "who kissed me?!").
+- **Top title patterns:**
+  1. **Power progression:** "Unlocked 1% of X's power every morning", "10x stronger every time you slept", "IQ doubled with every blink", "trained on every planet for 10 years" (1–1.5M).
+  2. **Secret identity / pretending:** "a God pretending to be a normal student" (753K), "billionaire pretending to be broke" (413K), "best fighter pretending to be a beginner".
+  3. **Crush / bully / school:** "Your crush and bully felt everything you feel" (687K).
+  4. **Infinite IQ + disaster:** tornado, Bermuda triangle.
+- **Mapped to our robot series (AI theme):**
+  - the robot gains "+1% power/upgrade every day";
+  - "an AI pretending to be a normal calculator";
+  - "the AI that can feel what its user feels".
