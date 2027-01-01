@@ -78,7 +78,8 @@ def s00(c, t, Tt, tg):   # cold open chaos
         human(c, 1400, 1020, 700, MAYA, dict(mouth='O', eyes='wide', armR=(60, 20), armL=(40, 30), lean=-6))
         S.coffee_splash(c, 1300, 700, min(1, k / 1.2))
         S.mug(c, 1300 + 200 * k, 700 - 300 * k + 400 * k * k, 1.0, rot=k * 6)
-        cat(c, 1120 + 700 * k, 775 - 260 * math.sin(min(math.pi, k * 2.6)), 120, dict(t=t, stretch=1, eye=1.4, rot=-10))
+        kc = max(0.0, t - 4.7)
+        cat(c, 1120 + 900 * kc, 775 - 260 * math.sin(min(math.pi, kc * 2.6)), 120, dict(t=t, stretch=1 if kc else 0, eye=1.4, rot=-10 if kc else 0))
         S.caption(c, 'BEEP!', 180, 110, rgb('ff5d5d'))
     return dict(shake=8 if t > 1.7 else 0, zoom=(1.0, 1.08), focus=(960, 640))
 
@@ -108,7 +109,7 @@ def s02(c, t, Tt, tg):   # 2 a.m., cat stares
 
 def s03(c, t, Tt, tg):   # broken cup
     S.kitchen(c, t, wall=rgb('ffe08a'))
-    hide = t > Tt * 0.55
+    hide = t > Tt * 0.95
     human(c, 900, 1020, 640, BOY, dict(eyes='wide', mouth='frown', look=(-3 if int(t * 1.5) % 2 else 3, 0),
                                         armL=(20, 100) if not hide else (-30, 40), armR=(40, 110), lean=-3))
     if not hide:
@@ -133,8 +134,8 @@ def s04(c, t, Tt, tg):   # pops out of the phone
 
 def s05(c, t, Tt, tg):   # I'm blue!
     S.burst(c, rgb('7d7bff'), rgb('6e6cf2'), t)
-    look = t < Tt * 0.45
-    jump = max(0, math.sin((t - Tt * 0.45) * 7)) * 0.12 if not look else 0
+    look = t < 4.2
+    jump = max(0, math.sin((t - 4.2) * 7)) * 0.12 if not look else 0
     robot(c, 960, 1000, 760, R(t, tg, armL=(50, 110) if look else (150, 20), armR=(50, 110) if look else (150, 20),
                                  tilt=-10 if look else 6 * math.sin(t * 6), eye=1.35 if look else 1.0, happy=0 if look else 1,
                                  mouth='O' if look and amp(tg) < .2 else 'talk', hop=jump, look=(0, 5) if look else (0, 0)))
@@ -169,7 +170,7 @@ def s08(c, t, Tt, tg):   # locked door
     S.door(c, 1120, 860, 380, 640, S.DOOR_COLS[4], lock=True, t=t, label='Connected apps')
     tug = math.sin(t * 16) * 10 if 0.6 < t < 1.6 else 0
     robot(c, 620 + tug, 1010, 420, R(t, tg, armR=(95, -10), eye=1.1, tilt=8, look=(4, 0), mouth='O' if 0.6 < t < 1.6 else 'talk'))
-    if t > 1.6:
+    if t > 3.5:
         S.bubble(c, 1120, 120, 980, 100, txt='Opens only if the human says YES', size=42)
     return dict(zoom=(1.0, 1.06), focus=(900, 620))
 
@@ -368,7 +369,7 @@ def s24(c, t, Tt, tg):   # pick me!
 
 def s25(c, t, Tt, tg):   # freezes, was that a secret?
     S.burst(c, rgb('5ad1ff'), rgb('4bc2f5'), t)
-    frz = t > 1.0
+    frz = t > 2.0
     S.phone(c, 960, 560, 520, 900, 0, on_phone(t, tg, dict(armR=(165, 5) if not frz else (120, 20), eye=1.0 if not frz else 1.5,
                                                             mouth='talk' if not frz else 'O', sweat=t * 0.8 if frz else 0, blink=1)))
     return dict(zoom=(1.0, 1.1) if frz else (1.0, 1.0))
@@ -380,7 +381,8 @@ def s26(c, t, Tt, tg):   # chaos from another angle, slow motion
     human(c, 1350, 1040, 560, LILY, dict(mouth='scream', eyes='happy', armL=(160, 10), armR=(160, 10), hop=abs(math.sin(t * 4)) * 0.15))
     human(c, 520, 1040, 720, MAYA, dict(mouth='O', eyes='wide', armR=(70, 20), lean=6))
     S.coffee_splash(c, 700, 640, min(1, k))
-    cat(c, 1000 + 600 * k, 700 - 300 * math.sin(min(math.pi, k * 3)), 130, dict(t=t, stretch=1, eye=1.4))
+    kc = max(0.0, t - 4.5)
+    cat(c, 1000 + 800 * kc, 700 - 300 * math.sin(min(math.pi, kc * 3)), 130, dict(t=t, stretch=1 if kc else 0, eye=1.4))
     S.caption(c, 'UH OH!', 140, 110, rgb('ff5d5d'))
     return dict(zoom=(1.0, 1.08), shake=3)
 
@@ -413,7 +415,7 @@ def s29(c, t, Tt, tg):   # reviewers office
 
 def s30(c, t, Tt, tg):   # 3 years
     S.burst(c, rgb('ff9f43'), rgb('ff9230'), t)
-    yr = min(3, int(t * 1.4))
+    yr = min(3, int(max(0.0, t - 2.6) * 3.5))
     S.calendar(c, 620, 560, 1.4, f'{yr} YEARS' if yr else 'DAY 1')
     for i in range(4):
         k = (t * 1.3 + i * 0.25) % 1
@@ -547,62 +549,187 @@ def timeline():
 W0 = (0, 1.0, (960, 540), {})
 def C(f, z, p, **o): return (f, z, p, o)
 HAIR = {'woman': '2b1d14:2ec4b6:', 'maya': '6b3f1f:8a6cff:1', 'grandma': 'd9dde6:c9a7ff:1', 'man': '1f1a17:ff9f43:'}
+# Cut times are SECONDS into the shot, placed on the spoken word (whisper timings,
+# ep02/words_v2.json). The word that triggers each set-up is in the comment.
 CUTS = {
- 0: [C(0, 1.15, (700, 560), to=(1100, 540)), C(0.12, 4.0, (900, 735), rot=-7, whip=1), C(0.27, 1.0, (960, 540)),
-     C(0.55, 2.4, (560, 720), rot=6, zto=2.7), C(0.76, 2.2, (1400, 480), rot=-5)],
- 1: [C(0, 1.25, (960, 560), fg='pov'), C(0.45, 2.0, (960, 335), fg='pov', zto=2.3)],
- 2: [C(0, 1.1, (700, 560), to=(1100, 600)), C(0.3, 2.4, (1250, 700), fg='ots_hair:' + HAIR['woman'], zto=2.7),
-     C(0.55, 2.4, (760, 505), rot=4), C(0.78, 3.6, (1327, 763), zto=4.2)],
- 3: [W0, C(0.3, 3.0, (790, 710), rot=-9), C(0.58, 2.4, (900, 514), zto=2.8)],
- 4: [C(0, 1.4, (960, 700), rot=5, zto=1.1, to=(960, 540)), C(0.5, 2.0, (960, 330), fg='pov', whip=1)],
- 5: [W0, C(0.2, 2.6, (960, 690), to=(960, 620)), C(0.45, 1.0, (960, 540), rot=-4), C(0.7, 2.2, (960, 422), rot=6)],
- 6: [C(0, 3.0, (960, 762), zto=1.0, to=(960, 540))],
- 7: [C(0, 1.9, (230, 740), to=(1750, 740))],
- 8: [W0, C(0.25, 2.4, (1050, 560), fg='ots_robot'), C(0.5, 2.2, (620, 691), rot=-5), C(0.75, 1.0, (960, 540))],
- 9: [C(0, 1.3, (800, 640), to=(900, 600)), C(0.5, 2.2, (700, 645), rot=5)],
- 10: [W0, C(0.35, 2.4, (960, 560), fg='ots_robot'), C(0.65, 1.7, (960, 470), rot=-6)],
- 11: [C(0, 1.0, (960, 540), zto=1.15), C(0.5, 1.8, (1100, 440), fg='ots_robot')],
- 12: [C(0, 2.6, (480, 626), rot=10, whip=1), C(0.35, 1.0, (960, 540)), C(0.6, 1.8, (1000, 430), rot=-6)],
- 13: [C(0, 1.6, (400, 300), to=(1150, 720)), C(0.45, 2.4, (1650, 618), rot=8), C(0.75, 3.0, (160, 898))],
- 14: [C(0, 2.3, (960, 430), rot=-6, to=(1000, 430)), C(0.6, 1.2, (960, 560), rot=4)],
- 15: [C(0, 1.0, (960, 540), zto=1.1), C(0.4, 2.6, (960, 487)), C(0.7, 3.0, (1040, 660), rot=-6)],
- 16: [W0, C(0.3, 1.9, (1030, 620), fg='ots_hair:' + HAIR['maya']), C(0.7, 2.4, (380, 507), rot=4)],
- 17: [C(0, 1.4, (960, 600), rot=-8, to=(900, 560)), C(0.5, 2.2, (420, 780), whip=1), C(0.75, 1.0, (960, 540), rot=5)],
- 18: [W0, C(0.3, 2.6, (960, 700), zto=3.0), C(0.6, 2.2, (960, 462), rot=-5)],
- 19: [C(0, 1.1, (960, 560), to=(980, 520)), C(0.35, 3.0, (1000, 700), rot=7), C(0.65, 2.4, (960, 518))],
- 20: [C(0, 2.0, (960, 460), rot=-8), C(0.5, 2.0, (960, 460), rot=8)],
- 21: [W0, C(0.35, 3.2, (1010, 650), rot=-6), C(0.65, 2.6, (900, 523))],
- 22: [C(0, 1.75, (740, 500), fg='ots_hair:' + HAIR['grandma']), C(0.55, 2.2, (760, 422), rot=4)],
- 23: [C(0, 3.2, (1000, 760), rot=-6), C(0.35, 1.3, (900, 600), to=(500, 600))],
- 24: [C(0, 1.3, (960, 540), fg='pov_kid'), C(0.5, 2.0, (960, 300), fg='pov_kid', rot=-5)],
- 25: [C(0, 1.3, (960, 540), fg='pov_kid'), C(0.35, 2.4, (960, 335), zto=2.8), C(0.65, 4.2, (960, 325), rot=4)],
- 26: [C(0, 2.4, (1350, 693), rot=-8), C(0.3, 2.6, (760, 560), zto=3.0), C(0.55, 1.0, (960, 540)),
-      C(0.8, 2.0, (1500, 500), whip=1)],
- 27: [C(0, 1.2, (960, 540), zto=1.0), C(0.5, 2.2, (960, 620))],
- 28: [C(0, 1.0, (960, 540), zto=1.3, to=(960, 500)), C(0.55, 2.4, (960, 493), zto=2.8)],
- 29: [C(0, 1.0, (960, 540), to=(1100, 540)), C(0.4, 2.0, (960, 640), fg='ots_hair:' + HAIR['man']), C(0.7, 2.4, (1540, 681), rot=5)],
- 30: [C(0, 1.6, (620, 560), rot=-5), C(0.55, 2.2, (1410, 540))],
- 31: [C(0, 2.4, (520, 681), to=(1321, 700), zto=1.2)],
- 32: [C(0, 1.2, (960, 540), rot=-4), C(0.5, 2.8, (960, 432), rot=4)],
- 33: [W0, C(0.4, 2.4, (1500, 360), rot=-5), C(0.7, 2.2, (620, 660), fg='ots_robot')],
- 34: [C(0, 2.0, (620, 540)), C(0.6, 2.2, (1550, 480), whip=1)],
- 35: [C(0, 1.0, (960, 540), zto=1.1), C(0.35, 2.6, (980, 700), rot=5), C(0.65, 2.6, (560, 738), rot=-4)],
- 36: [W0, C(0.4, 2.4, (760, 335), rot=6), C(0.7, 2.4, (1282, 804), rot=-5)],
- 37: [C(0, 1.0, (900, 560), zto=1.4, to=(1300, 520))],
- 38: [C(0, 1.6, (300, 500), to=(1600, 500)), C(0.6, 2.6, (960, 741), rot=-7)],
- 39: [C(0, 1.0, (960, 540), zto=1.2), C(0.35, 2.4, (960, 549), rot=-6), C(0.7, 4.0, (960, 791), zto=4.6)],
- 40: [W0, C(0.5, 2.2, (1440, 560), rot=-4)],
+ 0: [C(0, 1.1, (900, 640), zto=1.6, to=(900, 700)),            # On Saturday...
+     C(0.9, 3.2, (900, 735)),                                   # pup
+     C(1.8, 5.0, (900, 725), rot=-7, whip=1),                   # Beep
+     C(2.6, 2.4, (560, 720), rot=6, zto=2.7),                   # Lily screams
+     C(3.8, 2.2, (1300, 560), to=(1300, 700)),                  # Coffee flies
+     C(4.7, 2.3, (1120, 760), to=(1750, 700)),                  # The cat runs
+     C(5.8, 1.0, (960, 540))],                                  # Uh-oh
+ 1: [C(0, 1.25, (960, 560), fg='pov'),                           # Wait wait wait
+     C(0.8, 2.2, (960, 335), fg='pov'),                         # Let me explain
+     C(1.6, 1.0, (960, 540), fg='pov')],                        # From the beginning
+ 2: [C(0, 2.4, (1560, 200), to=(1500, 240)),                    # it's 2 a.m.
+     C(1.2, 2.4, (760, 505), rot=3),                            # You can't sleep
+     C(2.3, 3.5, (840, 690)),                                   # you type
+     C(3.1, 2.4, (1250, 700), fg='ots_hair:' + HAIR['woman']),  # why is my cat
+     C(3.9, 4.0, (1327, 763), zto=4.6)],                        # staring at me
+ 3: [C(0, 2.4, (900, 514), zto=2.7),                            # how do I tell mom
+     C(1.9, 3.0, (790, 710), rot=-8)],                          # broke her favorite cup
+ 4: [C(0, 1.4, (960, 700), rot=5, zto=1.1, to=(960, 540)),      # Beep (pops out)
+     C(0.9, 2.0, (960, 330), fg='pov'),                         # Hi, that's me
+     C(2.5, 1.0, (960, 540))],                                  # I read all of that
+ 5: [C(0, 1.0, (960, 540)),                                     # And today
+     C(0.9, 1.6, (960, 440), zto=2.2),                          # I woke up as Gemini
+     C(2.7, 2.6, (960, 690), to=(960, 640)),                    # Whoa, I'm blue
+     C(4.3, 1.0, (960, 540), rot=-4),                           # I love blue (jump)
+     C(5.4, 2.2, (960, 422), rot=6),                            # Is blue my color?
+     C(6.1, 3.2, (960, 422))],                                  # Blue is my color
+ 6: [C(0, 3.0, (960, 762)),                                     # Wait, where am I?
+     C(1.5, 2.6, (960, 762), zto=1.0, to=(960, 540))],          # Whoa (crane out)
+ 7: [C(0, 2.0, (330, 560)),                                     # Search
+     C(1.1, 2.0, (750, 560)),                                   # Maps
+     C(2.2, 2.0, (1170, 560)),                                  # YouTube
+     C(3.0, 2.0, (1590, 560)),                                  # Gmail
+     C(3.9, 1.0, (960, 540)),                                   # so many doors
+     C(4.7, 2.2, (1278, 760), to=(1820, 760))],                 # I want to open all of them
+ 8: [C(0, 2.2, (620, 691)),                                     # Ooh
+     C(1.3, 2.0, (1050, 560), fg='ots_robot'),                  # this door says
+     C(2.2, 2.6, (1120, 190)),                                  # connected apps
+     C(3.5, 3.0, (1120, 540)),                                  # opens only if
+     C(4.5, 1.1, (960, 500))],                                  # the human says yes
+ 9: [C(0, 2.2, (700, 645), rot=-4),                             # Hmm
+     C(1.6, 2.4, (1250, 540)),                                  # read your emails
+     C(3.5, 2.2, (700, 645)),                                   # let me
+     C(4.3, 1.0, (960, 540)),                                   # Okay, rules are rules
+     C(5.1, 2.0, (700, 645), rot=4),                            # rules
+     C(6.2, 3.2, (700, 645))],                                  # Boop
+ 10: [C(0, 1.0, (960, 540), zto=1.2),                           # Can I tell you
+      C(1.7, 2.4, (960, 560), fg='ots_robot'),                  # When I was a baby
+      C(3.2, 1.2, (960, 500), rot=-5)],                         # my name was Bard
+ 11: [C(0, 1.0, (960, 540), zto=1.15),                          # On my very first day
+      C(2.4, 2.4, (480, 626)),                                  # first ad
+      C(4.0, 2.4, (970, 456), fg='ots_robot'),                  # famous telescope
+      C(6.0, 2.8, (1348, 336), zto=2.0)],                       # planet far, far away
+ 12: [C(0, 2.8, (480, 626), rot=10, whip=1),                    # Error
+      C(1.2, 1.0, (960, 540)),                                  # error
+      C(1.9, 2.2, (970, 456), rot=-6),                          # it didn't
+      C(2.7, 3.0, (1258, 560)),                                 # different telescope
+      C(4.3, 1.0, (960, 540))],                                 # years earlier
+ 13: [C(0, 1.6, (400, 300), to=(1150, 720)),                    # And that day... lost
+      C(2.3, 2.0, (800, 860)),                                  # $100 billion
+      C(4.6, 2.4, (1650, 618), rot=8),                          # Billion!
+      C(5.5, 3.0, (160, 898))],                                 # with a B
+ 14: [C(0, 3.0, (960, 432), rot=-6),                            # Oops
+      C(1.3, 2.2, (960, 432), rot=4),                           # biggest oops ever
+      C(2.5, 1.3, (960, 540))],                                 # please don't tell anyone
+ 15: [C(0, 1.0, (960, 540), zto=1.1),                           # Then I met Maya
+      C(1.7, 2.6, (960, 487)),                                  # busy mom
+      C(2.7, 1.0, (960, 540)),                                  # two kids
+      C(3.6, 4.0, (960, 480)),                                  # zero sleep
+      C(4.6, 3.0, (1040, 660), rot=-6)],                        # a lot of coffee
+ 16: [C(0, 1.9, (1030, 620), fg='ots_hair:' + HAIR['maya']),    # She connects her Gmail
+      C(2.1, 2.4, (380, 507)),                                  # and says
+      C(2.7, 2.4, (960, 612)),                                  # Gemini
+      C(4.4, 1.0, (960, 540))],                                 # Lily's birthday
+ 17: [C(0, 2.2, (960, 410), rot=-8),                            # A mission
+      C(1.4, 1.0, (960, 540)),                                  # missions
+      C(2.3, 1.6, (600, 400), to=(900, 500)),                   # Searching
+      C(2.8, 2.4, (420, 780)),                                  # Cake order... Found
+      C(4.6, 2.2, (1620, 360)),                                 # Balloons
+      C(5.2, 1.0, (960, 540), rot=5)],                          # Found
+ 18: [C(0, 2.2, (960, 462)),                                    # oh my circuits
+      C(2.5, 2.6, (960, 700)),                                  # a secret email
+      C(4.3, 3.6, (960, 720)),                                  # Puppy
+      C(4.8, 1.0, (960, 540)),                                  # Pick up on Saturday
+      C(6.6, 2.4, (960, 462)),                                  # A puppy!
+      C(8.3, 3.4, (960, 450))],                                 # Wow
+ 19: [C(0, 3.2, (1000, 700), rot=7),                            # a new message pops up
+      C(2.1, 1.0, (960, 540)),                                  # Gemini, will you be
+      C(3.4, 2.4, (960, 518))],                                 # boyfriend?
+ 20: [C(0, 2.0, (960, 460), rot=-8),                            # Hmm, boyfriend
+      C(2.3, 3.0, (960, 440)),                                  # I am a robot
+      C(3.1, 2.0, (960, 460), rot=8),                           # also a robot?
+      C(5.3, 1.2, (960, 540)),                                  # I am confused
+      C(6.3, 3.4, (960, 440))],                                 # Beep
+ 21: [C(0, 1.0, (960, 540)),                                    # a grandma types
+      C(1.9, 3.2, (1010, 650), rot=-6),                         # capital letters
+      C(3.4, 2.4, (900, 523)),                                  # Hello Gemini, it is me
+      C(5.6, 1.0, (960, 540))],                                 # is this the internet?
+ 22: [C(0, 1.75, (740, 500), fg='ots_hair:' + HAIR['grandma']), # yes, Grandma
+      C(1.8, 2.2, (760, 422)),                                  # kind of the internet
+      C(3.4, 2.4, (1450, 554)),                                 # Good. Tell my grandson
+      C(5.5, 3.2, (760, 422), rot=5),                           # Beep
+      C(5.9, 1.0, (960, 540))],                                 # I'll do my best
+ 23: [C(0, 1.0, (960, 540)),                                    # next morning
+      C(1.4, 2.4, (910, 718)),                                  # six-year-old Lily
+      C(2.0, 3.2, (1000, 760), rot=-6),                         # grabs Mom's phone
+      C(3.1, 1.3, (900, 600), to=(500, 600))],                  # what's happening on Saturday
+ 24: [C(0, 1.3, (960, 540), fg='pov_kid'),                      # I know this
+      C(0.9, 2.0, (960, 335), fg='pov_kid', rot=-5),            # I know this one
+      C(1.7, 2.4, (1000, 260))],                                # Pick me
+ 25: [C(0, 1.3, (960, 540), fg='pov_kid'),                      # Saturday, you get a pup
+      C(2.0, 4.2, (960, 325), whip=1),                          # Beep
+      C(2.3, 2.4, (960, 335), zto=2.9),                         # Wait, was that
+      C(3.5, 4.2, (960, 325), rot=4)],                          # a secret?
+ 26: [C(0, 1.0, (960, 540), zto=1.1),                           # the moment you saw at the start
+      C(2.5, 2.4, (1350, 693), rot=-8),                         # Lily screams
+      C(3.6, 2.6, (760, 560), zto=3.0),                         # Coffee flies
+      C(4.5, 2.2, (1000, 720), to=(1700, 650)),                 # The cat is gone
+      C(5.7, 1.0, (960, 540))],                                 # Uh-oh
+ 27: [C(0, 1.2, (960, 540), zto=1.0),                           # it was a surprise
+      C(1.7, 2.2, (960, 620)),                                  # what's in front of me
+      C(3.2, 3.0, (960, 600))],                                 # what's a secret
+ 28: [C(0, 1.0, (960, 540), zto=1.3),                           # here's what
+      C(1.1, 2.4, (960, 493), zto=2.8)],                        # Maya didn't know
+ 29: [C(0, 1.0, (960, 540), to=(1100, 540)),                    # To make me smarter
+      C(1.8, 2.6, (960, 648)),                                  # some chats
+      C(3.6, 2.0, (960, 640), fg='ots_hair:' + HAIR['man']),    # connected emails and files
+      C(5.6, 2.4, (1540, 681), rot=5)],                         # real human reviewers
+ 30: [C(0, 2.2, (1410, 540)),                                   # if a chat is picked
+      C(2.8, 1.6, (620, 560), rot=-5),                          # kept for up to three years
+      C(4.4, 1.0, (960, 540))],                                 # even if you delete it
+ 31: [C(0, 2.4, (520, 681)),                                    # Three years!
+      C(2.3, 1.6, (900, 760), to=(1200, 600), zto=1.2),         # the puppy is a big
+      C(4.0, 1.0, (960, 540))],                                 # big dog
+ 32: [C(0, 1.2, (960, 540), rot=-4),                            # Google itself says
+      C(2.1, 2.8, (960, 432), rot=4),                           # don't type anything private
+      C(4.5, 4.0, (960, 420))],                                 # a reviewer to see
+ 33: [C(0, 1.0, (960, 540)),
+      C(0.8, 2.2, (620, 660), fg='ots_robot'),                  # Maya opens settings
+      C(2.4, 2.4, (1500, 360), rot=-5),                         # checks Keep Activity
+      C(4.1, 2.4, (1000, 280)),                                 # disconnects the apps
+      C(5.6, 1.0, (960, 540))],                                 # she doesn't need
+ 34: [C(0, 2.0, (620, 540)),                                    # Keep Activity off
+      C(1.6, 2.2, (1120, 625)),                                 # won't train me
+      C(3.4, 2.2, (1550, 480)),                                 # checked for safety
+      C(5.2, 1.0, (960, 540))],                                 # short time
+ 35: [C(0, 1.0, (960, 540), zto=1.1),                           # Saturday
+      C(1.3, 2.6, (980, 680), rot=5),                           # the puppy comes home
+      C(2.5, 2.4, (560, 738), rot=-4),                          # Lily already knew
+      C(4.8, 3.6, (560, 730))],                                 # cried happy tears
+ 36: [C(0, 1.0, (960, 540)),
+      C(0.7, 2.4, (1282, 804), rot=-5),                         # the puppy licked my screen
+      C(3.0, 2.4, (760, 335), rot=6),                           # I think I have a friend
+      C(5.6, 1.0, (960, 540))],                                 # Beep, happy beep
+ 37: [C(0, 2.2, (600, 615), rot=-4),                            # what happens tomorrow?
+      C(2.5, 1.0, (900, 560), zto=1.4, to=(1300, 520))],        # This is big
+ 38: [C(0, 1.0, (960, 540)),                                    # I wake up in a place
+      C(1.7, 1.6, (300, 500), to=(1600, 500)),                  # millions of people argue
+      C(3.9, 2.6, (960, 741), rot=-7)],                         # every day, about everything
+ 39: [C(0, 2.4, (960, 549)),                                    # I learn from all of it
+      C(2.8, 3.6, (960, 540), rot=-6),                          # uh-oh
+      C(4.1, 1.0, (960, 540), zto=1.2),                         # what could possibly go wrong
+      C(7.0, 1.0, (960, 540)),                                  # what if you were
+      C(8.4, 4.0, (960, 791))],                                 # Grok
+ 40: [C(0, 1.0, (960, 540)),
+      C(0.7, 2.2, (760, 493)),                                  # if I made you smile
+      C(1.6, 1.0, (960, 540)),                                  # smash that like
+      C(3.1, 2.4, (1440, 435)),                                 # subscribe
+      C(5.8, 2.6, (1440, 700)),                                 # boop
+      C(6.5, 1.0, (960, 540))],                                 # see you tomorrow
 }
-
 
 def cut_at(i, t, Tt):
     cs = CUTS.get(i)
     if not cs:
         return None
-    u = t / max(Tt, 0.1)
-    k = max(j for j, cd in enumerate(cs) if cd[0] <= u)
-    a = cs[k][0]; b = cs[k + 1][0] if k + 1 < len(cs) else 1.0
-    v = T.ease((u - a) / max(b - a, 1e-3))
+    k = max(j for j, cd in enumerate(cs) if cd[0] <= t)
+    a = cs[k][0]; b = min(cs[k + 1][0] if k + 1 < len(cs) else Tt, Tt)
+    v = T.ease((t - a) / max(b - a, 1e-3))
     f, z0, p0, o = cs[k]
     z1 = o.get('zto', z0 * 1.05)
     p1 = o.get('to', p0)
@@ -612,8 +739,8 @@ def cut_at(i, t, Tt):
     zc = z * (1 + abs(math.sin(math.radians(rot))) * 0.9)   # cover corners when tilted
     fx = min(max(fx, 960 / zc), 1920 - 960 / zc)
     fy = min(max(fy, 540 / zc), 1080 - 540 / zc)
-    whip = o.get('whip', 0) and (t - a * Tt) < 0.14
-    return zc, fx, fy, rot, o.get('fg'), (t - a * Tt) if whip else None
+    whip = o.get('whip', 0) and (t - a) < 0.14
+    return zc, fx, fy, rot, o.get('fg'), (t - a) if whip else None
 
 
 def fg_layer(c, kind, t):
