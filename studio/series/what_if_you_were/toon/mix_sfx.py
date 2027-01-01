@@ -1,4 +1,4 @@
-"""Mix the voice with code-made SFX: soft whoosh on every cut, pop on key beats. No music samples."""
+"""Mix the voice with code-made SFX: pop on key beats (no whooshes on cuts). No music samples."""
 import json, sys, numpy as np, soundfile as sf
 sys.path.insert(0, '.')
 import ep02_toi as E
@@ -16,8 +16,7 @@ def pop(t, f=900, a=0.18):
     n = int(0.08 * sr); tt = np.arange(n) / sr
     y = np.sin(2 * np.pi * (f + 900 * np.exp(-tt * 40)) * tt) * np.exp(-tt * 45)
     i = int(t * sr); out[i:i + n] += (y * a)[:len(out) - i]
-for a, b in E.timeline()[1:]:
-    whoosh(max(0, a - 0.15))
+# transition whooshes removed at owner's request
 for t in (1.8, 13.3, 16.36, 38.26 + 1.6, 86.48 + 86.48 * 0, 141.2 + 1.0, 196.42):
     pop(t)
 out /= max(1.0, np.abs(out).max() / 0.95)
